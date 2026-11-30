@@ -1,0 +1,4 @@
+version,n_features,QB,RB,WR,TE,ALL
+Linear regression (mean),26,6.272,5.451,5.217,3.855,5.08
+Linear regression (median),26,6.303,5.306,5.124,3.792,4.999
+Gradient boosting (absolute error),26,6.38,5.321,5.174,3.862,5.049

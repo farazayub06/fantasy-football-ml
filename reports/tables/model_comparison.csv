@@ -1,41 +1,51 @@
 model,players,position,mae,n
 Baseline 1: last game,all,QB,8.040857632933104,583
-Baseline 1: last game,all,RB,5.47185393258427,1424
-Baseline 1: last game,all,WR,5.329383259911895,2270
+Baseline 1: last game,all,RB,5.45864430468204,1431
+Baseline 1: last game,all,WR,5.337378640776699,2266
 Baseline 1: last game,all,TE,4.674852173913044,1150
-Baseline 1: last game,all,ALL,5.519351391192187,5427
+Baseline 1: last game,all,ALL,5.519285451197054,5430
 Baseline 1: last game,real_role,QB,8.519692307692308,520
-Baseline 1: last game,real_role,RB,7.422136150234742,852
+Baseline 1: last game,real_role,RB,7.416580796252927,854
 Baseline 1: last game,real_role,WR,6.326304849884527,1732
 Baseline 1: last game,real_role,TE,5.138135764944276,987
-Baseline 1: last game,real_role,ALL,6.546663407479834,4091
+Baseline 1: last game,real_role,ALL,6.545932079159541,4093
 Baseline 2: last 3 avg,all,QB,6.987427101200686,583
-Baseline 2: last 3 avg,all,RB,4.695730337078652,1424
-Baseline 2: last 3 avg,all,WR,4.576143906020559,2270
+Baseline 2: last 3 avg,all,RB,4.682252504076404,1431
+Baseline 2: last 3 avg,all,WR,4.582809649897029,2266
 Baseline 2: last 3 avg,all,TE,3.8821101449275357,1150
-Baseline 2: last 3 avg,all,ALL,4.719488360665807,5427
+Baseline 2: last 3 avg,all,ALL,4.7187931246163295,5430
 Baseline 2: last 3 avg,real_role,QB,7.376032051282052,520
-Baseline 2: last 3 avg,real_role,RB,6.270762910798123,852
+Baseline 2: last 3 avg,real_role,RB,6.261092896174864,854
 Baseline 2: last 3 avg,real_role,WR,5.3941512702078525,1732
 Baseline 2: last 3 avg,real_role,TE,4.255592705167174,987
-Baseline 2: last 3 avg,real_role,ALL,5.553939542084249,4091
-Linear regression,all,QB,6.436707886894874,583
-Linear regression,all,RB,4.494869531985629,1424
-Linear regression,all,WR,4.311801571580367,2270
-Linear regression,all,TE,3.624674599101473,1150
-Linear regression,all,ALL,4.442502352692348,5427
-Linear regression,real_role,QB,6.6528876829191965,520
-Linear regression,real_role,RB,5.780578988595545,852
-Linear regression,real_role,WR,5.007162238563954,1732
-Linear regression,real_role,TE,3.9076726798182353,987
-Linear regression,real_role,ALL,5.112156642770655,4091
-Gradient boosting,all,QB,6.645395062601133,583
-Gradient boosting,all,RB,4.590064792480263,1424
-Gradient boosting,all,WR,4.368379600203701,2270
-Gradient boosting,all,TE,3.771183074041018,1150
-Gradient boosting,all,ALL,4.544610247576547,5427
-Gradient boosting,real_role,QB,6.929293963913364,520
-Gradient boosting,real_role,RB,5.877241230169325,852
-Gradient boosting,real_role,WR,5.026749015188262,1732
-Gradient boosting,real_role,TE,4.050693105598904,987
-Gradient boosting,real_role,ALL,5.210218963302714,4091
+Baseline 2: last 3 avg,real_role,ALL,5.5522721720009764,4093
+Linear regression,all,QB,6.433992148426693,583
+Linear regression,all,RB,4.478571519272335,1431
+Linear regression,all,WR,4.317459650469717,2266
+Linear regression,all,TE,3.624364912363231,1150
+Linear regression,all,ALL,4.440375043055906,5430
+Linear regression,real_role,QB,6.65020428833318,520
+Linear regression,real_role,RB,5.7709183682060985,854
+Linear regression,real_role,WR,5.006881617507148,1732
+Linear regression,real_role,TE,3.907723302389477,987
+Linear regression,real_role,ALL,5.110020126401675,4093
+Gradient boosting,all,QB,6.593998627024873,583
+Gradient boosting,all,RB,4.582931978477268,1431
+Gradient boosting,all,WR,4.3487590081572645,2266
+Gradient boosting,all,TE,3.773068825570184,1150
+Gradient boosting,all,ALL,4.529612140450561,5430
+Gradient boosting,real_role,QB,6.866406731925445,520
+Gradient boosting,real_role,RB,5.871514828231813,854
+Gradient boosting,real_role,WR,5.014860345529433,1732
+Gradient boosting,real_role,TE,4.054040086755158,987
+Gradient boosting,real_role,ALL,5.19713678182153,4093
+Linear regression (median),all,QB,6.435797884341393,583
+Linear regression (median),all,RB,4.272461210907796,1431
+Linear regression (median),all,WR,4.101179922300452,2266
+Linear regression (median),all,TE,3.4458677237420567,1150
+Linear regression (median),all,ALL,4.258192218345539,5430
+Linear regression (median),real_role,QB,6.743448162243582,520
+Linear regression (median),real_role,RB,5.667929819686377,854
+Linear regression (median),real_role,WR,4.809830492117966,1732
+Linear regression (median),real_role,TE,3.7459525110760774,987
+Linear regression (median),real_role,ALL,4.977983545360184,4093
