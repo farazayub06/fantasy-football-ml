@@ -137,3 +137,11 @@ Every important choice, why you made it, and what else you considered. Judges at
 
 **Decision:** Freeze the model without red-zone / goal-line share features; list them as the first future direction.
 **Why:** Building them needs the full play-by-play download and new feature code (several hours) on freeze day, the injury features showed that targeted features don't guarantee gains, and touchdowns are largely luck. Time went to required work (`src/`, live scoring, poster).
+
+### 2026-12-02 · QB feature-importance artifact: explain, don't refit (for now) · Preston
+
+**Decision:** Keep the frozen final model. Show the QB feature-importance panel with a note that its top features (receptions, targets, yards per catch) are an artifact.
+**Why:** Only 3.2% of QB training rows have any reception in the last 3 games (QBs catching their own tipped passes). The median model put large, opposite-sign weights on these rare values (WOPR +142.8, receptions +32.0, targets −22.5, air yards share −17.7), so shuffling them in permutation importance looks important without being a real signal. Fixing it means changing the frozen model and rescoring 2025 a second time, about 1-1.5 hours on the day before submission.
+**Alternatives considered:** Option 2: a QB model without receiving features, chosen on 2024, then 2025 rescored once more (disclosed). Deferred; will do it only if time remains after the poster draft. Listed as a future direction (position-specific feature sets).
+**Effect on results:** None on the reported numbers; the QB importance panel is labeled as unreliable.
+
