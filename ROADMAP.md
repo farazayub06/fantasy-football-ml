@@ -185,11 +185,11 @@ Week 12 is the only week scored before the Dec 3 deadline. Keep predicting each 
 **Partner B**
 - [x] Feature importance for the best model, by position (permutation importance or SHAP)
 - [x] Error analysis: where is the model worst? By position, by week of season, by player type
-- [ ] Try one improvement and measure it: tune the model, or remove useless features
+- [x] Try one improvement and measure it: tune the model, or remove useless features · median linear regression (aims at MAE) beat mean linear and tuned-loss boosting on 2024; dropping efficiency features did not help
 
 **Partner A**
-- [ ] Add injury features: is a teammate at the same position out? How many targets/carries were "vacated"?
-- [ ] Test whether the injury features improve MAE (compare with and without)
+- [x] Add injury features: is a teammate at the same position out? How many targets/carries were "vacated"?
+- [x] Test whether the injury features improve MAE (compare with and without) · no net gain on 2024 (WR slightly better, TE worse); not kept. Injury data used for the live Out filter
 
 > 🔬 **Research checkpoint 5: What matters and where it fails**
 > - **Figure:** top 10 features by importance, one panel per position

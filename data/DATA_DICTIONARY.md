@@ -14,6 +14,7 @@ Data files are **not in Git** (`data/raw/` and `data/processed/*.parquet` are gi
 | `schedules_2020_2026.parquet` | `load_schedules(seasons)` | game | none | Teams, scores, Vegas lines, rest days; includes unplayed 2026 games |
 | `snap_counts_2020_2026.parquet` | `load_snap_counts(seasons)` | player per game | `pfr_player_id` (Pro Football Reference, e.g. `BradTo00`) | All positions incl. defense and special teams |
 | `player_ids.parquet` | `load_players()`, columns `gsis_id`, `pfr_id` | player | both | Translator between GSIS and PFR IDs |
+| `injuries_2020_2026.parquet` | `load_injuries(seasons)` | player per week on the injury report | `gsis_id` (GSIS) | Final pre-game status in `report_status`: Out / Doubtful / Questionable / blank (= no designation, expected to play). Players on injured reserve usually aren't listed |
 
 Full nflverse column definitions: [player stats](https://nflreadr.nflverse.com/articles/dictionary_player_stats.html) · [snap counts](https://nflreadr.nflverse.com/articles/dictionary_snap_counts.html) · [players](https://nflreadr.nflverse.com/articles/dictionary_players.html) (also in `useful_links.txt`).
 
@@ -22,7 +23,7 @@ Full nflverse column definitions: [player stats](https://nflreadr.nflverse.com/a
 | File | Made by | One row per | Contents |
 |---|---|---|---|
 | `player_weeks_clean.parquet` | `02_clean_data` | QB/RB/WR/TE player per regular-season game | All 150 player-stat columns + snap counts + schedule columns (section 4) |
-| `features.parquet` | `04_features` | same rows, plus one placeholder row per player for the next unplayed week | 9 identifiers + 26 features + target (section 3) |
+| `features.parquet` | `04_features` | same rows, plus one placeholder row per player for the next unplayed week | 10 identifiers + 26 features (v2) + 4 tested candidates + target (section 3) |
 
 **Cleaning rules (notebook 02):** keep QB, RB, WR, TE only; regular season only (`season_type == "REG"`); drop rows with a blank `player_id` (junk rows). Snap counts are joined through `player_ids` (PFR ID → GSIS ID), then on `player_id` + `season` + `week`.
 
@@ -43,6 +44,7 @@ Full nflverse column definitions: [player stats](https://nflreadr.nflverse.com/a
 | `week` | Week of the season | player stats |
 | `history_flag` | `ok` (has earlier games this season) · `season_opener` (first game = team's first game) · `limitation_returning` (first game came later; seen in an earlier season) · `limitation_new` (first game came later; never seen before). Only `ok` rows are used for training and scoring | built in `04_features` |
 | `is_upcoming` | 1 = game not played yet (a placeholder row for next week's prediction; target is blank), 0 = played | built in `04_features` |
+| `self_out` | 1 = the player himself is ruled Out on the final pre-game injury report. Used only to skip him in live predictions (week 13 on), never as a feature | injury reports |
 
 ### Target (what the model predicts)
 
@@ -84,6 +86,17 @@ Every feature uses **only games before this one** (`shift(1)` in the code), exce
 | Game context | `rest_days` | Days since the team's previous game | All | `home_rest` / `away_rest` (schedules) |
 
 **Blanks:** about 11% of rows have no history (each player's first game of a season) and are dropped by `history_flag`. Efficiency ratios are blank when there's nothing to divide by. `epa_per_att_last3` is blank for non-QBs (about 91% of rows), so RB/WR/TE models skip it. Linear regression fills remaining blanks with the training median plus a "was missing" flag; gradient boosting handles blanks itself.
+
+### Tested candidates (saved, not used by the final model)
+
+Built in `04_features` from the injury reports and tested on the 2024 check (`reports/tables/v3_ablation_2024.csv`); no net gain, so the final model uses only the 26 features above (see `docs/DECISIONS.md`, 2026-11-29).
+
+| Column | Formula | Built from |
+|---|---|---|
+| `teammates_out` | Number of same-position teammates ruled Out for this game (final pre-game report), not counting the player himself | injury reports |
+| `vacated_tgt_share` | Sum of those Out teammates' recent target share (average over their last 3 games before the missed week) | injury reports + `target_share` |
+| `vacated_car_share` | Same, for carry share | injury reports + `carry_share` |
+| `starting_qb_out` | 1 if the team's starting QB (an Out QB averaging 20+ pass attempts over his recent games) is ruled Out; applies to every position on the team | injury reports + `attempts` |
 
 ---
 
