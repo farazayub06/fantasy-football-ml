@@ -18,7 +18,17 @@ Free data from [nflverse](https://github.com/nflverse/nflverse-data/releases): w
 
 ## Results
 
-*Coming soon.* Main results table and figures will go here.
+**Headline (2025 test season, players with a real role):** our final model, a median linear regression trained separately for each position, cut the average prediction error from **5.55 to 4.98 PPR points per game (−10.3%)** compared with a last-3-games average, and improved every position: QB −8.7%, RB −9.4%, WR −10.8%, TE −12.0%. Across all players: 4.72 → 4.26 (−9.7%). The model was chosen on the 2024 season, so 2025 is an untouched test.
+
+![MAE by position](reports/figures/mae_by_position.png)
+
+**What the model relies on:** usage (targets, snap %, carry share, WOPR) matters more than efficiency or touchdowns for RB, WR and TE; for QBs, rushing matters most after season-average points.
+
+![Top features by position](reports/figures/feature_importance_top10.png)
+
+**Where it fails:** touchdown spikes (2+ TD games are 10% of games but about 20% of the error) and sudden role changes; early-season weeks are not harder.
+
+Full tables: [`reports/tables/`](reports/tables/). Live 2026 predictions: [`predictions/2026/`](predictions/2026/).
 
 ## Project docs
 
@@ -38,4 +48,4 @@ Notebooks run locally in **VS Code** (Jupyter notebooks), Python 3.10+.
    source .venv/bin/activate        # Windows: .venv\Scripts\activate
    pip install -r requirements.txt
    ```
-3. Open a notebook in VS Code, pick the `.venv` kernel (top right), and run the notebooks in order (`notebooks/01_...` onward)
+3. Open a notebook in VS Code, pick the `.venv` kernel (top right), and run the notebooks in order: `01_load_data` → `02_clean_data` → `04_features` → `05_baselines_models` (`03_exploration` is optional; `06_feature_importance` and `07_error_analysis` are analysis). Data files are rebuilt locally and are not in Git

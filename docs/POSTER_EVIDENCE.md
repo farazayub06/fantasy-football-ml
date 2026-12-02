@@ -25,16 +25,16 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | Pipeline diagram (data → features → model → weekly predictions) | 2 | A | `reports/figures/` | [ ] |
 | How leakage was prevented | 2 | B | `docs/RESEARCH_LOG.md` (leakage columns + Jefferson check); `data/DATA_DICTIONARY.md` (section 5) | [x] |
 | Train/test/live split (2020-24 / 2025 / 2026) | 2 | B | `docs/DECISIONS.md` (2026-11-19 Train/test split) | [x] |
-| Models and baselines used | 3 | B | `notebooks/05_baselines_models.ipynb`; `docs/DECISIONS.md` (2026-11-20 Final model) | [x] |
+| Models and baselines used | 3 | B | `notebooks/05_baselines_models.ipynb`; `docs/DECISIONS.md` (2026-11-29 Final model: median linear regression); model choice on 2024: `reports/tables/model_choice_2024.csv` | [x] |
 
 ## Results
 | Item | Checkpoint | Owner | Saved at | Done |
 |---|---|---|---|---|
-| **Main table: MAE by model and position** | 3 | B | `reports/tables/model_comparison.csv`, `reports/tables/model_comparison_wide.csv` | [x] |
-| Figure: MAE by position, baseline vs best model | 3 | B | `reports/figures/mae_by_position.png` | [x] |
+| **Main table: MAE by model and position** | 3 | B | `reports/tables/model_comparison_wide.csv` (final model = median linear regression; updated 2026-11-29), long form `model_comparison.csv` | [x] |
+| Figure: MAE by position, baseline vs best model | 3 | B | `reports/figures/mae_by_position.png` (median model, updated 2026-11-29) | [x] |
 | Figure: live 2026 MAE week by week, model vs baseline | 4 | B | `reports/figures/` | [ ] |
 | Figure: top features by position | 5 | B | `reports/figures/feature_importance_top10.png` (data: `reports/tables/feature_importance.csv`, `group_importance.csv`) | [x] |
-| Table: with vs without injury features | 5 | A | `reports/tables/` | [ ] |
+| Table: with vs without injury features | 5 | A | `reports/tables/v3_ablation_2024.csv` (2024 check: no net gain) | [x] |
 | *(Stretch)* Breakout detector precision | 6 | Both | | [ ] |
 
 ## Discussion & limitations
