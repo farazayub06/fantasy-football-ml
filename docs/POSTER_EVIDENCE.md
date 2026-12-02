@@ -65,12 +65,12 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | Jahmyr Gibbs (RB, DET) | 2025 week 12 vs NYG | 15.1 → 55.4 | **TD spike:** 3+ TDs with a normal role (snap % 63% → 74%) |
 | Malik Willis (QB, GB) | 2025 week 17 vs BAL | 3.9 → 31.5 | **Backup forced to start:** snap % 29% → 83% |
 | Rico Dowdle (RB, CAR) | 2025 week 5 vs MIA | 5.3 → 32.4 | **Role jump:** snap % 36% → 67% |
-| *(to pick)* | | | **"Very right":** a big game (20+ points) the model predicted closely, from the `good.nsmallest(...)` cell in notebook 07 |
+| Patrick Mahomes (QB, KC) | 2025 week 8 vs WAS | 22.0 → 23.0 | **Very right:** 3+ TD game predicted within 1 point, while the baseline (28.2) missed by 5.2 (`reports/tables/best_predictions_2025.csv`) |
 
 **Key message for the Discussion section (2025, final model):** predicting the typical (median) game makes the model much better in normal weeks and slightly worse in touchdown weeks. In no-TD games (69% of real-role games) MAE is 3.58 vs the baseline's 4.57 (+21.6%); in 1, 2 and 3+ TD games the baseline is 3-6% better. Because most weeks are normal, the net result is −10.3%.
 
 **Before the poster:**
 - Check the injury news for the Willis and Dowdle weeks before stating a cause (the snap-% jumps suggest a teammate was out)
-- Pick the "very right" example
+- Note for the caption: all 10 most accurate 20+ point predictions were QBs. For a starting QB, 20 points is a normal game; for RB/WR/TE it's a boom game. The model is accurate when a big game is the player's normal game
 
 **Backup (2024 run, old mean-linear model, `reports/tables/biggest_misses_2024.csv`):** Jauan Jennings 2024 wk 3 (8.1 → 46.5; 3+ TDs, snap % 52% → 85%), Zach Charbonnet wk 14 (8.1 → 38.3; snap % 38% → 80%), Ja'Marr Chase wk 10 (17.2 → 55.4; 3+ TDs).
