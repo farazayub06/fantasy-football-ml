@@ -32,7 +32,7 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 |---|---|---|---|---|
 | **Main table: MAE by model and position** | 3 | B | `reports/tables/model_comparison_wide.csv` (final model = median linear regression; updated 2026-11-29), long form `model_comparison.csv` | [x] |
 | Figure: MAE by position, baseline vs best model | 3 | B | `reports/figures/mae_by_position.png` (median model, updated 2026-11-29) | [x] |
-| Figure: live 2026 MAE week by week, model vs baseline | 4 | B | `reports/figures/` | [ ] |
+| Figure: live 2026 MAE, model vs baseline | 4 | B | `reports/figures/live_week12.png` (week 12; data `reports/tables/live_season_record.csv`, `notebooks/08_live_scoring.ipynb`) | [x] |
 | Figure: top features by position | 5 | B | `reports/figures/feature_importance_top10.png` (data: `reports/tables/feature_importance.csv`, `group_importance.csv`) | [x] |
 | Table: with vs without injury features | 5 | A | `reports/tables/v3_ablation_2024.csv` (2024 check: no net gain) | [x] |
 | *(Stretch)* Breakout detector precision | 6 | Both | | [ ] |
@@ -52,7 +52,7 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | QR code to the GitHub repo | A | [ ] |
 | 60-second pitch, practiced | Both | [ ] |
 | Answers to likely questions | Both | [ ] |
-| Live demo (optional) | A | [ ] |
+| Live demo (week 14 predictions at the gala) | A | [ ] |
 
 ---
 
