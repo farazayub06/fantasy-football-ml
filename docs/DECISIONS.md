@@ -111,3 +111,29 @@ Every important choice, why you made it, and what else you considered. Judges at
 **Decision:** For live 2026 predictions, retrain on every played game from 2020 through the most recent completed week of 2026 (updates Decision 1's "retrain on 2020-2025").
 **Why:** Recent games show players' current roles best, and they're still only past data, so there's no leakage. The 2025 test score stays the reported benchmark.
 **Alternatives considered:** Train on 2020-2025 only (ignores this season's role changes).
+
+### 2026-11-29 · Injury features tested, not kept · Preston
+
+**Decision:** Keep feature set v2 (26 features). Tested and not kept: same-position injury features (`teammates_out`, `vacated_tgt_share`, `vacated_car_share`) and `starting_qb_out`. Also tested and rejected: dropping the 4 efficiency features.
+**Why:** On the 2024 check (train 2020-2023, real-role MAE, linear regression), no change lowered overall MAE: v2 5.080; v2 + injury 5.093 (WR improved 5.217 → 5.198, but TE worsened 3.855 → 3.942); v2 + starting QB out 5.080 (no change, one extra feature); v2 − efficiency 5.090. Rule: keep a change only if it lowers overall MAE; in a tie, keep the simpler set.
+**Likely reasons:** A teammate's absence mostly helps the next man up, but a linear model gives every player the same weight; for TEs, vacated carry share is almost always 0, which makes the fit unstable.
+**Alternatives considered:** Injury features for WRs only (small gain, but choosing features position by position from one season risks overfitting 2024).
+**Effect on results:** None on the model; injury data is still used for the live Out filter.
+
+### 2026-11-29 · Final model: median linear regression · Preston
+
+**Decision:** Replace linear regression (mean) with median linear regression (`QuantileRegressor(quantile=0.5, alpha=0)`, same per-position setup and blank handling) on feature set v2. Model frozen 2026-11-29. Replaces the 2026-11-20 "Final model: linear regression" decision.
+**Why:** Fantasy points are right-skewed (TD spikes), so a model aimed at the mean guesses too high in typical games and for backups, while MAE rewards predicting the median. On the 2024 check (real-role, v2): median linear 4.999, gradient boosting with absolute-error loss 5.049, mean linear 5.080. Median beats mean at RB, WR and TE; slightly worse at QB (6.303 vs 6.272), whose scores are less skewed.
+**Alternatives considered:** Gradient boosting (absolute error), close but worse and harder to explain; mean linear regression (previous model).
+**Effect on results:** 2025 test (scored once, after the freeze), real-role MAE: 4.98 vs Baseline 2 5.55 (−10.3%); QB 6.74 (−8.7%), RB 5.67 (−9.4%), WR 4.81 (−10.8%), TE 3.75 (−12.0%). All players: 4.26 vs 4.72 (−9.7%). The week 12 live predictions were made earlier with the mean linear model and stay as committed.
+
+### 2026-11-29 · Live predictions skip players ruled Out · Preston
+
+**Decision:** From week 13 on, players whose own final injury report status is Out (`self_out = 1`) get no prediction.
+**Why:** They won't play, so a prediction is meaningless (e.g. week 12 included a player already ruled Out). The status is published before kickoff, so this uses no future information.
+**Limitations:** Live predictions are made Tuesday, before final reports; rerun the filter closer to game day when possible (e.g. for the gala demo).
+
+### 2026-11-29 · Red-zone share not built · Preston
+
+**Decision:** Freeze the model without red-zone / goal-line share features; list them as the first future direction.
+**Why:** Building them needs the full play-by-play download and new feature code (several hours) on freeze day, the injury features showed that targeted features don't guarantee gains, and touchdowns are largely luck. Time went to required work (`src/`, live scoring, poster).

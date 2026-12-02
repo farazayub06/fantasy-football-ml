@@ -63,6 +63,37 @@ Both partners add an entry at the end of **every** work session, newest at the t
 
 ## Entries
 
+### 2026-11-29 · Preston · Phase 5 (v3 tests, model choice, freeze)
+
+**What I did:**
+- Downloaded weekly injury reports (`nfl.load_injuries`, 2020-2026, weeks 1-12 of 2026 covered) in notebook 01
+- Built injury candidates in notebook 04: `teammates_out` (same-position teammates ruled Out), `vacated_tgt_share` and `vacated_car_share` (their recent shares, from their last game before the missed week via `merge_asof`), `starting_qb_out` (an Out QB averaging 20+ attempts), and `self_out` (player himself Out; identifier for the live filter). 15.7% of player-games had a same-position teammate Out
+- Notebook 05: made v2 explicit (`FEATURES_V2`, 26 features), ran an ablation and a model comparison on the 2024 check, froze the final model, rescored 2025 once
+- Added a guard so a week's prediction file can never be overwritten
+
+**How we tested:** every feature set and model trained on 2020-2023 and scored on 2024 real-role players with the same function (MAE by position and overall). Keep a feature change only if it lowers overall MAE; ties go to the simpler option. 2025 untouched until the model was frozen, then scored once.
+
+**Numbers / results:**
+- Ablation (linear regression, 2024 real-role ALL MAE): v2 5.080 · − efficiency 5.090 · + injury 5.093 · + starting QB out 5.080 · + injury + QB out 5.093 · − efficiency + injury + QB out 5.105
+- Model choice (v2, 2024 real-role): median linear **4.999** · gradient boosting (absolute error) 5.049 · mean linear 5.080
+- **2025 test, final model (median linear), real-role:** ALL 4.98 vs Baseline 2 5.55 (−10.3%); QB 6.74 (−8.7%), RB 5.67 (−9.4%), WR 4.81 (−10.8%), TE 3.75 (−12.0%). All players: 4.26 vs 4.72 (−9.7%)
+- Other models on 2025 real-role ALL: mean linear 5.11, gradient boosting 5.20, Baseline 1 6.55
+
+**What surprised me:**
+- Injury features gave no net gain: they helped WRs a little but hurt TEs
+- Switching what the model aims for (median instead of mean) beat every feature change; it fixed the bias from the error analysis
+- Median is slightly worse for QBs, whose scores are less skewed
+
+**Problems or open questions:**
+- Week 12 live predictions came from the earlier mean-linear model (committed before kickoff); week 13 on uses the frozen median model
+- Red-zone share not built (future direction)
+
+**Saved for the poster:**
+- `reports/tables/v3_ablation_2024.csv` (with vs without injury features), `reports/tables/model_choice_2024.csv`, updated `model_comparison.csv` / `_wide.csv`, updated `reports/figures/mae_by_position.png`
+
+**Next step:**
+- Rerun notebook 07 on 2025 with the final model; start `src/`
+
 ### 2026-11-27 · Preston · Phase 5 (error analysis: results)
 
 **What I did:**
