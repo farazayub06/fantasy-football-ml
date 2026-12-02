@@ -63,6 +63,39 @@ Both partners add an entry at the end of **every** work session, newest at the t
 
 ## Entries
 
+### 2026-12-01 · Preston · Phase 4 (week 12 live results)
+
+**What I did:**
+- Refreshed data through 2026 week 12 (notebooks 01 → 02)
+- Created `notebooks/08_live_scoring.ipynb`: joins each committed prediction file to actual points once all its games are played, scores only players who played, rebuilds `reports/tables/live_season_record.csv`, and plots `reports/figures/live_week12.png`
+- Week 12 predictions were made with the pre-freeze model (mean linear regression, feature set v2) and committed Nov 25, 7:46 pm ET, before kickoff
+
+**Numbers / results (week 12, real-role players, MAE):**
+
+| Position | Games | Model | Baseline 2 | Model vs baseline |
+|---|---|---|---|---|
+| QB | 28 | 6.36 | 6.68 | −4.8% error |
+| RB | 60 | 6.57 | 6.59 | −0.3% |
+| WR | 109 | 4.81 | 5.23 | −8.1% |
+| TE | 63 | 3.76 | 4.57 | −17.7% |
+| ALL | 260 | 5.13 | 5.54 | −7.5% |
+
+- Biggest misses (all touchdown games, normal snap shares 73-75%): Rhamondre Stevenson 10.1 → 42.0 (4 TDs), Jahmyr Gibbs 20.7 → 48.2 (3 rushing TDs; baseline 28.5 was closer), DeVonta Smith 15.9 → 43.0 (2 receiving TDs)
+
+**What surprised me:**
+- The live improvement (−7.5%) almost exactly matches the same model's 2025 test result (−7.9%)
+- RB was a near tie this week, unlike 2025 (−7.8%)
+
+**Problems or open questions:**
+- One week is a small sample (QB only 28 games); it supports the 2025 result rather than replacing it
+- All three biggest misses were TD spikes, consistent with H4
+
+**Saved for the poster:**
+- `reports/figures/live_week12.png`, `reports/tables/live_season_record.csv` ("real-world test" figure)
+
+**Next step:**
+- Predict week 13 with the frozen median model + Out filter; commit before Thursday's first game
+
 ### 2026-11-29 · Preston · Phase 5 (v3 tests, model choice, freeze)
 
 **What I did:**
