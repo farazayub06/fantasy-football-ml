@@ -2,7 +2,7 @@
 
 Every column we keep: name, meaning, where it came from. Partner A maintains this.
 
-Data files are **not in Git** (`data/raw/` and `data/processed/*.parquet` are gitignored). Rebuild them by running the notebooks in order: `01_load_data` → `02_clean_data` → `04_features` (`03_exploration` is optional).
+Data files are **not in Git** (`data/raw/` and `data/processed/*.parquet` are gitignored). Rebuild them by running the notebooks in order: `01_load_data` → `02_clean_data` → `04_features` (`03_exploration` is optional), or with one command from the repo folder: `python -m src.pipeline.weekly_update` (same logic, in `src/`).
 
 ---
 

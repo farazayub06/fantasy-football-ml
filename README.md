@@ -48,4 +48,9 @@ Notebooks run locally in **VS Code** (Jupyter notebooks), Python 3.10+.
    source .venv/bin/activate        # Windows: .venv\Scripts\activate
    pip install -r requirements.txt
    ```
-3. Open a notebook in VS Code, pick the `.venv` kernel (top right), and run the notebooks in order: `01_load_data` → `02_clean_data` → `04_features` → `05_baselines_models` (`03_exploration` is optional; `06_feature_importance` and `07_error_analysis` are analysis). Data files are rebuilt locally and are not in Git
+3. **Weekly predictions in one command** (run from the repo folder on Tuesday or Wednesday, after Monday Night Football):
+   ```bash
+   python -m src.pipeline.weekly_update
+   ```
+   It downloads the newest data, cleans it, builds the features, trains the final model on every played game, and saves `predictions/2026/week_XX.csv` for the next unplayed week (players ruled Out are skipped). An existing week's file is never overwritten. Add `--skip-download` to reuse the data already in `data/raw/`.
+4. **Notebooks** (the full analysis): open one in VS Code, pick the `.venv` kernel (top right), and run them in order: `01_load_data` → `02_clean_data` → `04_features` → `05_baselines_models`. `03_exploration` is optional; `06_feature_importance`, `07_error_analysis`, `08_live_scoring` (scores finished weeks) and `09_poster_figures` are analysis. Data files are rebuilt locally and are not in Git
