@@ -1,0 +1,5 @@
+history,games,model_mae,baseline_mae,bias,model_vs_base_pct
+1 game,336,4.79,5.79,-1.22,17.14
+2 games,345,4.53,5.12,-0.4,11.46
+3 games,345,4.69,5.02,-1.35,6.63
+4+ games,3067,5.08,5.64,-1.04,9.84

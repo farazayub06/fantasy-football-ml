@@ -1,0 +1,4 @@
+role_change,games,model_mae,baseline_mae,bias,model_vs_base_pct
+role shrank,311,5.44,6.3,4.02,13.65
+stable,3554,4.87,5.46,-1.21,10.78
+role grew,228,5.99,5.95,-5.02,-0.64

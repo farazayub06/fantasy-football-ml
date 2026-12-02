@@ -1,0 +1,11 @@
+player_display_name,position,team,opponent_team,week,pred,fantasy_points_ppr,fantasy_points_ppr_last3,tds,offense_pct_last3,offense_pct
+Patrick Mahomes,QB,KC,PHI,2,21.39,22.08,26.02,2 TD,1.0,1.0
+Jayden Daniels,QB,WAS,CHI,6,20.75,21.64,18.99,3+ TD,1.0,1.0
+Patrick Mahomes,QB,KC,WAS,8,21.97,22.96,28.15,3+ TD,0.93,1.0
+Jordan Love,QB,GB,WAS,2,19.66,20.88,15.92,2 TD,1.0,1.0
+Dak Prescott,QB,DAL,KC,13,19.34,20.6,22.26,2 TD,1.0,1.0
+Jalen Hurts,QB,PHI,NYG,6,19.12,20.62,22.65,2 TD,1.0,1.0
+Matthew Stafford,QB,LA,DET,15,19.34,20.92,19.26,2 TD,0.94,1.0
+Jared Goff,QB,DET,CIN,5,18.5,20.12,19.79,3+ TD,0.96,1.0
+Drake Maye,QB,NE,NYG,13,18.72,20.48,16.5,2 TD,1.0,1.0
+Dak Prescott,QB,DAL,WAS,7,21.45,23.26,27.19,3+ TD,1.0,1.0

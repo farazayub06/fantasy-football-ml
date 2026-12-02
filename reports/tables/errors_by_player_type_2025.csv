@@ -1,0 +1,9 @@
+position,real_role,games,model_mae,baseline_mae,bias,model_vs_base_pct
+QB,False,63,3.9,3.78,-2.24,-3.08
+QB,True,520,6.74,7.38,0.29,8.58
+RB,False,577,2.21,2.35,-1.16,5.9
+RB,True,854,5.67,6.26,-1.72,9.47
+TE,False,163,1.63,1.62,-0.79,-0.51
+TE,True,987,3.75,4.26,-1.03,11.98
+WR,False,534,1.8,1.95,-1.13,7.61
+WR,True,1732,4.81,5.39,-1.08,10.83
