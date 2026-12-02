@@ -220,7 +220,7 @@ Only if Phases 3-5 are done by Sat Nov 28. Otherwise, list it as a future direct
 ## Phase 7: Final results & poster (Nov 29-Dec 3 · everything due Thu Dec 3)
 
 **Both**
-- [ ] Freeze the model (Sun Nov 29); rescore 2025 once with the final version; add the week 12 live results (Tue Dec 1)
+- [x] Freeze the model (Sun Nov 29); rescore 2025 once with the final version; add the week 12 live results (Tue Dec 1) · median linear regression on v2; 2025 real-role −10.3%; week 12 live −7.5%
 - [ ] Fill every row of `docs/POSTER_EVIDENCE.md`
 - [ ] Draft the poster together; each partner writes their own sections first
 - [ ] Have someone outside the project read the poster and ask questions
