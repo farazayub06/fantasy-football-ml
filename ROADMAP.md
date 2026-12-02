@@ -165,12 +165,12 @@ Week 12 is the only week scored before the Dec 3 deadline. Keep predicting each 
 
 **Partner A (Monday night / Tuesday)**
 - [ ] Run the weekly pipeline after Monday Night Football
-- [x] Commit the week's predictions to `predictions/2026/week_XX.csv` **before Thursday's game** (the commit timestamp proves you predicted in advance) · week 12 committed Nov 25, 7:46 pm ET
+- [x] Commit the week's predictions to `predictions/2026/week_XX.csv` **before Thursday's game** (the commit timestamp proves you predicted in advance) · week 12 committed Nov 25, 7:46 pm ET; week 13 committed Dec 1, 11:03 pm ET
 
 **Partner B (after the games)**
-- [ ] Score last week's predictions: MAE by position, model vs baseline
-- [ ] Add the week to `reports/tables/live_season_record.csv`
-- [ ] Note the 3 biggest misses and why they happened (injury? touchdown spike? blowout?)
+- [x] Score last week's predictions: MAE by position, model vs baseline · week 12 (`notebooks/08_live_scoring.ipynb`)
+- [x] Add the week to `reports/tables/live_season_record.csv`
+- [x] Note the 3 biggest misses and why they happened (injury? touchdown spike? blowout?) · week 12: all three were TD spikes
 
 > 🔬 **Research checkpoint 4: Live record** *(week 12 by Tue Dec 1)*
 > - One research log line: week, model MAE, baseline MAE, biggest miss and its cause

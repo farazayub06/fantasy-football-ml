@@ -32,8 +32,8 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 |---|---|---|---|---|
 | **Main table: MAE by model and position** | 3 | B | `reports/tables/model_comparison_wide.csv` (final model = median linear regression; updated 2026-11-29), long form `model_comparison.csv` | [x] |
 | Figure: MAE by position, baseline vs best model | 3 | B | `reports/figures/mae_by_position.png` (median model, updated 2026-11-29) | [x] |
-| Figure: live 2026 MAE week by week, model vs baseline | 4 | B | `reports/figures/` | [ ] |
-| Figure: top features by position | 5 | B | `reports/figures/feature_importance_top10.png` (data: `reports/tables/feature_importance.csv`, `group_importance.csv`) | [x] |
+| Figure: live 2026 MAE, model vs baseline | 4 | B | `reports/figures/live_week12.png` (week 12; data `reports/tables/live_season_record.csv`, `notebooks/08_live_scoring.ipynb`) | [x] |
+| Figure: top features by position | 5 | B | `reports/figures/feature_importance_top10.png` (final median model; QB panel labeled as an artifact, see DECISIONS 2026-12-02; data: `reports/tables/feature_importance.csv`, `group_importance.csv`) | [x] |
 | Table: with vs without injury features | 5 | A | `reports/tables/v3_ablation_2024.csv` (2024 check: no net gain) | [x] |
 | *(Stretch)* Breakout detector precision | 6 | Both | | [ ] |
 
@@ -41,8 +41,8 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | Item | Checkpoint | Owner | Saved at | Done |
 |---|---|---|---|---|
 | Hypothesis vs actual results | 5 | Both | `docs/RESEARCH_LOG.md` (H1: 2026-11-20 entry; H2, H3: 2026-11-26 entry; H4: 2026-11-27 entry) | [x] |
-| 2-3 player examples (big hits and misses, with reasons) | 5 | B | `reports/tables/biggest_misses_2024.csv` (draft); candidates in "Planned poster examples" below | [ ] |
-| Where the model fails (error analysis) | 5 | B | `notebooks/07_error_analysis.ipynb`; `reports/tables/errors_by_*_2024.csv`; summary in `docs/RESEARCH_LOG.md` (2026-11-27). Rerun on 2025 after the model freeze | [x] |
+| 2-3 player examples (big hits and misses, with reasons) | 5 | B | `reports/tables/biggest_misses_2025.csv`, `best_predictions_2025.csv`; chosen examples in "Planned poster examples" below | [ ] |
+| Where the model fails (error analysis) | 5 | B | `notebooks/07_error_analysis.ipynb`; final: `reports/tables/errors_by_*_2025.csv` (median model, 2025); decision run: `errors_by_*_2024.csv` | [x] |
 | 3 limitations | 7 | Both | | [ ] |
 | 3 future directions | 7 | Both | | [ ] |
 
@@ -52,22 +52,25 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | QR code to the GitHub repo | A | [ ] |
 | 60-second pitch, practiced | Both | [ ] |
 | Answers to likely questions | Both | [ ] |
-| Live demo (optional) | A | [ ] |
+| Live demo (week 14 predictions at the gala) | A | [ ] |
 
 ---
 
 ## Planned poster examples (biggest misses)
 
-From the 2024 error analysis (`notebooks/07_error_analysis.ipynb`, cell 7). All 15 biggest misses were touchdown games (14 with 2+ TDs), and all were large underpredictions, so the examples illustrate H4: TD spikes and sudden role changes are where the model fails.
+**Use the 2025 examples** (headline season, final median model; `notebooks/07_error_analysis.ipynb` run with `EVAL_SEASON = 2025`, saved as `reports/tables/biggest_misses_2025.csv`). All 15 biggest 2025 misses were touchdown games, and all were large underpredictions, so the examples illustrate H4: TD spikes and sudden role changes are where the model fails. One example per type of failure:
 
-| Player | Game | Predicted → actual | Why it was missed |
+| Player | Game | Predicted → actual | Type of miss |
 |---|---|---|---|
-| Jauan Jennings (WR, SF) | 2024 week 3 vs LA | 8.1 → 46.5 | 3+ TDs **and** a role jump (snap % 52% → 85%) |
-| Zach Charbonnet (RB, SEA) | 2024 week 14 vs ARI | 8.1 → 38.3 | Backup suddenly starting (snap % 38% → 80%), 2 TDs |
-| Ja'Marr Chase (WR, CIN) | 2024 week 10 vs BAL | 17.2 → 55.4 | Star's ceiling game: model expected a good game but can't foresee 3+ TDs |
+| Jahmyr Gibbs (RB, DET) | 2025 week 12 vs NYG | 15.1 → 55.4 | **TD spike:** 3+ TDs with a normal role (snap % 63% → 74%) |
+| Malik Willis (QB, GB) | 2025 week 17 vs BAL | 3.9 → 31.5 | **Backup forced to start:** snap % 29% → 83% |
+| Rico Dowdle (RB, CAR) | 2025 week 5 vs MIA | 5.3 → 32.4 | **Role jump:** snap % 36% → 67% |
+| Patrick Mahomes (QB, KC) | 2025 week 8 vs WAS | 22.0 → 23.0 | **Very right:** 3+ TD game predicted within 1 point, while the baseline (28.2) missed by 5.2 (`reports/tables/best_predictions_2025.csv`) |
+
+**Key message for the Discussion section (2025, final model):** predicting the typical (median) game makes the model much better in normal weeks and slightly worse in touchdown weeks. In no-TD games (69% of real-role games) MAE is 3.58 vs the baseline's 4.57 (+21.6%); in 1, 2 and 3+ TD games the baseline is 3-6% better. Because most weeks are normal, the net result is −10.3%.
 
 **Before the poster:**
-- Check the injury news for those weeks before stating a cause (the snap-% jumps suggest a teammate was out)
-- After the model freeze, rerun notebook 07 with `EVAL_SEASON = 2025` and decide whether to use 2025 examples instead (2025 is the headline season)
-- Consider adding one "very right" example (a big game the model predicted well) for balance
+- Check the injury news for the Willis and Dowdle weeks before stating a cause (the snap-% jumps suggest a teammate was out)
+- Note for the caption: all 10 most accurate 20+ point predictions were QBs. For a starting QB, 20 points is a normal game; for RB/WR/TE it's a boom game. The model is accurate when a big game is the player's normal game
 
+**Backup (2024 run, old mean-linear model, `reports/tables/biggest_misses_2024.csv`):** Jauan Jennings 2024 wk 3 (8.1 → 46.5; 3+ TDs, snap % 52% → 85%), Zach Charbonnet wk 14 (8.1 → 38.3; snap % 38% → 80%), Ja'Marr Chase wk 10 (17.2 → 55.4; 3+ TDs).

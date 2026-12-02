@@ -63,6 +63,44 @@ Both partners add an entry at the end of **every** work session, newest at the t
 
 ## Entries
 
+### 2026-12-02 · Preston · Phase 5 (final model: 2025 error analysis + feature importance)
+
+**What I did:**
+- Reran `notebooks/07_error_analysis.ipynb` on 2025 with the final model (median linear regression, v2 features, trained 2020-2024). The model was frozen 2026-11-29, so no decisions come from this run. Saved `reports/tables/errors_by_*_2025.csv`, `biggest_misses_2025.csv`, `best_predictions_2025.csv`
+- Reran `notebooks/06_feature_importance.ipynb` with the final model (still trained 2020-2023, measured on 2024 real-role). Updated `feature_importance.csv`, `group_importance.csv`, `feature_importance_top10.png`
+- Both notebooks now use an explicit v2 feature list (26) and treat `self_out` as an identifier
+
+**Numbers / results: error analysis (2025, real-role, final model):**
+- History: 1 game 4.79 (+17.1% vs baseline) · 2 games 4.53 (+11.5%) · 3 games 4.69 (+6.6%) · 4+ games 5.08 (+9.8%). Early weeks still not harder
+- Touchdowns: 0 TD 3.58 vs baseline 4.57 (+21.6%, bias +1.58) · 1 TD 7.02 vs 6.64 (−5.7%) · 2 TD 9.46 vs 9.18 (−3.0%) · 3+ TD 12.17 vs 11.74 (−3.7%). No-TD games are 69% of games
+- Role change: shrank 5.44 (+13.7%) · stable 4.87 (+10.8%) · grew 5.99 vs 5.95 (−0.6%, bias −5.0): a backup suddenly starting is the one group where the baseline wins
+- Backups (model vs baseline): QB −3.1% (63 games), RB +5.9%, TE −0.5%, WR +7.6%. The old mean model lost on backups in 2024 (QB −32.7%, RB −5.5%, WR −12.3%)
+- Biggest misses: all TD games. Poster examples: Jahmyr Gibbs wk 12 (15.1 → 55.4, TD spike), Malik Willis wk 17 (3.9 → 31.5, backup QB starting, snap % 29% → 83%), Rico Dowdle wk 5 (5.3 → 32.4, snap % 36% → 67%). Very right: Patrick Mahomes wk 8 (22.0 → 23.0; baseline 28.2). All 10 most accurate 20+ point predictions were QBs
+
+**Numbers / results: feature importance (final model, 2024 real-role):**
+- Groups (QB / RB / TE / WR): usage 0.348 / 0.420 / 0.970 / 0.828 · history 0.158 / 0.563 / 0.139 / 0.473 · production 0.090 / 0.346 / −0.003 / −0.005 · efficiency 0.174 / −0.006 / 0.001 / 0.007 · matchup 0.122 / 0.010 / 0.024 / 0.001
+- RB, WR, TE top features unchanged in substance: WR season avg, WOPR, snap %; RB season avg, carry share, rushing yards, snap %; TE targets (now #1), season avg, snap %
+- **QB panel is an artifact:** top features are receptions, targets, yards per catch. Only 3.2% of QB rows have any reception in the last 3 games (QBs catching their own tipped passes, which the NFL credits as receptions; one catch shows up in up to 3 rows). The median model put huge, opposite-sign weights on these rare values (WOPR +142.8, receptions +32.0, targets −22.5, air yards share −17.7); shuffling them breaks the canceling and looks like importance
+
+**Hypotheses (final model):**
+- H2: still supported for WR and TE (usage far ahead); RB: history now slightly ahead of usage, but usage ≫ production and efficiency, so "usage > touchdowns/efficiency" holds. QB: not interpretable (artifact)
+- H3: unchanged for RB, WR, TE; QB inconclusive
+- H4: TD spikes and role jumps confirmed on 2025; early weeks not supported
+
+**What surprised me:**
+- The median model wins big in normal weeks and loses slightly in TD weeks; the net is −10.3%
+- It fixed most of the backup weakness
+- Permutation importance can be fooled by rare, mostly-zero features with large weights
+
+**Problems or open questions:**
+- QB model over-weights receiving features (option 2, a QB-only feature set tested on 2024, deferred; see DECISIONS)
+
+**Saved for the poster:**
+- `reports/tables/errors_by_*_2025.csv`, `biggest_misses_2025.csv`, `best_predictions_2025.csv`, `reports/figures/feature_importance_top10.png` (final model, with QB note)
+
+**Next step:**
+- Missing poster items (seasons/rows table, last-week scatter, pipeline diagram), `src/`, poster draft
+
 ### 2026-12-01 · Preston · Phase 4 (week 12 live results)
 
 **What I did:**
