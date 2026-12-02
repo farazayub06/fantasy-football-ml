@@ -13,16 +13,16 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | Item | Checkpoint | Owner | Saved at | Done |
 |---|---|---|---|---|
 | Data sources (nflverse player stats, schedules, snap counts) | 1 | A | `data/DATA_DICTIONARY.md` (sections 1-2) | [x] |
-| Table: seasons, rows, players, columns after cleaning | 1 | A | `reports/tables/` (numbers so far in `docs/RESEARCH_LOG.md`, 2026-10-29 Phase 1 entry; table not saved yet) | [ ] |
+| Table: seasons, rows, players, columns after cleaning | 1 | A | `reports/tables/data_summary.csv` (`notebooks/09_poster_figures.ipynb`) | [x] |
 | Figure: PPR points distribution by position | 1 | B | `reports/figures/ppr_by_position.png` | [x] |
-| Figure: last week vs this week scatter + correlation | 1 | B | `reports/figures/` (correlations in `docs/RESEARCH_LOG.md`, 2026-10-29 exploration entry; figure not saved yet) | [ ] |
+| Figure: last week vs this week scatter + correlation | 1 | B | `reports/figures/last_week_scatter.png` (`notebooks/09_poster_figures.ipynb`) | [x] |
 | Data issues found (missing values, junk rows) | 1 | A | `docs/RESEARCH_LOG.md` (2026-10-15, 2026-10-29 entries); `docs/DECISIONS.md` (missing snap counts) | [x] |
 
 ## Methods
 | Item | Checkpoint | Owner | Saved at | Done |
 |---|---|---|---|---|
 | Table: features, groups, formulas, positions | 2 | A | `data/DATA_DICTIONARY.md` (section 3, Features) | [x] |
-| Pipeline diagram (data → features → model → weekly predictions) | 2 | A | `reports/figures/` | [ ] |
+| Pipeline diagram (data → features → model → weekly predictions) | 2 | A | `reports/figures/pipeline_diagram.png` (`notebooks/09_poster_figures.ipynb`) | [x] |
 | How leakage was prevented | 2 | B | `docs/RESEARCH_LOG.md` (leakage columns + Jefferson check); `data/DATA_DICTIONARY.md` (section 5) | [x] |
 | Train/test/live split (2020-24 / 2025 / 2026) | 2 | B | `docs/DECISIONS.md` (2026-11-19 Train/test split) | [x] |
 | Models and baselines used | 3 | B | `notebooks/05_baselines_models.ipynb`; `docs/DECISIONS.md` (2026-11-29 Final model: median linear regression); model choice on 2024: `reports/tables/model_choice_2024.csv` | [x] |
