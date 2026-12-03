@@ -35,6 +35,23 @@ NICE = {                                                                   # rea
 
 st.set_page_config(page_title="Fantasy Football ML", layout="wide")  # browser tab title; use full width on laptops
 
+st.markdown("""<style>
+[class*="st-key-card_"], [data-testid="stMetric"] {          /* every panel and number card */
+    border: 1px solid rgba(128, 128, 128, 0.25) !important;  /* thin, soft border (works in light and dark mode) */
+    border-radius: 14px !important;                          /* rounded corners */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);               /* faint shadow so panels lift off the page */
+}
+[class*="st-key-card_"] { padding: 1.1rem 1.25rem !important; }  /* room inside panels */
+[data-testid="stMetric"] { padding: 0.9rem 1.1rem !important; }   /* room inside number cards */
+@media (max-width: 640px) {                                  /* phones: less padding so tables fit */
+    [class*="st-key-card_"] { padding: 0.8rem 0.7rem !important; }
+}
+</style>""", unsafe_allow_html=True)                                       # page-wide styling for the panels
+
+
+def card(name):                                                            # a rounded, bordered panel
+    return st.container(border=True, key=f"card_{name}")                   # key gives it the "card_" style above
+
 
 # ---------------------------------------------------------------- data loading (cached, never crashes)
 @st.cache_data(ttl=600)                                                    # reuse for 10 minutes instead of re-reading every click
@@ -152,7 +169,8 @@ def player_page(pid):                                                      # eve
     info = row.iloc[0]                                                     # name, position, team
     extra = players[players["player_id"] == pid] if players is not None else pd.DataFrame()  # photo + injury info
 
-    photo_col, text_col = st.columns([1, 3])                               # photo left, details right (stacks on phones)
+    header = card("player_header")                                         # panel: photo + name
+    photo_col, text_col = header.columns([1, 3])                           # photo left, details right (stacks on phones)
     with photo_col:
         url = extra["headshot_url"].iloc[0] if not extra.empty and "headshot_url" in extra else None  # photo link
         if isinstance(url, str) and url.startswith("http"):                # we have a photo link
@@ -167,28 +185,30 @@ def player_page(pid):                                                      # eve
             st.warning(f"Injury report (week {int(extra['injury_week'].iloc[0])}): {status}")
 
     # --- this week's prediction (with the "no prediction" cases)
-    st.subheader(f"Week {CURRENT_WEEK} prediction" if CURRENT_WEEK else "This week's prediction")
+    panel = card("player_pred")                                            # panel: this week's prediction
+    panel.subheader(f"Week {CURRENT_WEEK} prediction" if CURRENT_WEEK else "This week's prediction")
     mine = this_week[this_week["player_id"] == pid] if this_week is not None else pd.DataFrame()  # his row, if any
     if this_week is None:                                                  # no prediction files at all
-        st.info("No predictions available yet.")
+        panel.info("No predictions available yet.")
     elif mine.empty:                                                       # not in this week's file
-        st.info(f"No prediction for week {CURRENT_WEEK}. He may be on a bye, ruled Out on the injury report, "
+        panel.info(f"No prediction for week {CURRENT_WEEK}. He may be on a bye, ruled Out on the injury report, "
                 "or hasn't played in the last 3 weeks.")
     elif not mine["real_role"].iloc[0]:                                    # backup / limited role
-        st.info("No prediction available: this player hasn't had a regular role recently "
+        panel.info("No prediction available: this player hasn't had a regular role recently "
                 "(under 25% of snaps over his last 3 games), and the model only reports players with a real role.")
     else:                                                                  # normal case
         p = mine.iloc[0]                                                   # his prediction row
-        c1, c2, c3 = st.columns(3)                                         # 3 numbers side by side (stack on phones)
+        c1, c2, c3 = panel.columns(3)                                      # 3 numbers side by side (stack on phones)
         c1.metric("Our prediction", f"{p['pred_model']:.1f} pts")          # the model
         c2.metric("Baseline (last 3 avg)", f"{p['pred_baseline2']:.1f} pts")  # the baseline
         c3.metric("Opponent", p["opponent_team"])                          # who he plays
 
     # --- recent games
     mine_games = games[games["player_id"] == pid].sort_values("week") if games is not None else pd.DataFrame()
-    st.subheader("Last 3 games")
+    panel = card("player_last3")                                           # panel: last 3 games
+    panel.subheader("Last 3 games")
     if mine_games.empty:                                                   # no 2026 games
-        st.info("No games played this season yet.")
+        panel.info("No games played this season yet.")
     else:
         last3 = mine_games.tail(3).copy()                                  # most recent 3
         last3["game"] = "Wk " + last3["week"].astype(str)                  # short bar labels (opponent in the tooltip)
@@ -198,16 +218,17 @@ def player_page(pid):                                                      # eve
                         tooltip=["game", "opponent_team", alt.Tooltip("fantasy_points_ppr:Q", format=".1f"),
                                  alt.Tooltip("offense_pct:Q", format=".0%", title="snap %")])
                 .properties(height=200))
-        st.altair_chart(bars, width="stretch")                             # small bar chart
+        panel.altair_chart(bars, width="stretch")                          # small bar chart
         snap = last3["offense_pct"].iloc[-1]                               # snap share last game
         if pd.notna(snap):
-            st.caption(f"Snap share last game: {snap:.0%}")
+            panel.caption(f"Snap share last game: {snap:.0%}")
 
     # --- season panel: earlier predictions vs actual scores
-    st.subheader("This season: predictions vs actual")
+    panel = card("player_season")                                          # panel: season so far
+    panel.subheader("This season: predictions vs actual")
     mine_preds = preds[(preds["player_id"] == pid) & preds["real_role"]] if preds is not None else pd.DataFrame()
     if mine_games.empty and mine_preds.empty:                              # nothing to show
-        st.info("No 2026 data for this player.")
+        panel.info("No 2026 data for this player.")
         return
     actual = mine_games[["week", "opponent_team", "fantasy_points_ppr"]] if not mine_games.empty else \
         pd.DataFrame(columns=["week", "opponent_team", "fantasy_points_ppr"])
@@ -227,11 +248,11 @@ def player_page(pid):                                                      # eve
                                     legend=alt.Legend(orient="bottom", title=None)),
                     tooltip=["week", "series", alt.Tooltip("points:Q", format=".1f")])
             .properties(height=260))
-    st.altair_chart(line, width="stretch")                                 # chart of the season
+    panel.altair_chart(line, width="stretch")                              # chart of the season
 
     predicted = season.dropna(subset=["pred_model"]).copy()                # only weeks we predicted
     if predicted.empty:                                                    # no earlier predictions
-        st.caption("No live predictions for this player yet (live predictions started in week 12).")
+        panel.caption("No live predictions for this player yet (live predictions started in week 12).")
     else:
         predicted["Missed by"] = (predicted["pred_model"] - predicted["fantasy_points_ppr"]).abs().round(1)  # error
         table = predicted.rename(columns={"week": "Week", "opponent_team": "Opp",                 # readable names
@@ -239,18 +260,33 @@ def player_page(pid):                                                      # eve
         table = table[["Week", "Opp", "Predicted", "Actual", "Missed by"]]                     # columns to show
         for c in ["Predicted", "Actual", "Missed by"]:                                          # numbers -> text, blank -> dash
             table[c] = table[c].map(lambda v: "—" if pd.isna(v) else f"{v:.1f}")
-        st.dataframe(table, hide_index=True, width="stretch")                                   # small table
-        st.caption("— under Actual = game not played yet.")
+        panel.dataframe(table, hide_index=True, width="stretch")                                # small table
+        panel.caption("— under Actual = game not played yet.")
 
 
 # ---------------------------------------------------------------- tab: home
 def home_tab():
+    intro = card("home_intro")                                             # panel: question + search
+    with intro:
+        home_intro()
+    c1, c2, c3 = st.columns(3)                                             # headline numbers (each its own card)
+    home_metrics(c1, c2, c3)
+    with card("home_guide"):                                               # panel: guide to the tabs
+        st.markdown("**What's here**\n"
+                    "- **This Week**: every prediction for the upcoming games, made before kickoff\n"
+                    "- **Results**: how much better than the baseline the model is, on 2025 and live in 2026\n"
+                    "- **How it works**: the data, the model, what it relies on, and where it fails")
+        st.caption(f"Data: nflverse. Code and full write-up: [GitHub]({REPO_URL})")
+
+
+def home_intro():                                                          # research question + search box
     st.markdown("### Can machine learning beat a simple average at predicting fantasy points?")  # the research question
     st.write("We predict every QB, RB, WR and TE's PPR fantasy points each week, and compare against a simple "
              "baseline: the player's average over his last 3 games.")
     search_box("search_home")                                              # start here: find a player
 
-    c1, c2, c3 = st.columns(3)                                             # headline numbers
+
+def home_metrics(c1, c2, c3):                                              # the 3 headline numbers
     if comparison is not None:                                             # 2025 test result
         r = comparison[(comparison["players"] == "real_role") & (comparison["position"] == "ALL")]
         if not r.empty:
@@ -263,18 +299,17 @@ def home_tab():
     if this_week is not None:                                              # this week's predictions
         c3.metric(f"Week {CURRENT_WEEK} predictions", f"{int(this_week['real_role'].sum())} players")
 
-    st.markdown("**What's here**\n"                                       # quick guide to the tabs
-                "- **This Week**: every prediction for the upcoming games, made before kickoff\n"
-                "- **Results**: how much better than the baseline the model is, on 2025 and live in 2026\n"
-                "- **How it works**: the data, the model, what it relies on, and where it fails")
-    st.caption(f"Data: nflverse. Code and full write-up: [GitHub]({REPO_URL})")
-
 
 # ---------------------------------------------------------------- tab: this week
 def this_week_tab():
     if this_week is None or this_week.empty:                               # nothing committed yet
         st.info("No predictions available yet.")
         return
+    with card("week"):                                                     # panel: the whole table section
+        this_week_body()
+
+
+def this_week_body():                                                      # contents of the This Week panel
     st.markdown(f"### Week {CURRENT_WEEK} predictions")
     st.caption("Committed to GitHub before kickoff (see the commit history). Only players with a real role are listed.")
     search_box("search_week", "Open a player")                             # jump straight to a player
@@ -295,7 +330,8 @@ def this_week_tab():
     table = table.sort_values("pred_model", ascending=False).reset_index(drop=True)  # best projection first
     show = pd.DataFrame({"Player": table["player_display_name"] + " · " + table["position"],   # name + position in one column
                          "Pred": table["pred_model"], "Base": table["pred_baseline2"]})        # 3 columns fit a phone
-    narrow = {c: st.column_config.NumberColumn(width="small", format="%.1f") for c in ["Pred", "Base"]}  # short number columns
+    narrow = {c: st.column_config.NumberColumn(width=60, format="%.1f") for c in ["Pred", "Base"]}  # short number columns (pixels)
+    narrow["Player"] = st.column_config.TextColumn(width=165)              # fixed width so all 3 columns fit a phone
     event = st.dataframe(show, hide_index=True, width="stretch", height=460, column_config=narrow,
                          on_select="rerun", selection_mode="single-row",   # tapping a row selects it
                          key=f"week_table_{st.session_state.table_version}")
@@ -308,15 +344,22 @@ def this_week_tab():
 
 # ---------------------------------------------------------------- tab: results
 def results_tab():
+    with card("results_2025"):                                             # panel: 2025 test
+        results_2025()
+    with card("results_live"):                                             # panel: live record
+        results_live()
+
+
+def results_2025():                                                        # 2025 test section
     if comparison is None:                                                 # results file missing
         st.info("Results not available yet.")
     else:
         rr = comparison[comparison["players"] == "real_role"]              # headline group
         all_row = rr[rr["position"] == "ALL"]
         if not all_row.empty:
-            st.metric("2025 test season: error vs baseline (players with a real role)",
+            st.metric("2025 test: error vs baseline",
                       pct(-all_row["Final vs B2 (%)"].iloc[0]))            # headline number
-            st.caption(f"Average points missed per game: baseline {all_row['Baseline 2: last 3 avg'].iloc[0]:.2f} → "
+            st.caption(f"Players with a real role. Average points missed per game: baseline {all_row['Baseline 2: last 3 avg'].iloc[0]:.2f} → "
                        f"our model {all_row['Linear regression (median)'].iloc[0]:.2f}")
         long = pd.concat([                                                 # model and baseline as 2 series
             rr[["position", "Baseline 2: last 3 avg"]].rename(columns={"Baseline 2: last 3 avg": "mae"}).assign(series="Baseline (last 3 avg)"),
@@ -325,6 +368,8 @@ def results_tab():
         grouped_bars(long, "position")                                     # bar chart by position
         st.caption("2025 was never used to choose the model (all choices were made on 2024), so it's a fair test.")
 
+
+def results_live():                                                        # live 2026 section
     st.markdown("### Live 2026 record")
     if live is None or live.empty:                                         # nothing scored yet
         st.info("No live weeks scored yet.")
@@ -347,6 +392,15 @@ def results_tab():
 
 # ---------------------------------------------------------------- tab: how it works
 def how_tab():
+    with card("how_pipeline"):                                             # panel: pipeline + description
+        how_pipeline()
+    with card("how_importance"):                                           # panel: feature importance
+        how_importance()
+    with card("how_fails"):                                                # panel: where it fails
+        how_fails()
+
+
+def how_pipeline():                                                        # pipeline steps and description
     st.markdown("### How it works")
     st.markdown("1. **Data:** nflverse, 2020-2026  \n2. **Clean:** QB/RB/WR/TE, regular season  \n"   # readable on any screen
                 "3. **Features:** 26, from past games only  \n4. **Split:** train 2020-24, tune 2024, test 2025  \n"
@@ -360,6 +414,8 @@ def how_tab():
         "snap %, role shares, Vegas implied team total, opponent strength), so the model never sees the future.  \n"
         "**Model:** a median linear regression, one per position, trained on 2020-2024, chosen on 2024, tested once on 2025.")
 
+
+def how_importance():                                                      # what the model relies on
     st.markdown("### What the model relies on")
     if importance is None:
         st.info("Feature importance not available.")
@@ -369,7 +425,7 @@ def how_tab():
         top["Feature"] = top["feature"].map(NICE).fillna(top["feature"])   # readable names
         bars = (alt.Chart(top).mark_bar(color=BLUE)
                 .encode(y=alt.Y("Feature:N", sort="-x", title=None, axis=alt.Axis(labelLimit=200)),  # full names
-                        x=alt.X("mae_increase:Q", title="Points of accuracy lost when scrambled"),
+                        x=alt.X("mae_increase:Q", title="Accuracy lost when scrambled (pts)"),
                         tooltip=["Feature", alt.Tooltip("mae_increase:Q", format=".3f")])
                 .properties(height=320))
         st.altair_chart(bars, width="stretch")
@@ -377,6 +433,8 @@ def how_tab():
             st.warning("QB receiving features rank high only because a few QBs caught their own tipped passes; "
                        "the model over-weights these rare values, so they aren't a real signal.")
 
+
+def how_fails():                                                           # where it fails
     st.markdown("### Where it fails")
     st.markdown(
         "- **Touchdown spikes:** in games with 2+ TDs the model guesses far too low (e.g. Jahmyr Gibbs, 2025 week 12: "
