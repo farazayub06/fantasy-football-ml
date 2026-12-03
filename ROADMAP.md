@@ -144,8 +144,8 @@ Write these on the first page of the research log. Every phase answers part of t
 
 **Partner A**
 - [ ] Fix any data problems Partner B finds
-- [ ] Build the weekly pipeline script `src/pipeline/weekly_update.py`: download newest data, rebuild features, ready for predictions
-- [ ] Add the FLEX ranking: combine RB, WR and TE predictions, sorted by predicted points
+- [x] Build the weekly pipeline script `src/pipeline/weekly_update.py`: download newest data, rebuild features, ready for predictions · one command: `python -m src.pipeline.weekly_update`
+- [ ] ~~Add the FLEX ranking: combine RB, WR and TE predictions, sorted by predicted points~~ · **skipped:** the weekly prediction file is already sorted by projected points, so managers can fill a FLEX slot directly
 
 > 🔬 **Research checkpoint 3: Does ML beat the baseline?** *(the core result)*
 > - **Table:** MAE of every model and baseline, by position. **This is the main table on your poster.**
@@ -164,7 +164,7 @@ Write these on the first page of the research log. Every phase answers part of t
 Week 12 is the only week scored before the Dec 3 deadline. Keep predicting each upcoming week through the gala for the live demo.
 
 **Partner A (Monday night / Tuesday)**
-- [ ] Run the weekly pipeline after Monday Night Football
+- [x] Run the weekly pipeline after Monday Night Football · weeks 12-13 made in notebooks 04-05; the script reproduces week 13 exactly (checked Dec 2); use the script from week 14 on
 - [x] Commit the week's predictions to `predictions/2026/week_XX.csv` **before Thursday's game** (the commit timestamp proves you predicted in advance) · week 12 committed Nov 25, 7:46 pm ET; week 13 committed Dec 1, 11:03 pm ET
 
 **Partner B (after the games)**
@@ -220,13 +220,13 @@ Only if Phases 3-5 are done by Sat Nov 28. Otherwise, list it as a future direct
 ## Phase 7: Final results & poster (Nov 29-Dec 3 · everything due Thu Dec 3)
 
 **Both**
-- [ ] Freeze the model (Sun Nov 29); rescore 2025 once with the final version; add the week 12 live results (Tue Dec 1)
+- [x] Freeze the model (Sun Nov 29); rescore 2025 once with the final version; add the week 12 live results (Tue Dec 1) · median linear regression on v2; 2025 real-role −10.3%; week 12 live −7.5%
 - [ ] Fill every row of `docs/POSTER_EVIDENCE.md`
 - [ ] Draft the poster together; each partner writes their own sections first
 - [ ] Have someone outside the project read the poster and ask questions
 
 **Partner A**
-- [ ] Clean up `src/` and the data pipeline so anyone can rerun it
+- [x] Clean up `src/` and the data pipeline so anyone can rerun it · `src/` mirrors notebooks 01, 02, 04 and 05 (final model + Out filter)
 - [ ] Write the Data and Methods sections of the poster
 
 **Partner B**
@@ -280,8 +280,10 @@ fantasy-football-ml/
 │   ├── 04_features.ipynb
 │   ├── 05_baselines_models.ipynb
 │   ├── 06_feature_importance.ipynb
-│   └── 07_error_analysis.ipynb
-├── src/
+│   ├── 07_error_analysis.ipynb
+│   ├── 08_live_scoring.ipynb
+│   └── 09_poster_figures.ipynb
+├── src/                       # run: python -m src.pipeline.weekly_update
 │   ├── features/build_features.py
 │   ├── models/train.py
 │   └── pipeline/weekly_update.py

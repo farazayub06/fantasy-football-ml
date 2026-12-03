@@ -63,6 +63,23 @@ Both partners add an entry at the end of **every** work session, newest at the t
 
 ## Entries
 
+### 2026-12-02 · Preston · Phase 7 (src/ pipeline)
+
+**What I did:**
+- Moved the weekly steps into scripts: `src/features/build_features.py` (notebook 04 logic: upcoming rows, all 26 features, injury columns, history flag), `src/models/train.py` (frozen median linear regression per position, Out filter), `src/pipeline/weekly_update.py` (download → clean → features → train → save, with the never-overwrite guard)
+- One command from the repo folder: `python -m src.pipeline.weekly_update` (`--skip-download` reuses `data/raw/`; `--out` saves to another path)
+- Checked it against the notebooks: with the same raw data it predicted week 13 and matched the committed `predictions/2026/week_13.csv` (same players, max difference ≈ 0)
+- Skipped the FLEX ranking: the prediction file is already sorted by projected points, so it adds no information
+
+**Problems or open questions:**
+- Notebooks and `src/` now contain the same logic twice; from here on, change it in `src/` first
+
+**Saved for the poster:**
+- Reproducibility claim: "anyone can rebuild our weekly predictions with one command"
+
+**Next step:**
+- Poster draft: 3-sentence summary, sections, limitations, future directions, QR code
+
 ### 2026-12-02 · Preston · Phase 5 (final model: 2025 error analysis + feature importance)
 
 **What I did:**
