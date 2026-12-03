@@ -12,6 +12,7 @@ import pandas as pd                                                       # tabl
 
 from src.features.build_features import build_features                    # feature step
 from src.models.train import train_and_predict                            # model step
+from src.pipeline.export_app_data import export_app_data                 # app data step
 
 ROOT = Path(__file__).resolve().parents[2]                                # repo root (this file is src/pipeline/...)
 RAW, PROCESSED = ROOT / "data" / "raw", ROOT / "data" / "processed"       # data folders
@@ -88,6 +89,9 @@ def main():                                                               # run 
         preds.round(2).to_csv(path, index=False)                          # save
         print(f"Saved {len(preds)} predictions to {path}")               # confirm
     print(preds.head(10).round(1).to_string(index=False))                 # top 10 projections
+
+    export_app_data(LIVE_SEASON)                                          # refresh the app's season scores, photos, injuries
+    print("Now commit predictions/ and app/data/ so the website updates")  # reminder
 
 
 if __name__ == "__main__":                                                # only when run as a script

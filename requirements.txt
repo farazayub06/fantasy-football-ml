@@ -6,3 +6,4 @@ pyarrow
 scikit-learn
 matplotlib
 ipykernel
+streamlit>=1.50
