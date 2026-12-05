@@ -18,6 +18,7 @@ Replace "Partner A" and "Partner B" with your names. Both of you share the resea
 - 🔬 **Research checkpoint** = stop and save evidence for the poster. Each one says exactly what to save and where.
 - Dates assume you start the week of **Oct 12, 2026** and work weekly. Shift them if your schedule differs.
 - **Updated Nov 25:** everything is due **Thu Dec 3**; the research gala is **Fri Dec 11**. Phases 4-8 now follow the final-stretch schedule below.
+- **Updated Dec 5:** submission extended to **Sun Dec 6, 11:59 pm**.
 
 ---
 
@@ -37,7 +38,8 @@ Replace "Partner A" and "Partner B" with your names. Both of you share the resea
 | Mon 11/30 | Finish `src/` (pipeline reproduces `week_12.csv`). Missing poster items: seasons/rows table, last-week scatter, pipeline diagram | 7 |
 | Tue 12/1 | Score week 12 (live record + figure). Predict week 13 with the frozen model. Write poster sections | 4, 7 |
 | Wed 12/2 | Full poster draft; outside reader; README results; every `docs/POSTER_EVIDENCE.md` row filled | 7 |
-| **Thu 12/3** | **Final checks; submit everything** | 7 |
+| Sat 12/5 | Outside baselines (RQ4): Sleeper projections + Vegas-tilted baseline on 2025 ✔ (model 4.98 vs Sleeper 5.00) | 5 |
+| **Sun 12/6** | **Final checks; submit everything by 11:59 pm** (deadline extended from Thu 12/3) | 7 |
 | Fri 12/4 - Thu 12/10 | Pitch, walkthrough, Q&A prep, QR code. Score week 13 (around Tue 12/8). Commit week 14 predictions before Thu 12/10 for the live demo | 8 |
 | **Fri 12/11** | **Research gala** | 8 |
 
@@ -50,7 +52,7 @@ Write these on the first page of the research log. Every phase answers part of t
 1. **Main question:** Can a machine learning model using usage, matchup and Vegas features predict weekly PPR points more accurately than a simple recent-form baseline?
 2. Which features matter most, and does that differ by position (QB, RB, WR, TE)?
 3. Where does the model fail? (Injuries, touchdowns, rookies, early-season weeks?)
-4. *(Stretch)* How does the model compare with expert consensus projections?
+4. *(Stretch)* How does the model compare with expert consensus projections? · done Dec 5: ties Sleeper (4.98 vs 5.00)
 
 ---
 

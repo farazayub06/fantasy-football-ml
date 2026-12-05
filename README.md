@@ -9,6 +9,7 @@ A machine learning research project that predicts weekly **PPR fantasy points** 
 1. Can a machine learning model using usage, matchup and Vegas features predict weekly PPR points more accurately than a simple recent-form baseline?
 2. Which features matter most, and does that differ by position?
 3. Where does the model fail?
+4. How does it compare with expert projections and Vegas-based baselines?
 
 ## Data
 
@@ -19,6 +20,8 @@ Free data from [nflverse](https://github.com/nflverse/nflverse-data/releases): w
 ## Results
 
 **Headline (2025 test season, players with a real role):** our final model, a median linear regression trained separately for each position, cut the average prediction error from **5.55 to 4.98 PPR points per game (−10.3%)** compared with a last-3-games average, and improved every position: QB −8.7%, RB −9.4%, WR −10.8%, TE −12.0%. Across all players: 4.72 → 4.26 (−9.7%). The model was chosen on the 2024 season, so 2025 is an untouched test.
+
+**Against outside projections (same 2025 games):** the model **ties Sleeper's weekly projections** (4.98 vs 5.00 points; better at QB and TE, slightly worse at RB and WR) and beats a Vegas-adjusted baseline (last-3 average scaled by the team's implied total: 5.71). The model was frozen before this comparison. Table: [`reports/tables/market_baseline_2025.csv`](reports/tables/market_baseline_2025.csv).
 
 ![MAE by position](reports/figures/mae_by_position.png)
 
