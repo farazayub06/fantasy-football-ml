@@ -90,14 +90,15 @@ Both partners add an entry at the end of **every** work session, newest at the t
 **Problems or open questions:**
 - Sleeper projections were downloaded after the games. We can't confirm they are the exact pre-kickoff snapshot. Leak check: the projection equals the actual score (to 0.1) in only 0.8% of games, so these are real projections. If anything, a later snapshot would know more late injury news, which favors Sleeper
 - Raw download: 56,124 rows; 89% have no PPR projection and 37% have no GSIS match (deep backups and free agents Sleeper lists); neither affects the comparison because 98% of our scored games matched
-- Is the 0.02-point overall gap meaningful? Paired bootstrap pending
+- Paired bootstrap (2,000 resamples of games; `reports/tables/market_baseline_bootstrap_2025.csv`): gap = Sleeper's miss − model's miss, + = model better. **Every 95% range includes 0, so every position is a statistical tie.** ALL +0.024 (−0.053 to +0.101); QB +0.317 (−0.036 to +0.672), closest to a real win; RB −0.090 (−0.273 to +0.091); WR −0.032 (−0.143 to +0.071); TE +0.072 (−0.039 to +0.181). With 4,013 games, any true overall gap is smaller than about 0.1 points per game
 
 **Saved for the poster:**
 - `reports/tables/market_baseline_2025.csv`
-- Claim: "Our model matches Sleeper's expert projections (4.98 vs 5.00 MAE) and beats a Vegas-adjusted baseline"
+- Claim: "Our model matches Sleeper's expert projections (4.98 vs 5.00 MAE; no statistically clear difference at any position) and beats a Vegas-adjusted baseline"
+- `reports/tables/market_baseline_bootstrap_2025.csv`
 
 **Next step:**
-- Bootstrap interval for model − Sleeper; poster draft
+- Poster draft
 
 ### 2026-12-02 · Preston · Phase 7 (src/ pipeline)
 

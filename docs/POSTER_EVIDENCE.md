@@ -35,7 +35,7 @@ Every section of the final poster and the evidence it needs. Fill in the file pa
 | Figure: live 2026 MAE, model vs baseline | 4 | B | `reports/figures/live_week12.png` (week 12; data `reports/tables/live_season_record.csv`, `notebooks/08_live_scoring.ipynb`) | [x] |
 | Figure: top features by position | 5 | B | `reports/figures/feature_importance_top10.png` (final median model; QB panel labeled as an artifact, see DECISIONS 2026-12-02; data: `reports/tables/feature_importance.csv`, `group_importance.csv`) | [x] |
 | Table: with vs without injury features | 5 | A | `reports/tables/v3_ablation_2024.csv` (2024 check: no net gain) | [x] |
-| Table: model vs Sleeper projections vs Vegas-tilted baseline (RQ4) | 5 | B | `reports/tables/market_baseline_2025.csv` (end of `notebooks/07_error_analysis.ipynb`; download in `notebooks/10_market_baseline.ipynb`); model 4.98 vs Sleeper 5.00 | [x] |
+| Table: model vs Sleeper projections vs Vegas-tilted baseline (RQ4) | 5 | B | `reports/tables/market_baseline_2025.csv` (end of `notebooks/07_error_analysis.ipynb`; download in `notebooks/10_market_baseline.ipynb`); model 4.98 vs Sleeper 5.00; bootstrap: tie at every position (`market_baseline_bootstrap_2025.csv`) | [x] |
 | *(Stretch)* Breakout detector precision | 6 | Both | | [ ] |
 
 ## Discussion & limitations
