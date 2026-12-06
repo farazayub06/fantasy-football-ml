@@ -1,6 +1,6 @@
 # Poster Evidence Tracker
 
-Every section of the final poster and the evidence it needs. Fill in the file path when an item is saved, so poster week is assembly, not scrambling. Checkpoint numbers match `ROADMAP.md`.
+Every section of the final poster and the evidence it needs. Fill in the file path when an item is saved, so poster week is assembly, not scrambling.
 
 ## Title & research question
 | Item | Checkpoint | Owner | Saved at | Done |
