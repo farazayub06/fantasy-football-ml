@@ -35,7 +35,6 @@ Full tables: [`reports/tables/`](reports/tables/). Live 2026 predictions: [`pred
 
 ## Project docs
 
-- [Roadmap](ROADMAP.md): phases, tasks per partner, research checkpoints
 - [Research log](docs/RESEARCH_LOG.md)
 - [Decisions](docs/DECISIONS.md)
 - [Poster evidence tracker](docs/POSTER_EVIDENCE.md)
