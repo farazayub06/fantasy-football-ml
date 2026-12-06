@@ -4,6 +4,10 @@ A machine learning research project that predicts weekly **PPR fantasy points** 
 
 **Team:** Partner A (data & features) · Partner B (modeling & evaluation)
 
+# Deployed StreamLit
+
+https://ff-ml-predictions.streamlit.app/
+
 ## Research questions
 
 1. Can a machine learning model using usage, matchup and Vegas features predict weekly PPR points more accurately than a simple recent-form baseline?
