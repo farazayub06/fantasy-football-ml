@@ -7,7 +7,7 @@ Both partners add an entry at the end of **every** work session, newest at the t
 1. Can a machine learning model using usage, matchup and Vegas features predict weekly PPR points more accurately than a simple recent-form baseline?
 2. Which features matter most, and does that differ by position?
 3. Where does the model fail?
-4. *(Stretch)* How does it compare with expert consensus projections?
+4. *(Stretch)* How does it compare with expert consensus projections? **Answered 2026-12-05:** tied with Sleeper's projections on 2025 (see that entry).
 
 ## Starting hypothesis
 
@@ -62,6 +62,43 @@ Both partners add an entry at the end of **every** work session, newest at the t
 ---
 
 ## Entries
+
+### 2026-12-05 · Preston · Phase 7 (market / expert baselines, RQ4)
+
+**What I did:**
+- Looked for a stronger outside baseline. Options: Sleeper projections (free public API, past weeks available), FantasyPros (paid key), sportsbook player props (history is mostly paid; props would need converting to fantasy points), Kalshi player markets (only since fall 2025, a few games a week, thin trading). Chose Sleeper + a Vegas-line baseline; props and prediction markets go in future directions
+- `notebooks/10_market_baseline.ipynb`: downloaded Sleeper's 2025 weekly PPR projections (weeks 1-18, QB/RB/WR/TE) and mapped Sleeper IDs to GSIS IDs with `nflreadpy.load_ff_playerids()`; saved to `data/raw/sleeper_proj_2025.parquet`
+- End of `notebooks/07_error_analysis.ipynb` (`EVAL_SEASON = 2025`): scored the frozen model, the last-3 baseline, Sleeper, and a Vegas-tilted last-3 baseline (last-3 average × implied team total ÷ 2020-24 league average 22.6) on the **same** real-role 2025 games
+- Model unchanged; nothing tuned on these numbers. This is a second look at 2025 after the freeze, for new baselines only
+
+**Numbers / results:** (`reports/tables/market_baseline_2025.csv`, 4,013 real-role games with a Sleeper projection = 98% coverage)
+
+| Position | Model | Last-3 avg | Vegas × last-3 | Sleeper | Model vs Sleeper |
+|---|---|---|---|---|---|
+| QB | 6.52 | 7.27 | 7.62 | 6.83 | +4.6% |
+| RB | 5.73 | 6.34 | 6.45 | 5.64 | −1.6% |
+| WR | 4.84 | 5.43 | 5.58 | 4.81 | −0.7% |
+| TE | 3.79 | 4.31 | 4.33 | 3.86 | +1.9% |
+| **ALL** | **4.98** | 5.57 | 5.71 | **5.00** | **+0.5%** |
+
+- The model **ties** an industry projection overall (4.98 vs 5.00); better at QB and TE, slightly worse at RB and WR
+- Scaling recent form by the Vegas implied total made the baseline **worse** at every position (5.71 vs 5.57). Vegas information helps only as one input inside the model
+
+**What surprised me:**
+- A 26-feature linear model built from free data matches Sleeper's projections, which have access to news, depth charts and expert adjustments
+
+**Problems or open questions:**
+- Sleeper projections were downloaded after the games. We can't confirm they are the exact pre-kickoff snapshot. Leak check: the projection equals the actual score (to 0.1) in only 0.8% of games, so these are real projections. If anything, a later snapshot would know more late injury news, which favors Sleeper
+- Raw download: 56,124 rows; 89% have no PPR projection and 37% have no GSIS match (deep backups and free agents Sleeper lists); neither affects the comparison because 98% of our scored games matched
+- Paired bootstrap (2,000 resamples of games; `reports/tables/market_baseline_bootstrap_2025.csv`): gap = Sleeper's miss − model's miss, + = model better. **Every 95% range includes 0, so every position is a statistical tie.** ALL +0.024 (−0.053 to +0.101); QB +0.317 (−0.036 to +0.672), closest to a real win; RB −0.090 (−0.273 to +0.091); WR −0.032 (−0.143 to +0.071); TE +0.072 (−0.039 to +0.181). With 4,013 games, any true overall gap is smaller than about 0.1 points per game
+
+**Saved for the poster:**
+- `reports/tables/market_baseline_2025.csv`
+- Claim: "Our model matches Sleeper's expert projections (4.98 vs 5.00 MAE; no statistically clear difference at any position) and beats a Vegas-adjusted baseline"
+- `reports/tables/market_baseline_bootstrap_2025.csv`
+
+**Next step:**
+- Poster draft
 
 ### 2026-12-02 · Preston · Phase 7 (src/ pipeline)
 

@@ -145,3 +145,11 @@ Every important choice, why you made it, and what else you considered. Judges at
 **Alternatives considered:** Option 2: a QB model without receiving features, chosen on 2024, then 2025 rescored once more (disclosed). Deferred; will do it only if time remains after the poster draft. Listed as a future direction (position-specific feature sets).
 **Effect on results:** None on the reported numbers; the QB importance panel is labeled as unreliable.
 
+### 2026-12-05 · Outside baselines: Sleeper projections and a Vegas-tilted baseline · Preston
+
+**Decision:** Add two comparison-only baselines to the 2025 results: Sleeper's weekly PPR projections (expert / industry) and last-3 average × (implied team total ÷ 2020-24 league average). Score all models on the same real-role 2025 games that have a Sleeper projection.
+**Why:** Beating a last-3 average is a low bar; Research question 4 asks how the model compares with expert projections. Sleeper is free and has past weeks; the Vegas baseline uses lines already in our data.
+**Alternatives considered:** FantasyPros consensus (paid API key); sportsbook player props (historical lines mostly paid; would need a props-to-points model); Kalshi player markets (only since fall 2025, few games per week, thin trading). Listed as future directions.
+**Rules:** The final model stays frozen and nothing is tuned on these results. The Vegas formula was fixed before scoring (no parameters). Scoring new baselines on 2025 after the freeze is disclosed in the research log. Sleeper projections were downloaded after the games, so their snapshot time is unverified; a leak check (projection = actual in 0.8% of games) shows they are real projections.
+**Effect on results:** Headline vs last-3 unchanged (−10.3%). New: model 4.98 vs Sleeper 5.00 (tie, +0.5%); Vegas-tilted baseline 5.71 (worse than plain last-3).
+
