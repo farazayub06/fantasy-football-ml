@@ -29,7 +29,7 @@ Free data from [nflverse](https://github.com/nflverse/nflverse-data/releases): w
 
 ![MAE by position](reports/figures/mae_by_position.png)
 
-**What the model relies on:** usage (targets, snap %, carry share, WOPR) matters more than efficiency or touchdowns for RB, WR and TE; for QBs, rushing matters most after season-average points.
+**What the model relies on:** usage (targets, snap %, carry share, WOPR) matters more than efficiency or touchdowns for RB, WR and TE; for QBs the importance results are unreliable: the top features (receptions, targets) are an artifact of rare catches of tipped passes (see `docs/DECISIONS.md`, Dec 2).
 
 ![Top features by position](reports/figures/feature_importance_top10.png)
 
