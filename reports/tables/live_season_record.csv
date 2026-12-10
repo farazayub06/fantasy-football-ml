@@ -9,3 +9,13 @@ week,players,position,games,model_mae,baseline_mae,model_vs_base_pct
 12,real_role,WR,109,4.81,5.23,8.11
 12,real_role,TE,63,3.76,4.57,17.7
 12,real_role,ALL,260,5.13,5.54,7.45
+13,all,QB,31,8.16,8.7,6.18
+13,all,RB,70,3.36,4.77,29.63
+13,all,WR,114,4.58,5.08,9.83
+13,all,TE,69,2.8,2.79,-0.5
+13,all,ALL,284,4.24,4.84,12.48
+13,real_role,QB,28,7.81,8.57,8.83
+13,real_role,RB,45,4.3,6.33,32.06
+13,real_role,WR,89,5.16,5.77,10.49
+13,real_role,TE,58,3.07,3.14,2.36
+13,real_role,ALL,220,4.77,5.55,13.98
