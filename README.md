@@ -39,6 +39,7 @@ Full tables: [`reports/tables/`](reports/tables/). Live 2026 predictions: [`pred
 
 ## Project docs
 
+- [Research summary](docs/RESEARCH_SUMMARY.md): the whole project in one file
 - [Research log](docs/RESEARCH_LOG.md)
 - [Decisions](docs/DECISIONS.md)
 - [Poster evidence tracker](docs/POSTER_EVIDENCE.md)
