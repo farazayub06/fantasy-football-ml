@@ -2,7 +2,6 @@
 
 A machine learning research project that predicts weekly **PPR fantasy points** for NFL quarterbacks, running backs, wide receivers and tight ends, and tests whether ML beats simple recent-form baselines.
 
-**Team:** Partner A (data & features) · Partner B (modeling & evaluation)
 
 # Deployed StreamLit
 
