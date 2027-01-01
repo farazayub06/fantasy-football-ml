@@ -4,7 +4,7 @@ Preston Laryea and Faraz Ayub · Big Data Analytics Association (BDAA), Ohio Sta
 
 ## Abstract
 
-We asked whether a simple, open machine learning model built only from free NFL data can predict weekly PPR fantasy points better than a recent-form baseline, and how close it gets to expert projections. We trained a median linear regression for each position (QB, RB, WR, TE) on 26 features that use only games played before kickoff, chose it on the 2024 season, froze it, and scored the 2025 season once. On 2025 players with a real role, it cut the average miss from **5.55 to 4.98 PPR points per game (−10.3%)** compared with a last-3-games average, improved every position, and **matched Sleeper's weekly projections** (4.98 vs 5.00; a bootstrap finds no clear difference at any position). Predictions for the 2026 season were committed to GitHub before kickoff each week; the three weeks scored so far (weeks 12–14) all beat the baseline, by 7.5%, 14.0% and 6.1%. The model's main weaknesses are touchdown spikes and backups who suddenly start.
+We asked whether a simple, open machine learning model built only from free NFL data can predict weekly PPR fantasy points better than a recent-form baseline, and how close it gets to expert projections. We trained a median linear regression for each position (QB, RB, WR, TE) on 26 features that use only games played before kickoff, chose it on the 2024 season, froze it, and scored the 2025 season once. On 2025 players with a real role, it cut the average miss from **5.55 to 4.98 PPR points per game (−10.3%)** compared with a last-3-games average, improved every position, and **matched Sleeper's weekly projections** (4.98 vs 5.00; a bootstrap finds no clear difference at any position). Predictions for the 2026 season were committed to GitHub before kickoff each week; the four weeks scored so far (weeks 12–15) all beat the baseline, by 7.5%, 14.0%, 6.1% and 5.2%. The model's main weaknesses are touchdown spikes and backups who suddenly start.
 
 ## 1. Research questions and hypotheses
 
@@ -219,9 +219,14 @@ Each week, `python -m src.pipeline.weekly_update` downloads new data, rebuilds t
 | 12 | Mean linear regression (before the freeze) | 260 | 5.13 | 5.54 | +7.5% |
 | 13 | Median linear regression (frozen) | 220 | 4.77 | 5.55 | +14.0% |
 | 14 | Median linear regression (frozen) | 237 | 4.97 | 5.30 | +6.1% |
-| 15 | Median linear regression (frozen) | predicted, games in progress | | | |
+| 15 | Median linear regression (frozen) | 266 | 5.00 | 5.27 | +5.2% |
+| 16 | Median linear regression (frozen) | predicted, not yet scored | | | |
 
 Week 14 by position (real-role): QB 7.91 vs 8.90 (+11.2%), RB 4.76 vs 5.28 (+9.8%), WR 5.17 vs 5.17 (tie), TE 3.30 vs 3.67 (+10.1%). All players: 4.37 vs 4.71 (+7.1%).
+
+Week 15 by position (real-role): QB 7.00 vs 6.99 (tie), RB 4.65 vs 4.89 (+4.8%), WR 5.25 vs 5.74 (+8.6%), TE 3.75 vs 3.80 (+1.4%). All players: 4.29 vs 4.56 (+5.8%).
+
+Across weeks 12–15 (983 real-role games), the model averaged 4.98 vs 5.41 for the last-3 baseline (+8.1%).
 
 The predictions are also shown on a Streamlit app: [ff-ml-predictions.streamlit.app](https://ff-ml-predictions.streamlit.app/).
 
@@ -230,7 +235,7 @@ The predictions are also shown on a Streamlit app: [ff-ml-predictions.streamlit.
 1. Touchdown spikes are mostly unpredictable, and a median model is too low in TD weeks by design.
 2. Backups who suddenly start are underpredicted; the injury features did not fix it.
 3. QB feature importance is unreliable (tipped-pass artifact).
-4. The live sample is small (three scored weeks, 717 real-role games).
+4. The live sample is small (four scored weeks, 983 real-role games).
 5. Sleeper projections were downloaded after the games, so their snapshot time is unverified; a later snapshot would favor Sleeper.
 6. Free box-score data only: no play-by-play detail, news or depth charts.
 7. Each player's first game of a season is not predicted.

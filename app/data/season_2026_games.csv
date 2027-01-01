@@ -11,6 +11,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0023459,Aaron Rodgers,QB,PIT,PHI,11,15.98,1.0
 00-0026158,Joe Flacco,QB,CIN,CLE,13,0.92,0.08
 00-0026158,Joe Flacco,QB,CIN,CAR,15,0.48,0.1
+00-0026158,Joe Flacco,QB,CIN,IND,16,0.68,0.11
 00-0026300,Josh Johnson,QB,ARI,KC,11,10.7,1.0
 00-0026300,Josh Johnson,QB,ARI,WAS,12,-1.16,0.76
 00-0026300,Josh Johnson,QB,ARI,PHI,13,0.24,0.06
@@ -28,6 +29,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0026498,Matthew Stafford,QB,LA,KC,13,10.24,1.0
 00-0026498,Matthew Stafford,QB,LA,SF,14,5.04,1.0
 00-0026498,Matthew Stafford,QB,LA,DAL,15,15.0,1.0
+00-0026498,Matthew Stafford,QB,LA,SEA,16,3.64,1.0
 00-0027973,Andy Dalton,QB,PHI,CHI,3,-2.0,0.08
 00-0027973,Andy Dalton,QB,ATL,DET,13,10.42,0.95
 00-0027973,Andy Dalton,QB,ATL,CLE,14,18.0,1.0
@@ -52,6 +54,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0029604,Kirk Cousins,QB,MIN,CAR,13,21.68,1.0
 00-0029604,Kirk Cousins,QB,MIN,NE,14,4.54,1.0
 00-0029604,Kirk Cousins,QB,MIN,DET,15,18.78,1.0
+00-0029604,Kirk Cousins,QB,MIN,WAS,16,13.34,1.0
 00-0030061,Zach Ertz,TE,PHI,CHI,3,1.9,0.38
 00-0030061,Zach Ertz,TE,PHI,LA,4,3.3,0.21
 00-0030061,Zach Ertz,TE,PHI,JAX,5,0.0,0.11
@@ -72,6 +75,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0030279,Keenan Allen,WR,SF,NYG,13,22.9,0.63
 00-0030279,Keenan Allen,WR,SF,LA,14,5.9,0.5
 00-0030279,Keenan Allen,WR,SF,LAC,15,3.3,0.6
+00-0030279,Keenan Allen,WR,SF,KC,16,14.9,0.71
 00-0030506,Travis Kelce,TE,KC,DEN,1,10.1,0.71
 00-0030506,Travis Kelce,TE,KC,IND,2,25.1,0.85
 00-0030506,Travis Kelce,TE,KC,MIA,3,13.9,0.79
@@ -86,6 +90,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0030506,Travis Kelce,TE,KC,LA,13,6.4,0.91
 00-0030506,Travis Kelce,TE,KC,CIN,14,23.0,0.87
 00-0030506,Travis Kelce,TE,KC,NE,15,11.2,0.82
+00-0030506,Travis Kelce,TE,KC,SF,16,12.0,0.82
 00-0030565,Geno Smith,QB,NYJ,TEN,1,9.3,1.0
 00-0030565,Geno Smith,QB,NYJ,GB,2,15.58,1.0
 00-0030565,Geno Smith,QB,NYJ,DET,3,26.04,1.0
@@ -100,6 +105,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0030565,Geno Smith,QB,NYJ,MIA,12,13.52,1.0
 00-0030565,Geno Smith,QB,NYJ,DEN,14,13.44,1.0
 00-0030565,Geno Smith,QB,NYJ,ARI,15,12.34,0.94
+00-0030565,Geno Smith,QB,NYJ,NE,16,5.4,0.12
 00-0031235,Odell Beckham Jr.,WR,NYG,TEN,3,0.0,0.09
 00-0031236,Brandin Cooks,WR,SF,DEN,4,0.0,0.12
 00-0031236,Brandin Cooks,WR,SF,SEA,5,7.7,0.4
@@ -125,6 +131,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0031408,Mike Evans,WR,SF,LAC,15,15.6,0.5
 00-0031484,Chris Manhertz,TE,NYG,ARI,4,0.0,0.52
 00-0031484,Chris Manhertz,TE,NYG,NO,6,0.0,0.16
+00-0031484,Chris Manhertz,TE,NYG,PHI,9,0.0,0.45
 00-0031484,Chris Manhertz,TE,NYG,WAS,10,0.0,0.22
 00-0031484,Chris Manhertz,TE,NYG,JAX,11,2.4,0.27
 00-0031484,Chris Manhertz,TE,NYG,SF,13,0.0,0.37
@@ -141,6 +148,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0031503,Jameis Winston,QB,NYG,SF,13,6.3,0.05
 00-0031503,Jameis Winston,QB,NYG,SEA,14,-1.9,0.03
 00-0031503,Jameis Winston,QB,NYG,CLE,15,0.2,0.03
+00-0031503,Jameis Winston,QB,NYG,DET,16,1.04,0.07
 00-0031588,Stefon Diggs,WR,WAS,PHI,1,15.5,0.63
 00-0031588,Stefon Diggs,WR,WAS,DAL,2,21.7,0.51
 00-0031588,Stefon Diggs,WR,WAS,SEA,3,7.3,0.59
@@ -154,6 +162,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0031588,Stefon Diggs,WR,WAS,TEN,13,6.0,0.74
 00-0031588,Stefon Diggs,WR,WAS,HOU,14,8.8,0.72
 00-0031588,Stefon Diggs,WR,WAS,ATL,15,12.4,0.52
+00-0031588,Stefon Diggs,WR,WAS,MIN,16,1.7,0.6
 00-0031610,Darren Waller,TE,CAR,CHI,1,4.8,0.35
 00-0031610,Darren Waller,TE,CAR,ATL,2,18.3,0.44
 00-0031610,Darren Waller,TE,CAR,CLE,3,10.1,0.51
@@ -185,6 +194,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0032104,Ameer Abdullah,RB,JAX,TEN,12,8.5,0.32
 00-0032104,Ameer Abdullah,RB,JAX,CHI,13,8.9,0.48
 00-0032104,Ameer Abdullah,RB,JAX,PIT,14,0.0,0.02
+00-0032104,Ameer Abdullah,RB,JAX,DAL,16,7.7,0.02
 00-0032208,Phillip Dorsett,WR,ARI,NYJ,15,0.0,0.04
 00-0032268,Marcus Mariota,QB,WAS,DAL,2,8.74,0.45
 00-0032268,Marcus Mariota,QB,WAS,SEA,3,20.42,1.0
@@ -205,6 +215,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0032392,Austin Hooper,TE,ATL,DET,13,1.6,0.14
 00-0032392,Austin Hooper,TE,ATL,CLE,14,0.0,0.17
 00-0032392,Austin Hooper,TE,ATL,WAS,15,1.4,0.14
+00-0032394,Nick Vannett,TE,BAL,CLE,16,0.0,0.21
 00-0032398,Chris Moore,WR,BAL,IND,1,6.3,0.37
 00-0032398,Chris Moore,WR,BAL,NO,2,1.6,0.55
 00-0032398,Chris Moore,WR,BAL,DAL,3,7.4,0.52
@@ -223,6 +234,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0032464,Kalif Raymond,WR,CHI,JAX,13,2.8,0.45
 00-0032464,Kalif Raymond,WR,CHI,MIA,14,15.5,0.48
 00-0032464,Kalif Raymond,WR,CHI,BUF,15,7.6,0.62
+00-0032464,Kalif Raymond,WR,CHI,GB,16,2.7,0.43
 00-0032764,Derrick Henry,RB,BAL,IND,1,35.3,0.54
 00-0032764,Derrick Henry,RB,BAL,NO,2,17.7,0.53
 00-0032764,Derrick Henry,RB,BAL,DAL,3,21.9,0.67
@@ -237,11 +249,13 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0032764,Derrick Henry,RB,BAL,HOU,12,9.6,0.56
 00-0032764,Derrick Henry,RB,BAL,TB,14,8.6,0.58
 00-0032764,Derrick Henry,RB,BAL,PIT,15,13.4,0.52
+00-0032764,Derrick Henry,RB,BAL,CLE,16,0.4,0.46
 00-0032775,Demarcus Robinson,WR,SF,LA,1,13.0,0.63
 00-0032775,Demarcus Robinson,WR,SF,MIA,2,6.4,0.31
 00-0032775,Demarcus Robinson,WR,SF,LV,9,5.2,0.51
 00-0032775,Demarcus Robinson,WR,SF,LA,14,2.6,0.29
 00-0032775,Demarcus Robinson,WR,SF,LAC,15,0.0,0.39
+00-0032775,Demarcus Robinson,WR,SF,KC,16,12.4,0.73
 00-0032950,Carson Wentz,QB,MIN,GB,1,19.22,0.83
 00-0032950,Carson Wentz,QB,MIN,CHI,2,6.32,1.0
 00-0032950,Carson Wentz,QB,MIN,BUF,9,-2.76,0.83
@@ -260,6 +274,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0032951,Laquon Treadwell,WR,IND,NYG,12,2.2,0.77
 00-0032951,Laquon Treadwell,WR,IND,PHI,14,10.6,0.83
 00-0032951,Laquon Treadwell,WR,IND,TEN,15,2.2,0.93
+00-0032951,Laquon Treadwell,WR,IND,CIN,16,5.3,0.91
 00-0033077,Dak Prescott,QB,DAL,NYG,1,14.4,1.0
 00-0033077,Dak Prescott,QB,DAL,WAS,2,29.76,1.0
 00-0033077,Dak Prescott,QB,DAL,BAL,3,18.94,1.0
@@ -274,6 +289,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033077,Dak Prescott,QB,DAL,PHI,12,25.54,1.0
 00-0033077,Dak Prescott,QB,DAL,SEA,13,7.82,0.86
 00-0033077,Dak Prescott,QB,DAL,LA,15,28.04,1.0
+00-0033077,Dak Prescott,QB,DAL,JAX,16,19.88,1.0
 00-0033090,Hunter Henry,TE,NE,SEA,1,5.6,0.76
 00-0033090,Hunter Henry,TE,NE,PIT,2,7.0,0.91
 00-0033090,Hunter Henry,TE,NE,JAX,3,1.5,0.7
@@ -288,6 +304,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033090,Hunter Henry,TE,NE,BUF,13,11.3,0.66
 00-0033090,Hunter Henry,TE,NE,MIN,14,7.3,0.76
 00-0033090,Hunter Henry,TE,NE,KC,15,15.0,0.68
+00-0033090,Hunter Henry,TE,NE,NYJ,16,3.7,0.62
 00-0033106,Jared Goff,QB,DET,NO,1,16.44,1.0
 00-0033106,Jared Goff,QB,DET,BUF,2,29.78,1.0
 00-0033106,Jared Goff,QB,DET,NYJ,3,19.36,1.0
@@ -302,6 +319,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033106,Jared Goff,QB,DET,ATL,13,15.32,1.0
 00-0033106,Jared Goff,QB,DET,TEN,14,25.84,1.0
 00-0033106,Jared Goff,QB,DET,MIN,15,6.58,1.0
+00-0033106,Jared Goff,QB,DET,NYG,16,13.0,1.0
 00-0033110,Tyler Higbee,TE,LA,SF,1,1.2,0.2
 00-0033110,Tyler Higbee,TE,LA,DEN,3,20.2,0.71
 00-0033110,Tyler Higbee,TE,LA,PHI,4,11.7,0.65
@@ -315,6 +333,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033110,Tyler Higbee,TE,LA,KC,13,5.3,0.85
 00-0033110,Tyler Higbee,TE,LA,SF,14,6.7,0.63
 00-0033110,Tyler Higbee,TE,LA,DAL,15,1.4,0.79
+00-0033110,Tyler Higbee,TE,LA,SEA,16,4.4,0.68
 00-0033119,Jacoby Brissett,QB,ARI,LAC,1,16.48,1.0
 00-0033119,Jacoby Brissett,QB,ARI,SEA,2,6.5,1.0
 00-0033119,Jacoby Brissett,QB,ARI,SF,3,25.6,1.0
@@ -328,6 +347,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033119,Jacoby Brissett,QB,BAL,HOU,12,14.44,1.0
 00-0033119,Jacoby Brissett,QB,BAL,TB,14,21.52,1.0
 00-0033119,Jacoby Brissett,QB,BAL,PIT,15,5.34,1.0
+00-0033119,Jacoby Brissett,QB,BAL,CLE,16,11.98,0.99
 00-0033217,Mo Alie-Cox,TE,IND,HOU,3,2.6,0.38
 00-0033217,Mo Alie-Cox,TE,IND,PIT,5,3.4,0.42
 00-0033217,Mo Alie-Cox,TE,IND,TEN,6,7.1,0.37
@@ -352,6 +372,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033280,Christian McCaffrey,RB,SF,NYG,13,24.8,0.81
 00-0033280,Christian McCaffrey,RB,SF,LA,14,13.6,0.74
 00-0033280,Christian McCaffrey,RB,SF,LAC,15,28.2,0.65
+00-0033280,Christian McCaffrey,RB,SF,KC,16,9.7,0.88
 00-0033288,George Kittle,TE,SF,LA,1,3.2,0.46
 00-0033288,George Kittle,TE,SF,MIA,2,18.0,0.48
 00-0033288,George Kittle,TE,SF,ARI,3,26.2,0.85
@@ -366,6 +387,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033288,George Kittle,TE,SF,NYG,13,14.8,0.88
 00-0033288,George Kittle,TE,SF,LA,14,11.0,0.87
 00-0033288,George Kittle,TE,SF,LAC,15,13.8,0.83
+00-0033288,George Kittle,TE,SF,KC,16,4.7,0.93
 00-0033293,Aaron Jones,RB,MIN,GB,1,10.0,0.46
 00-0033293,Aaron Jones,RB,MIN,CHI,2,10.5,0.81
 00-0033293,Aaron Jones,RB,MIN,TB,3,14.2,0.8
@@ -380,6 +402,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033293,Aaron Jones,RB,MIN,CAR,13,16.8,0.42
 00-0033293,Aaron Jones,RB,MIN,NE,14,9.7,0.51
 00-0033293,Aaron Jones,RB,MIN,DET,15,9.3,0.61
+00-0033293,Aaron Jones,RB,MIN,WAS,16,12.5,0.55
 00-0033307,Kendrick Bourne,WR,ARI,LAC,1,15.5,0.67
 00-0033307,Kendrick Bourne,WR,ARI,SEA,2,3.1,0.6
 00-0033307,Kendrick Bourne,WR,ARI,SF,3,4.2,0.55
@@ -414,6 +437,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033526,Samaje Perine,RB,CIN,CLE,13,5.7,0.35
 00-0033526,Samaje Perine,RB,CIN,KC,14,3.1,0.3
 00-0033526,Samaje Perine,RB,CIN,CAR,15,3.6,0.3
+00-0033526,Samaje Perine,RB,CIN,IND,16,31.6,0.72
 00-0033537,Deshaun Watson,QB,CLE,JAX,1,14.0,1.0
 00-0033537,Deshaun Watson,QB,CLE,TB,2,19.72,1.0
 00-0033537,Deshaun Watson,QB,CLE,CAR,3,20.26,0.99
@@ -452,6 +476,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033589,David Moore,WR,CAR,GB,8,0.0,0.0
 00-0033589,David Moore,WR,CAR,DEN,9,0.0,0.0
 00-0033589,David Moore,WR,CAR,CIN,15,0.0,0.1
+00-0033589,David Moore,WR,CAR,PIT,16,0.0,0.01
 00-0033662,Cooper Rush,QB,ATL,PIT,1,5.72,1.0
 00-0033662,Cooper Rush,QB,ATL,CAR,2,-0.56,0.58
 00-0033699,Austin Ekeler,RB,WAS,IND,4,5.0,0.27
@@ -465,10 +490,12 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033699,Austin Ekeler,RB,WAS,TEN,13,5.2,0.36
 00-0033699,Austin Ekeler,RB,WAS,HOU,14,9.8,0.26
 00-0033699,Austin Ekeler,RB,WAS,ATL,15,2.5,0.31
+00-0033699,Austin Ekeler,RB,WAS,MIN,16,3.5,0.31
 00-0033757,Robert Tonyan,TE,PIT,CIN,3,1.2,0.06
 00-0033757,Robert Tonyan,TE,PIT,CIN,10,0.0,0.15
 00-0033757,Robert Tonyan,TE,PIT,HOU,13,1.5,0.16
 00-0033757,Robert Tonyan,TE,PIT,BAL,15,1.4,0.11
+00-0033757,Robert Tonyan,TE,PIT,CAR,16,0.0,0.37
 00-0033854,Dare Ogunbowale,RB,HOU,JAX,6,0.0,0.0
 00-0033854,Dare Ogunbowale,RB,HOU,LAC,9,1.3,0.11
 00-0033854,Dare Ogunbowale,RB,HOU,CLE,10,2.5,0.22
@@ -478,6 +505,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033858,Jonnu Smith,TE,GB,DET,7,1.9,0.25
 00-0033858,Jonnu Smith,TE,GB,BUF,14,0.0,0.59
 00-0033858,Jonnu Smith,TE,GB,MIA,15,3.3,0.59
+00-0033858,Jonnu Smith,TE,GB,CHI,16,8.5,0.81
 00-0033873,Patrick Mahomes,QB,KC,DEN,1,21.66,1.0
 00-0033873,Patrick Mahomes,QB,KC,IND,2,28.98,1.0
 00-0033873,Patrick Mahomes,QB,KC,MIA,3,15.94,1.0
@@ -492,6 +520,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033873,Patrick Mahomes,QB,KC,LA,13,13.2,1.0
 00-0033873,Patrick Mahomes,QB,KC,CIN,14,13.92,1.0
 00-0033873,Patrick Mahomes,QB,KC,NE,15,6.46,1.0
+00-0033873,Patrick Mahomes,QB,KC,SF,16,13.84,1.0
 00-0033881,Evan Engram,TE,DEN,KC,1,14.3,0.63
 00-0033881,Evan Engram,TE,DEN,JAX,2,2.7,0.52
 00-0033881,Evan Engram,TE,DEN,LA,3,0.0,0.6
@@ -506,6 +535,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033881,Evan Engram,TE,DEN,MIA,13,6.1,0.4
 00-0033881,Evan Engram,TE,DEN,NYJ,14,3.7,0.4
 00-0033881,Evan Engram,TE,DEN,LV,15,5.0,0.59
+00-0033881,Evan Engram,TE,DEN,BUF,16,0.0,0.58
 00-0033885,David Njoku,TE,LAC,ARI,1,10.8,0.55
 00-0033885,David Njoku,TE,LAC,LV,2,1.9,0.16
 00-0033885,David Njoku,TE,LAC,NYJ,11,4.1,0.42
@@ -513,9 +543,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033885,David Njoku,TE,LAC,TB,13,8.8,0.5
 00-0033885,David Njoku,TE,LAC,LV,14,4.4,0.5
 00-0033885,David Njoku,TE,LAC,SF,15,10.8,0.54
+00-0033885,David Njoku,TE,LAC,MIA,16,4.1,0.41
 00-0033891,Zay Jones,WR,ARI,LA,10,0.0,0.2
 00-0033891,Zay Jones,WR,ARI,KC,11,2.8,0.57
 00-0033891,Zay Jones,WR,ARI,WAS,12,1.6,0.37
+00-0033897,Joe Mixon,RB,SEA,LA,16,2.7,0.16
 00-0033906,Alvin Kamara,RB,NO,BAL,2,7.2,0.29
 00-0033906,Alvin Kamara,RB,NO,LV,3,5.1,0.32
 00-0033906,Alvin Kamara,RB,NO,ATL,4,22.8,0.38
@@ -529,6 +561,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033906,Alvin Kamara,RB,NO,GB,13,1.5,0.08
 00-0033906,Alvin Kamara,RB,NO,CAR,14,1.5,0.05
 00-0033906,Alvin Kamara,RB,NO,TB,15,1.9,0.22
+00-0033906,Alvin Kamara,RB,NO,ARI,16,10.3,0.06
 00-0033908,Cooper Kupp,WR,SEA,NE,1,5.5,0.78
 00-0033908,Cooper Kupp,WR,SEA,ARI,2,4.0,0.43
 00-0033908,Cooper Kupp,WR,SEA,WAS,3,14.6,0.67
@@ -543,6 +576,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033908,Cooper Kupp,WR,SEA,DAL,13,2.2,0.37
 00-0033908,Cooper Kupp,WR,SEA,NYG,14,7.2,0.47
 00-0033908,Cooper Kupp,WR,SEA,PHI,15,16.6,0.53
+00-0033908,Cooper Kupp,WR,SEA,LA,16,2.2,0.4
 00-0033921,Chris Godwin Jr.,WR,TB,CIN,1,8.3,0.86
 00-0033921,Chris Godwin Jr.,WR,TB,CLE,2,8.8,0.86
 00-0033921,Chris Godwin Jr.,WR,TB,MIN,3,5.5,0.62
@@ -556,6 +590,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0033921,Chris Godwin Jr.,WR,TB,CAR,12,8.9,0.87
 00-0033921,Chris Godwin Jr.,WR,TB,LAC,13,5.4,0.52
 00-0033921,Chris Godwin Jr.,WR,TB,NO,15,0.0,0.16
+00-0033921,Chris Godwin Jr.,WR,TB,ATL,16,8.8,0.56
 00-0033949,Joshua Dobbs,QB,DET,NE,10,0.08,0.14
 00-0033955,Jeremy McNichols,RB,WAS,SF,6,1.3,0.18
 00-0033955,Jeremy McNichols,RB,WAS,PHI,8,3.8,0.2
@@ -582,6 +617,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034348,Courtland Sutton,WR,DEN,PIT,12,1.4,0.7
 00-0034348,Courtland Sutton,WR,DEN,NYJ,14,5.5,0.73
 00-0034348,Courtland Sutton,WR,DEN,LV,15,3.6,0.57
+00-0034348,Courtland Sutton,WR,DEN,BUF,16,1.8,0.54
 00-0034351,Dallas Goedert,TE,PHI,WAS,1,23.7,0.95
 00-0034351,Dallas Goedert,TE,PHI,TEN,2,1.4,0.25
 00-0034351,Dallas Goedert,TE,PHI,JAX,5,9.8,0.69
@@ -591,6 +627,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034351,Dallas Goedert,TE,PHI,NYG,9,10.0,0.81
 00-0034351,Dallas Goedert,TE,PHI,PIT,11,4.8,0.89
 00-0034351,Dallas Goedert,TE,PHI,DAL,12,1.9,0.15
+00-0034351,Dallas Goedert,TE,PHI,HOU,16,6.9,0.85
 00-0034365,Ian Thomas,TE,LV,LAC,2,2.1,0.49
 00-0034365,Ian Thomas,TE,LV,KC,4,11.2,0.31
 00-0034365,Ian Thomas,TE,LV,NE,5,1.9,0.4
@@ -598,6 +635,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034365,Ian Thomas,TE,LV,SEA,10,2.3,0.29
 00-0034365,Ian Thomas,TE,LV,DEN,11,8.9,0.5
 00-0034365,Ian Thomas,TE,LV,LAC,14,3.3,0.35
+00-0034365,Ian Thomas,TE,LV,TEN,16,14.5,0.55
 00-0034383,Dalton Schultz,TE,HOU,BUF,1,7.5,0.66
 00-0034383,Dalton Schultz,TE,HOU,CIN,2,26.0,0.68
 00-0034383,Dalton Schultz,TE,HOU,IND,3,6.0,0.54
@@ -612,8 +650,10 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034383,Dalton Schultz,TE,HOU,PIT,13,1.5,0.56
 00-0034383,Dalton Schultz,TE,HOU,WAS,14,6.1,0.59
 00-0034383,Dalton Schultz,TE,HOU,JAX,15,8.6,0.67
+00-0034383,Dalton Schultz,TE,HOU,PHI,16,0.0,0.62
 00-0034386,Justin Watson,WR,KC,SEA,7,1.7,0.09
 00-0034418,Cedrick Wilson Jr.,WR,DET,MIN,15,0.0,0.07
+00-0034418,Cedrick Wilson Jr.,WR,DET,NYG,16,4.2,0.62
 00-0034419,Braxton Berrios,WR,NYG,DAL,1,0.0,0.17
 00-0034419,Braxton Berrios,WR,NYG,LA,2,0.0,0.09
 00-0034419,Braxton Berrios,WR,NYG,TEN,3,0.0,0.08
@@ -641,6 +681,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034753,Mark Andrews,TE,BAL,HOU,12,4.0,0.52
 00-0034753,Mark Andrews,TE,BAL,TB,14,1.9,0.58
 00-0034753,Mark Andrews,TE,BAL,PIT,15,5.3,0.66
+00-0034753,Mark Andrews,TE,BAL,CLE,16,8.9,0.65
 00-0034771,Mason Rudolph,QB,PIT,NE,2,0.3,0.04
 00-0034771,Mason Rudolph,QB,PIT,IND,5,-0.2,0.03
 00-0034771,Mason Rudolph,QB,PIT,CIN,10,0.98,0.18
@@ -668,6 +709,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034827,DJ Moore,WR,BUF,NE,13,7.5,0.67
 00-0034827,DJ Moore,WR,BUF,GB,14,20.0,0.74
 00-0034827,DJ Moore,WR,BUF,CHI,15,29.3,0.56
+00-0034827,DJ Moore,WR,BUF,DEN,16,14.0,0.73
 00-0034829,Mike Gesicki,TE,CIN,TB,1,18.8,0.33
 00-0034829,Mike Gesicki,TE,CIN,PIT,3,12.7,0.51
 00-0034829,Mike Gesicki,TE,CIN,JAX,4,13.0,0.62
@@ -681,6 +723,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034829,Mike Gesicki,TE,CIN,CLE,13,2.2,0.25
 00-0034829,Mike Gesicki,TE,CIN,KC,14,5.9,0.32
 00-0034829,Mike Gesicki,TE,CIN,CAR,15,0.0,0.43
+00-0034829,Mike Gesicki,TE,CIN,IND,16,8.1,0.28
 00-0034837,Calvin Ridley,WR,TEN,PHI,2,5.5,0.62
 00-0034837,Calvin Ridley,WR,TEN,NYG,3,0.0,0.33
 00-0034837,Calvin Ridley,WR,TEN,BAL,4,2.3,0.47
@@ -691,6 +734,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034837,Calvin Ridley,WR,TEN,JAX,12,1.9,0.33
 00-0034837,Calvin Ridley,WR,TEN,DET,14,0.0,0.21
 00-0034837,Calvin Ridley,WR,TEN,IND,15,2.2,0.69
+00-0034837,Calvin Ridley,WR,TEN,LV,16,16.1,0.87
 00-0034844,Saquon Barkley,RB,PHI,WAS,1,9.0,0.71
 00-0034844,Saquon Barkley,RB,PHI,TEN,2,3.0,0.16
 00-0034844,Saquon Barkley,RB,PHI,CHI,3,9.0,0.72
@@ -718,6 +762,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034855,Baker Mayfield,QB,TB,LAC,13,19.36,1.0
 00-0034855,Baker Mayfield,QB,TB,BAL,14,28.24,1.0
 00-0034855,Baker Mayfield,QB,TB,NO,15,3.88,1.0
+00-0034855,Baker Mayfield,QB,TB,ATL,16,14.08,1.0
 00-0034857,Josh Allen,QB,BUF,HOU,1,35.66,1.0
 00-0034857,Josh Allen,QB,BUF,DET,2,40.82,1.0
 00-0034857,Josh Allen,QB,BUF,LAC,3,17.46,1.0
@@ -732,6 +777,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034857,Josh Allen,QB,BUF,NE,13,21.68,1.0
 00-0034857,Josh Allen,QB,BUF,GB,14,35.14,1.0
 00-0034857,Josh Allen,QB,BUF,CHI,15,32.54,1.0
+00-0034857,Josh Allen,QB,BUF,DEN,16,26.14,1.0
 00-0034869,Sam Darnold,QB,SEA,NE,1,0.52,0.1
 00-0034869,Sam Darnold,QB,SEA,WAS,3,27.66,1.0
 00-0034869,Sam Darnold,QB,SEA,LAC,4,13.32,1.0
@@ -743,6 +789,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034869,Sam Darnold,QB,SEA,DAL,13,6.28,1.0
 00-0034869,Sam Darnold,QB,SEA,NYG,14,29.36,0.8
 00-0034869,Sam Darnold,QB,SEA,PHI,15,16.74,1.0
+00-0034869,Sam Darnold,QB,SEA,LA,16,11.22,1.0
 00-0034960,Jakobi Meyers,WR,JAX,CLE,1,12.2,0.65
 00-0034960,Jakobi Meyers,WR,JAX,DEN,2,3.8,0.9
 00-0034960,Jakobi Meyers,WR,JAX,NE,3,19.4,0.81
@@ -757,6 +804,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034960,Jakobi Meyers,WR,JAX,CHI,13,17.3,0.92
 00-0034960,Jakobi Meyers,WR,JAX,PIT,14,23.8,0.78
 00-0034960,Jakobi Meyers,WR,JAX,HOU,15,0.0,0.84
+00-0034960,Jakobi Meyers,WR,JAX,DAL,16,15.6,0.68
 00-0034975,Justice Hill,RB,BAL,IND,1,3.8,0.46
 00-0034975,Justice Hill,RB,BAL,NO,2,3.8,0.47
 00-0034975,Justice Hill,RB,BAL,DAL,3,3.3,0.33
@@ -771,6 +819,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034975,Justice Hill,RB,BAL,HOU,12,14.5,0.44
 00-0034975,Justice Hill,RB,BAL,TB,14,12.9,0.4
 00-0034975,Justice Hill,RB,BAL,PIT,15,13.0,0.47
+00-0034975,Justice Hill,RB,BAL,CLE,16,17.3,0.54
 00-0034981,Foster Moreau,TE,HOU,BUF,1,3.5,0.44
 00-0034981,Foster Moreau,TE,HOU,CIN,2,5.4,0.29
 00-0034981,Foster Moreau,TE,HOU,IND,3,8.7,0.57
@@ -779,6 +828,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0034981,Foster Moreau,TE,HOU,JAX,6,14.7,0.62
 00-0034981,Foster Moreau,TE,HOU,IND,11,1.8,0.45
 00-0034981,Foster Moreau,TE,HOU,PIT,13,0.0,0.31
+00-0034981,Foster Moreau,TE,HOU,PHI,16,8.6,0.49
 00-0035021,Ashton Dulin,WR,IND,BAL,1,0.0,0.19
 00-0035021,Ashton Dulin,WR,IND,WAS,4,5.9,0.35
 00-0035021,Ashton Dulin,WR,IND,MIN,7,0.0,0.02
@@ -789,6 +839,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035021,Ashton Dulin,WR,IND,NYG,12,0.0,0.38
 00-0035021,Ashton Dulin,WR,IND,PHI,14,3.8,0.35
 00-0035021,Ashton Dulin,WR,IND,TEN,15,1.7,0.49
+00-0035021,Ashton Dulin,WR,IND,CIN,16,5.0,0.51
 00-0035039,Stephen Carlson,TE,CHI,TB,9,0.0,0.21
 00-0035039,Stephen Carlson,TE,CHI,DET,12,5.0,0.47
 00-0035039,Stephen Carlson,TE,CHI,JAX,13,3.0,0.58
@@ -804,6 +855,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035208,Olamide Zaccheaus,WR,ATL,KC,10,3.7,0.4
 00-0035208,Olamide Zaccheaus,WR,ATL,MIN,12,0.0,0.32
 00-0035208,Olamide Zaccheaus,WR,ATL,DET,13,0.0,0.28
+00-0035208,Olamide Zaccheaus,WR,ATL,TB,16,3.9,0.33
 00-0035228,Kyler Murray,QB,MIN,GB,1,-0.38,0.17
 00-0035228,Kyler Murray,QB,MIN,TB,3,10.42,1.0
 00-0035228,Kyler Murray,QB,MIN,MIA,4,11.48,1.0
@@ -823,6 +875,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035229,T.J. Hockenson,TE,MIN,CAR,13,10.8,0.72
 00-0035229,T.J. Hockenson,TE,MIN,NE,14,9.8,0.81
 00-0035229,T.J. Hockenson,TE,MIN,DET,15,15.2,0.8
+00-0035229,T.J. Hockenson,TE,MIN,WAS,16,9.4,0.71
 00-0035249,Josh Oliver,TE,MIN,GB,1,4.2,0.65
 00-0035249,Josh Oliver,TE,MIN,CHI,2,3.4,0.6
 00-0035249,Josh Oliver,TE,MIN,TB,3,0.0,0.41
@@ -837,6 +890,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035250,Devin Singletary,RB,NYG,SF,13,11.2,0.78
 00-0035250,Devin Singletary,RB,NYG,SEA,14,1.3,0.06
 00-0035250,Devin Singletary,RB,NYG,CLE,15,0.0,0.0
+00-0035250,Devin Singletary,RB,NYG,DET,16,1.0,0.04
 00-0035261,Tony Pollard,RB,TEN,NYJ,1,4.4,0.52
 00-0035261,Tony Pollard,RB,TEN,PHI,2,7.5,0.55
 00-0035261,Tony Pollard,RB,TEN,NYG,3,13.6,0.53
@@ -851,6 +905,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035261,Tony Pollard,RB,TEN,WAS,13,11.7,0.92
 00-0035261,Tony Pollard,RB,TEN,DET,14,24.8,0.91
 00-0035261,Tony Pollard,RB,TEN,IND,15,17.8,0.93
+00-0035261,Tony Pollard,RB,TEN,LV,16,20.5,0.9
 00-0035264,Jarrett Stidham,QB,DEN,MIA,13,0.36,0.16
 00-0035289,Gardner Minshew,QB,ARI,DAL,8,19.52,0.42
 00-0035289,Gardner Minshew,QB,ARI,SEA,9,7.04,1.0
@@ -874,6 +929,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035500,Greg Dortch,WR,BUF,NE,13,0.7,0.07
 00-0035500,Greg Dortch,WR,BUF,GB,14,0.0,0.06
 00-0035500,Greg Dortch,WR,BUF,CHI,15,0.0,0.11
+00-0035500,Greg Dortch,WR,BUF,DEN,16,0.0,0.06
 00-0035537,Ty Johnson,RB,BUF,LAC,3,9.0,0.23
 00-0035537,Ty Johnson,RB,BUF,NE,4,3.2,0.32
 00-0035537,Ty Johnson,RB,BUF,LA,5,11.2,0.22
@@ -886,12 +942,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035537,Ty Johnson,RB,BUF,NE,13,2.7,0.28
 00-0035537,Ty Johnson,RB,BUF,GB,14,1.1,0.31
 00-0035537,Ty Johnson,RB,BUF,CHI,15,4.4,0.28
+00-0035537,Ty Johnson,RB,BUF,DEN,16,5.3,0.39
 00-0035544,Tom Kennedy,WR,DET,NO,1,0.0,0.0
 00-0035544,Tom Kennedy,WR,DET,BUF,2,0.0,0.0
 00-0035544,Tom Kennedy,WR,DET,NYJ,3,0.0,0.0
 00-0035544,Tom Kennedy,WR,DET,CAR,4,0.0,0.01
 00-0035544,Tom Kennedy,WR,DET,ARI,5,0.0,0.0
 00-0035567,Craig Reynolds,RB,WAS,IND,4,0.4,0.09
+00-0035567,Craig Reynolds,RB,TB,ATL,16,0.0,0.0
 00-0035594,Travis Homer,RB,PIT,NE,2,1.6,0.03
 00-0035594,Travis Homer,RB,PIT,CIN,3,0.0,0.05
 00-0035594,Travis Homer,RB,PIT,CLE,4,-0.1,0.03
@@ -912,6 +970,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035631,Drew Sample,TE,CIN,NO,12,1.2,0.54
 00-0035631,Drew Sample,TE,CIN,CLE,13,4.2,0.51
 00-0035631,Drew Sample,TE,CIN,CAR,15,1.4,0.46
+00-0035631,Drew Sample,TE,CIN,IND,16,4.0,0.52
 00-0035640,DK Metcalf,WR,PIT,ATL,1,8.0,0.96
 00-0035640,DK Metcalf,WR,PIT,NE,2,6.7,0.97
 00-0035640,DK Metcalf,WR,PIT,CIN,3,12.1,0.95
@@ -926,6 +985,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035640,DK Metcalf,WR,PIT,HOU,13,9.9,0.92
 00-0035640,DK Metcalf,WR,PIT,JAX,14,12.1,0.95
 00-0035640,DK Metcalf,WR,PIT,BAL,15,12.7,0.9
+00-0035640,DK Metcalf,WR,PIT,CAR,16,8.7,0.93
 00-0035644,Noah Fant,TE,NO,DET,1,13.3,0.41
 00-0035644,Noah Fant,TE,NO,BAL,2,0.0,0.44
 00-0035644,Noah Fant,TE,NO,LV,3,19.3,0.57
@@ -939,6 +999,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035644,Noah Fant,TE,NO,GB,13,11.0,0.44
 00-0035644,Noah Fant,TE,NO,CAR,14,0.0,0.43
 00-0035644,Noah Fant,TE,NO,TB,15,2.7,0.44
+00-0035644,Noah Fant,TE,NO,ARI,16,4.6,0.52
 00-0035659,Terry McLaurin,WR,WAS,PHI,1,3.4,0.87
 00-0035659,Terry McLaurin,WR,WAS,DAL,2,7.0,0.7
 00-0035659,Terry McLaurin,WR,WAS,SEA,3,19.7,0.75
@@ -980,6 +1041,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035700,Josh Jacobs,RB,GB,NO,13,10.7,0.65
 00-0035700,Josh Jacobs,RB,GB,BUF,14,18.1,0.57
 00-0035700,Josh Jacobs,RB,GB,MIA,15,17.5,0.6
+00-0035700,Josh Jacobs,RB,GB,CHI,16,5.6,0.75
 00-0035704,Drew Lock,QB,SEA,NE,1,12.78,0.9
 00-0035704,Drew Lock,QB,SEA,ARI,2,21.4,1.0
 00-0035704,Drew Lock,QB,SEA,ARI,9,12.6,1.0
@@ -995,6 +1057,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035710,Daniel Jones,QB,IND,DAL,9,10.3,1.0
 00-0035710,Daniel Jones,QB,IND,MIA,10,5.22,1.0
 00-0035710,Daniel Jones,QB,IND,HOU,11,4.06,0.94
+00-0035710,Daniel Jones,QB,ATL,TB,16,5.84,1.0
 00-0035719,Deebo Samuel Sr.,WR,SF,LA,1,18.0,0.42
 00-0035719,Deebo Samuel Sr.,WR,SF,MIA,2,6.5,0.6
 00-0035719,Deebo Samuel Sr.,WR,SF,ARI,3,15.4,0.76
@@ -1017,6 +1080,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0035891,Cody White,WR,MIN,CAR,13,0.0,0.63
 00-0035891,Cody White,WR,MIN,NE,14,0.0,0.43
 00-0035891,Cody White,WR,MIN,DET,15,3.6,0.27
+00-0035891,Cody White,WR,MIN,WAS,16,4.3,0.33
 00-0035993,Tyler Huntley,QB,BAL,TEN,4,4.12,0.48
 00-0035993,Tyler Huntley,QB,BAL,ATL,5,24.04,1.0
 00-0035993,Tyler Huntley,QB,BAL,CLE,6,13.4,1.0
@@ -1039,6 +1103,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036040,Juwan Johnson,TE,NO,GB,13,1.3,0.33
 00-0036040,Juwan Johnson,TE,NO,CAR,14,13.0,0.62
 00-0036040,Juwan Johnson,TE,NO,TB,15,11.5,0.62
+00-0036040,Juwan Johnson,TE,NO,ARI,16,11.2,0.34
 00-0036139,Rico Dowdle,RB,PIT,ATL,1,4.1,0.58
 00-0036139,Rico Dowdle,RB,PIT,NE,2,6.4,0.26
 00-0036139,Rico Dowdle,RB,PIT,TB,6,7.9,0.27
@@ -1050,6 +1115,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036139,Rico Dowdle,RB,PIT,HOU,13,0.3,0.11
 00-0036139,Rico Dowdle,RB,PIT,JAX,14,4.5,0.46
 00-0036139,Rico Dowdle,RB,PIT,BAL,15,6.8,0.43
+00-0036139,Rico Dowdle,RB,PIT,CAR,16,4.1,0.5
 00-0036158,J.K. Dobbins,RB,DEN,KC,1,3.6,0.43
 00-0036158,J.K. Dobbins,RB,DEN,JAX,2,3.6,0.34
 00-0036158,J.K. Dobbins,RB,DEN,LA,3,6.3,0.49
@@ -1062,6 +1128,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036158,J.K. Dobbins,RB,DEN,LV,11,0.0,0.01
 00-0036158,J.K. Dobbins,RB,JAX,PIT,14,10.7,0.2
 00-0036158,J.K. Dobbins,RB,JAX,HOU,15,6.6,0.32
+00-0036158,J.K. Dobbins,RB,JAX,DAL,16,9.9,0.33
 00-0036182,Nick Westbrook-Ikhine,WR,IND,WAS,4,0.0,0.17
 00-0036182,Nick Westbrook-Ikhine,WR,IND,PIT,5,0.0,0.1
 00-0036182,Nick Westbrook-Ikhine,WR,IND,MIA,10,0.0,0.19
@@ -1085,6 +1152,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036223,Jonathan Taylor,RB,IND,NYG,12,32.9,0.89
 00-0036223,Jonathan Taylor,RB,IND,PHI,14,23.5,0.88
 00-0036223,Jonathan Taylor,RB,IND,TEN,15,9.6,0.82
+00-0036223,Jonathan Taylor,RB,IND,CIN,16,13.5,0.68
 00-0036244,Colby Parkinson,TE,LA,SF,1,1.6,0.77
 00-0036244,Colby Parkinson,TE,LA,NYG,2,3.5,0.71
 00-0036244,Colby Parkinson,TE,LA,DEN,3,0.0,0.43
@@ -1097,6 +1165,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036244,Colby Parkinson,TE,LA,KC,13,6.9,0.83
 00-0036244,Colby Parkinson,TE,LA,SF,14,8.3,0.59
 00-0036244,Colby Parkinson,TE,LA,DAL,15,15.1,0.87
+00-0036244,Colby Parkinson,TE,LA,SEA,16,7.0,0.79
 00-0036252,Michael Pittman,WR,PIT,ATL,1,8.8,0.88
 00-0036252,Michael Pittman,WR,PIT,CIN,3,3.6,0.73
 00-0036252,Michael Pittman,WR,PIT,CLE,4,3.5,0.72
@@ -1104,6 +1173,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036252,Michael Pittman,WR,PIT,HOU,13,4.9,0.26
 00-0036252,Michael Pittman,WR,PIT,JAX,14,1.7,0.51
 00-0036252,Michael Pittman,WR,PIT,BAL,15,0.9,0.28
+00-0036252,Michael Pittman,WR,PIT,CAR,16,1.4,0.32
 00-0036259,Jauan Jennings,WR,MIN,GB,1,0.0,0.48
 00-0036259,Jauan Jennings,WR,MIN,TB,3,1.1,0.8
 00-0036259,Jauan Jennings,WR,MIN,MIA,4,1.8,0.95
@@ -1126,14 +1196,17 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036264,Jordan Love,QB,GB,NO,13,23.76,1.0
 00-0036264,Jordan Love,QB,GB,BUF,14,29.28,1.0
 00-0036264,Jordan Love,QB,GB,MIA,15,27.3,0.92
+00-0036264,Jordan Love,QB,GB,CHI,16,15.2,1.0
 00-0036265,AJ Dillon,RB,CAR,CHI,1,2.8,0.1
 00-0036265,AJ Dillon,RB,CAR,ATL,2,-0.3,0.06
 00-0036265,AJ Dillon,RB,CAR,CLE,3,2.4,0.16
 00-0036265,AJ Dillon,RB,CAR,DET,4,1.7,0.15
 00-0036265,AJ Dillon,RB,PHI,ARI,13,2.6,0.15
+00-0036265,AJ Dillon,RB,PHI,HOU,16,7.8,0.63
 00-0036271,Quez Watkins,WR,IND,HOU,11,3.6,0.1
 00-0036271,Quez Watkins,WR,IND,NYG,12,0.0,0.22
 00-0036271,Quez Watkins,WR,IND,PHI,14,11.1,0.12
+00-0036271,Quez Watkins,WR,IND,CIN,16,0.0,0.09
 00-0036275,D'Andre Swift,RB,CHI,CAR,1,32.4,0.57
 00-0036275,D'Andre Swift,RB,CHI,MIN,2,12.9,0.68
 00-0036275,D'Andre Swift,RB,CHI,PHI,3,10.8,0.69
@@ -1147,6 +1220,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036275,D'Andre Swift,RB,CHI,DET,12,29.2,0.49
 00-0036275,D'Andre Swift,RB,CHI,JAX,13,3.5,0.47
 00-0036275,D'Andre Swift,RB,CHI,BUF,15,16.5,0.62
+00-0036275,D'Andre Swift,RB,CHI,GB,16,22.0,0.57
 00-0036290,Cole Kmet,TE,CHI,CAR,1,11.5,0.57
 00-0036290,Cole Kmet,TE,CHI,MIN,2,0.0,0.69
 00-0036290,Cole Kmet,TE,CHI,PHI,3,0.0,0.6
@@ -1180,6 +1254,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036322,Justin Jefferson,WR,MIN,CAR,13,40.9,0.91
 00-0036322,Justin Jefferson,WR,MIN,NE,14,15.3,0.9
 00-0036322,Justin Jefferson,WR,MIN,DET,15,19.4,0.99
+00-0036322,Justin Jefferson,WR,MIN,WAS,16,11.9,0.97
 00-0036331,Devin Duvernay,WR,ARI,LAC,1,0.0,0.0
 00-0036331,Devin Duvernay,WR,ARI,SEA,2,0.0,0.0
 00-0036331,Devin Duvernay,WR,ARI,SF,3,0.0,0.0
@@ -1193,9 +1268,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036331,Devin Duvernay,WR,ARI,KC,11,0.0,0.04
 00-0036331,Devin Duvernay,WR,ARI,WAS,12,0.0,0.08
 00-0036331,Devin Duvernay,WR,BAL,PIT,15,0.0,0.0
+00-0036331,Devin Duvernay,WR,BAL,CLE,16,0.0,0.0
 00-0036345,K.J. Osborn,WR,TEN,WAS,13,0.0,0.0
 00-0036345,K.J. Osborn,WR,TEN,DET,14,0.0,0.01
 00-0036345,K.J. Osborn,WR,TEN,IND,15,0.0,0.07
+00-0036345,K.J. Osborn,WR,TEN,LV,16,0.0,0.1
 00-0036355,Justin Herbert,QB,LAC,ARI,1,13.26,1.0
 00-0036355,Justin Herbert,QB,LAC,LV,2,7.88,1.0
 00-0036355,Justin Herbert,QB,LAC,BUF,3,12.74,1.0
@@ -1209,6 +1286,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036355,Justin Herbert,QB,LAC,TB,13,4.96,1.0
 00-0036355,Justin Herbert,QB,LAC,LV,14,32.58,1.0
 00-0036355,Justin Herbert,QB,LAC,SF,15,22.44,1.0
+00-0036355,Justin Herbert,QB,LAC,MIA,16,19.92,1.0
 00-0036358,CeeDee Lamb,WR,DAL,NYG,1,15.4,0.81
 00-0036358,CeeDee Lamb,WR,DAL,WAS,2,35.3,0.75
 00-0036358,CeeDee Lamb,WR,DAL,BAL,3,20.2,0.82
@@ -1223,6 +1301,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036358,CeeDee Lamb,WR,DAL,PHI,12,20.4,0.88
 00-0036358,CeeDee Lamb,WR,DAL,SEA,13,20.9,0.77
 00-0036358,CeeDee Lamb,WR,DAL,LA,15,4.1,0.93
+00-0036358,CeeDee Lamb,WR,DAL,JAX,16,11.2,0.83
 00-0036387,Jalen Reagor,WR,MIA,IND,10,0.0,0.12
 00-0036387,Jalen Reagor,WR,MIA,DEN,13,0.0,0.22
 00-0036387,Jalen Reagor,WR,MIA,CHI,14,1.6,0.32
@@ -1244,6 +1323,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036407,Jerry Jeudy,WR,CLE,CIN,13,9.2,0.6
 00-0036407,Jerry Jeudy,WR,CLE,ATL,14,3.5,0.41
 00-0036407,Jerry Jeudy,WR,CLE,NYG,15,2.4,0.52
+00-0036407,Jerry Jeudy,WR,CLE,BAL,16,2.2,0.6
 00-0036410,Tee Higgins,WR,CIN,TB,1,8.9,0.72
 00-0036410,Tee Higgins,WR,CIN,HOU,2,14.5,0.72
 00-0036410,Tee Higgins,WR,CIN,PIT,3,21.0,0.93
@@ -1256,6 +1336,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036410,Tee Higgins,WR,CIN,WAS,11,12.3,0.97
 00-0036410,Tee Higgins,WR,CIN,KC,14,7.6,0.71
 00-0036410,Tee Higgins,WR,CIN,CAR,15,21.6,0.79
+00-0036410,Tee Higgins,WR,CIN,IND,16,7.3,0.77
 00-0036415,Van Jefferson,WR,WAS,PHI,8,0.0,0.12
 00-0036415,Van Jefferson,WR,WAS,LA,9,16.8,0.58
 00-0036415,Van Jefferson,WR,WAS,CIN,11,0.0,0.24
@@ -1272,6 +1353,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036422,Adam Trautman,TE,DEN,MIA,13,0.0,0.65
 00-0036422,Adam Trautman,TE,DEN,NYJ,14,5.9,0.57
 00-0036422,Adam Trautman,TE,DEN,LV,15,8.3,0.48
+00-0036422,Adam Trautman,TE,DEN,BUF,16,0.0,0.49
 00-0036425,DeeJay Dallas,RB,MIN,GB,1,1.1,0.09
 00-0036425,DeeJay Dallas,RB,MIN,CHI,2,3.0,0.15
 00-0036425,DeeJay Dallas,RB,MIN,TB,3,0.2,0.15
@@ -1286,6 +1368,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036425,DeeJay Dallas,RB,MIN,CAR,13,1.9,0.12
 00-0036425,DeeJay Dallas,RB,MIN,NE,14,2.2,0.1
 00-0036425,DeeJay Dallas,RB,MIN,DET,15,0.0,0.14
+00-0036425,DeeJay Dallas,RB,MIN,WAS,16,1.9,0.14
 00-0036429,Charlie Woerner,TE,ATL,CAR,2,0.0,0.49
 00-0036429,Charlie Woerner,TE,ATL,NO,4,0.0,0.58
 00-0036429,Charlie Woerner,TE,ATL,BAL,5,2.3,0.66
@@ -1297,6 +1380,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036429,Charlie Woerner,TE,ATL,DET,13,0.0,0.52
 00-0036429,Charlie Woerner,TE,ATL,CLE,14,2.5,0.22
 00-0036429,Charlie Woerner,TE,ATL,WAS,15,1.6,0.64
+00-0036429,Charlie Woerner,TE,ATL,TB,16,0.0,0.29
 00-0036442,Joe Burrow,QB,CIN,TB,1,14.16,1.0
 00-0036442,Joe Burrow,QB,CIN,HOU,2,16.18,1.0
 00-0036442,Joe Burrow,QB,CIN,PIT,3,22.58,1.0
@@ -1311,6 +1395,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036442,Joe Burrow,QB,CIN,CLE,13,10.24,0.92
 00-0036442,Joe Burrow,QB,CIN,KC,14,14.68,1.0
 00-0036442,Joe Burrow,QB,CIN,CAR,15,16.18,0.9
+00-0036442,Joe Burrow,QB,CIN,IND,16,21.48,0.89
 00-0036463,Chris Blair,WR,ATL,PIT,1,0.0,0.17
 00-0036463,Chris Blair,WR,ATL,CAR,2,1.6,0.49
 00-0036463,Chris Blair,WR,ATL,GB,3,2.0,0.18
@@ -1321,6 +1406,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036463,Chris Blair,WR,ATL,KC,10,3.6,0.21
 00-0036463,Chris Blair,WR,ATL,DET,13,3.9,0.69
 00-0036463,Chris Blair,WR,ATL,WAS,15,5.3,0.63
+00-0036463,Chris Blair,WR,ATL,TB,16,3.0,0.61
 00-0036510,Kenny Yeboah,TE,ARI,DAL,8,0.0,0.0
 00-0036550,Rashod Bateman,WR,BAL,IND,1,0.0,0.78
 00-0036550,Rashod Bateman,WR,BAL,NO,2,21.8,0.93
@@ -1347,6 +1433,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036554,Nico Collins,WR,HOU,PIT,13,4.5,0.83
 00-0036554,Nico Collins,WR,HOU,WAS,14,15.3,0.9
 00-0036554,Nico Collins,WR,HOU,JAX,15,8.7,0.82
+00-0036554,Nico Collins,WR,HOU,PHI,16,4.3,0.94
 00-0036555,Chuba Hubbard,RB,CAR,CHI,1,23.7,0.71
 00-0036555,Chuba Hubbard,RB,CAR,ATL,2,14.4,0.65
 00-0036555,Chuba Hubbard,RB,CAR,CLE,3,15.0,0.84
@@ -1361,12 +1448,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036555,Chuba Hubbard,RB,CAR,MIN,13,13.2,0.84
 00-0036555,Chuba Hubbard,RB,CAR,NO,14,39.5,0.76
 00-0036555,Chuba Hubbard,RB,CAR,CIN,15,26.0,0.71
+00-0036555,Chuba Hubbard,RB,CAR,PIT,16,17.7,0.82
 00-0036556,Brevin Jordan,TE,HOU,DAL,4,2.3,0.09
 00-0036556,Brevin Jordan,TE,HOU,TEN,5,0.0,0.15
 00-0036556,Brevin Jordan,TE,HOU,JAX,6,0.9,0.08
 00-0036556,Brevin Jordan,TE,HOU,NYG,7,0.0,0.02
 00-0036556,Brevin Jordan,TE,HOU,LAC,9,0.0,0.11
 00-0036556,Brevin Jordan,TE,HOU,JAX,15,0.0,0.08
+00-0036556,Brevin Jordan,TE,HOU,PHI,16,0.0,0.12
 00-0036567,Elijah Mitchell,RB,PHI,DAL,7,6.4,0.21
 00-0036567,Elijah Mitchell,RB,PHI,WAS,8,7.7,0.57
 00-0036567,Elijah Mitchell,RB,PHI,NYG,9,5.6,0.41
@@ -1379,6 +1468,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036590,Quintin Morris,TE,JAX,TEN,10,0.0,0.08
 00-0036590,Quintin Morris,TE,JAX,TEN,12,0.0,0.1
 00-0036590,Quintin Morris,TE,JAX,HOU,15,0.0,0.2
+00-0036590,Quintin Morris,TE,JAX,DAL,16,0.0,0.24
 00-0036613,Jaylen Waddle,WR,DEN,KC,1,1.2,0.75
 00-0036613,Jaylen Waddle,WR,DEN,JAX,2,21.8,0.61
 00-0036613,Jaylen Waddle,WR,DEN,LA,3,6.4,0.73
@@ -1393,6 +1483,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036613,Jaylen Waddle,WR,DEN,MIA,13,10.6,0.43
 00-0036613,Jaylen Waddle,WR,DEN,NYJ,14,9.7,0.68
 00-0036613,Jaylen Waddle,WR,DEN,LV,15,10.4,0.59
+00-0036613,Jaylen Waddle,WR,DEN,BUF,16,9.9,0.61
 00-0036626,Dyami Brown,WR,WAS,PHI,1,0.0,0.53
 00-0036626,Dyami Brown,WR,WAS,DAL,2,4.1,0.55
 00-0036626,Dyami Brown,WR,WAS,SEA,3,0.0,0.3
@@ -1420,6 +1511,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036630,Tylan Wallace,WR,CLE,CIN,13,0.0,0.39
 00-0036630,Tylan Wallace,WR,CLE,ATL,14,1.5,0.71
 00-0036630,Tylan Wallace,WR,CLE,NYG,15,0.0,0.07
+00-0036630,Tylan Wallace,WR,CLE,BAL,16,0.0,0.24
 00-0036637,Noah Gray,TE,KC,DEN,1,1.5,0.55
 00-0036637,Noah Gray,TE,KC,IND,2,0.0,0.5
 00-0036637,Noah Gray,TE,KC,MIA,3,6.9,0.63
@@ -1434,6 +1526,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036637,Noah Gray,TE,KC,LA,13,4.1,0.53
 00-0036637,Noah Gray,TE,KC,CIN,14,5.4,0.48
 00-0036637,Noah Gray,TE,KC,NE,15,3.0,0.61
+00-0036637,Noah Gray,TE,KC,SF,16,1.6,0.66
 00-0036646,Simi Fehoko,WR,ARI,LAC,1,0.0,0.08
 00-0036646,Simi Fehoko,WR,ARI,SF,3,0.0,0.0
 00-0036646,Simi Fehoko,WR,ARI,NYG,4,0.0,0.0
@@ -1446,6 +1539,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036646,Simi Fehoko,WR,ARI,WAS,12,8.9,0.92
 00-0036646,Simi Fehoko,WR,ARI,PHI,13,1.6,0.76
 00-0036646,Simi Fehoko,WR,ARI,NYJ,15,4.2,0.84
+00-0036646,Simi Fehoko,WR,ARI,NO,16,3.1,0.81
 00-0036741,Jack Stoll,TE,LA,SF,14,0.0,0.0
 00-0036754,Brock Wright,TE,DET,NO,1,1.5,0.51
 00-0036754,Brock Wright,TE,DET,BUF,2,0.0,0.26
@@ -1456,6 +1550,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036754,Brock Wright,TE,DET,TB,11,6.2,0.74
 00-0036754,Brock Wright,TE,DET,CHI,12,0.0,0.49
 00-0036754,Brock Wright,TE,DET,ATL,13,1.2,0.44
+00-0036754,Brock Wright,TE,DET,NYG,16,1.3,0.44
 00-0036775,Brandon Smith,WR,PIT,TB,6,0.0,0.52
 00-0036775,Brandon Smith,WR,PIT,NO,7,4.4,0.45
 00-0036775,Brandon Smith,WR,PIT,CIN,10,3.5,0.77
@@ -1477,6 +1572,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036842,Kene Nwangwu,RB,NYJ,LAC,11,0.0,0.0
 00-0036842,Kene Nwangwu,RB,NYJ,DEN,14,0.0,0.0
 00-0036842,Kene Nwangwu,RB,NYJ,ARI,15,0.0,0.0
+00-0036842,Kene Nwangwu,RB,NYJ,NE,16,0.0,0.0
 00-0036849,Tutu Atwell,WR,LA,NYG,2,2.9,0.18
 00-0036849,Tutu Atwell,WR,LA,PHI,4,1.8,0.23
 00-0036849,Tutu Atwell,WR,LA,BUF,5,1.4,0.39
@@ -1486,6 +1582,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036849,Tutu Atwell,WR,LA,KC,13,2.1,0.09
 00-0036849,Tutu Atwell,WR,LA,SF,14,7.8,0.56
 00-0036849,Tutu Atwell,WR,LA,DAL,15,0.0,0.15
+00-0036849,Tutu Atwell,WR,LA,SEA,16,2.5,0.4
 00-0036862,Ben Skowronek,WR,PIT,NE,2,1.2,0.21
 00-0036862,Ben Skowronek,WR,PIT,CIN,3,9.3,0.18
 00-0036862,Ben Skowronek,WR,PIT,CLE,4,1.7,0.11
@@ -1505,6 +1602,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036875,Rhamondre Stevenson,RB,NE,BUF,13,15.6,0.84
 00-0036875,Rhamondre Stevenson,RB,NE,MIN,14,7.5,0.77
 00-0036875,Rhamondre Stevenson,RB,NE,KC,15,16.4,0.89
+00-0036875,Rhamondre Stevenson,RB,NE,NYJ,16,8.4,0.53
 00-0036876,Kylen Granson,TE,TEN,HOU,5,0.0,0.05
 00-0036876,Kylen Granson,TE,TEN,DET,14,0.0,0.0
 00-0036887,Luke Farrell,TE,SF,LA,1,3.9,0.71
@@ -1518,6 +1616,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036887,Luke Farrell,TE,SF,MIN,11,1.7,0.48
 00-0036887,Luke Farrell,TE,SF,SEA,12,1.5,0.36
 00-0036887,Luke Farrell,TE,SF,NYG,13,9.8,0.38
+00-0036887,Luke Farrell,TE,SF,KC,16,0.0,0.23
 00-0036893,Najee Harris,RB,NYG,LA,2,0.6,0.14
 00-0036893,Najee Harris,RB,NYG,TEN,3,5.2,0.22
 00-0036893,Najee Harris,RB,NYG,ARI,4,3.0,0.18
@@ -1552,6 +1651,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036900,Ja'Marr Chase,WR,CIN,CLE,13,29.2,0.88
 00-0036900,Ja'Marr Chase,WR,CIN,KC,14,15.0,0.89
 00-0036900,Ja'Marr Chase,WR,CIN,CAR,15,27.1,0.89
+00-0036900,Ja'Marr Chase,WR,CIN,IND,16,14.0,0.82
 00-0036906,Khalil Herbert,RB,ATL,SF,7,3.8,0.16
 00-0036906,Khalil Herbert,RB,ATL,TB,8,2.5,0.19
 00-0036906,Khalil Herbert,RB,ATL,CIN,9,2.9,0.18
@@ -1559,6 +1659,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036906,Khalil Herbert,RB,ATL,DET,13,0.0,0.11
 00-0036906,Khalil Herbert,RB,ATL,CLE,14,5.9,0.28
 00-0036906,Khalil Herbert,RB,ATL,WAS,15,3.9,0.18
+00-0036906,Khalil Herbert,RB,ATL,TB,16,3.2,0.49
 00-0036912,DeVonta Smith,WR,PHI,WAS,1,8.3,0.95
 00-0036912,DeVonta Smith,WR,PHI,TEN,2,27.7,0.88
 00-0036912,DeVonta Smith,WR,PHI,CHI,3,12.5,1.0
@@ -1568,6 +1669,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036912,DeVonta Smith,WR,PHI,ARI,13,16.0,0.87
 00-0036912,DeVonta Smith,WR,PHI,IND,14,0.0,0.76
 00-0036912,DeVonta Smith,WR,PHI,SEA,15,19.9,0.95
+00-0036912,DeVonta Smith,WR,PHI,HOU,16,7.4,0.97
 00-0036919,Kenny Gainwell,RB,TB,CIN,1,2.8,0.46
 00-0036919,Kenny Gainwell,RB,TB,CLE,2,4.5,0.35
 00-0036919,Kenny Gainwell,RB,TB,MIN,3,3.0,0.46
@@ -1598,6 +1700,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036963,Amon-Ra St. Brown,WR,DET,ATL,13,12.1,0.86
 00-0036963,Amon-Ra St. Brown,WR,DET,TEN,14,25.2,0.86
 00-0036963,Amon-Ra St. Brown,WR,DET,MIN,15,6.4,0.42
+00-0036963,Amon-Ra St. Brown,WR,DET,NYG,16,15.4,0.76
 00-0036970,Kyle Pitts,TE,ATL,PIT,1,0.0,0.63
 00-0036970,Kyle Pitts,TE,ATL,CAR,2,2.5,0.38
 00-0036970,Kyle Pitts,TE,ATL,GB,3,1.5,0.59
@@ -1612,6 +1715,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036970,Kyle Pitts,TE,ATL,DET,13,7.4,0.74
 00-0036970,Kyle Pitts,TE,ATL,CLE,14,6.8,0.78
 00-0036970,Kyle Pitts,TE,ATL,WAS,15,17.7,0.6
+00-0036970,Kyle Pitts,TE,ATL,TB,16,6.6,0.86
 00-0036971,Trevor Lawrence,QB,JAX,CLE,1,26.1,0.88
 00-0036971,Trevor Lawrence,QB,JAX,DEN,2,6.16,1.0
 00-0036971,Trevor Lawrence,QB,JAX,NE,3,19.78,0.95
@@ -1625,6 +1729,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036971,Trevor Lawrence,QB,JAX,TEN,12,16.42,1.0
 00-0036971,Trevor Lawrence,QB,JAX,CHI,13,10.56,1.0
 00-0036971,Trevor Lawrence,QB,JAX,PIT,14,7.2,1.0
+00-0036971,Trevor Lawrence,QB,JAX,DAL,16,13.64,1.0
 00-0036972,Mac Jones,QB,SF,MIA,2,-0.2,0.15
 00-0036972,Mac Jones,QB,SF,LV,9,-0.3,0.08
 00-0036972,Mac Jones,QB,SF,MIN,11,0.1,0.11
@@ -1639,12 +1744,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036973,Travis Etienne,RB,NO,GB,13,13.4,0.4
 00-0036973,Travis Etienne,RB,NO,CAR,14,14.9,0.59
 00-0036973,Travis Etienne,RB,NO,TB,15,14.4,0.43
+00-0036973,Travis Etienne,RB,NO,ARI,16,6.7,0.48
 00-0036980,Elijah Moore,WR,PHI,CAR,6,1.4,0.12
 00-0036980,Elijah Moore,WR,PHI,DAL,7,3.6,0.33
 00-0036980,Elijah Moore,WR,PHI,NYG,9,0.7,0.37
 00-0036980,Elijah Moore,WR,PHI,DAL,12,8.7,0.32
 00-0036980,Elijah Moore,WR,PHI,IND,14,-0.4,0.39
 00-0036980,Elijah Moore,WR,PHI,SEA,15,4.2,0.6
+00-0036980,Elijah Moore,WR,PHI,HOU,16,-0.2,0.47
 00-0036988,Josh Palmer,WR,BUF,HOU,1,10.4,0.31
 00-0036988,Josh Palmer,WR,BUF,DET,2,11.3,0.38
 00-0036988,Josh Palmer,WR,BUF,NE,4,1.3,0.59
@@ -1664,6 +1771,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0036997,Javonte Williams,RB,DAL,PHI,12,33.3,0.84
 00-0036997,Javonte Williams,RB,DAL,SEA,13,7.6,0.61
 00-0036997,Javonte Williams,RB,DAL,LA,15,9.8,0.91
+00-0036997,Javonte Williams,RB,DAL,JAX,16,5.9,0.8
 00-0037004,Hunter Long,TE,ARI,LAC,1,0.0,0.35
 00-0037004,Hunter Long,TE,ARI,SEA,2,0.0,0.3
 00-0037004,Hunter Long,TE,ARI,SF,3,1.5,0.34
@@ -1687,6 +1795,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037005,Tommy Tremble,TE,CAR,MIN,13,8.0,0.78
 00-0037005,Tommy Tremble,TE,CAR,NO,14,25.7,0.91
 00-0037005,Tommy Tremble,TE,CAR,CIN,15,17.0,0.75
+00-0037005,Tommy Tremble,TE,CAR,PIT,16,-0.1,0.85
 00-0037077,Sam Howell,QB,DAL,SEA,13,0.8,0.14
 00-0037085,Tyler Badie,RB,DEN,JAX,2,4.9,0.26
 00-0037085,Tyler Badie,RB,DEN,LA,3,2.4,0.18
@@ -1697,6 +1806,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037085,Tyler Badie,RB,DEN,MIA,13,2.4,0.19
 00-0037085,Tyler Badie,RB,DEN,NYJ,14,0.0,0.1
 00-0037085,Tyler Badie,RB,DEN,LV,15,0.0,0.03
+00-0037085,Tyler Badie,RB,DEN,BUF,16,0.0,0.1
 00-0037086,Grant Calcaterra,TE,PHI,NYG,9,0.0,0.1
 00-0037086,Grant Calcaterra,TE,PHI,ARI,13,0.0,0.38
 00-0037086,Grant Calcaterra,TE,PHI,IND,14,1.6,0.22
@@ -1714,6 +1824,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037091,Bo Melton,WR,GB,NO,13,8.5,0.32
 00-0037091,Bo Melton,WR,GB,BUF,14,2.5,0.3
 00-0037091,Bo Melton,WR,GB,MIA,15,1.5,0.3
+00-0037091,Bo Melton,WR,GB,CHI,16,0.0,0.16
 00-0037093,Dareke Young,WR,LV,MIA,1,0.0,0.15
 00-0037093,Dareke Young,WR,LV,LAC,2,3.7,0.19
 00-0037093,Dareke Young,WR,LV,NO,3,0.0,0.17
@@ -1725,12 +1836,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037093,Dareke Young,WR,LV,CLE,12,0.0,0.2
 00-0037093,Dareke Young,WR,LV,LAC,14,0.0,0.28
 00-0037093,Dareke Young,WR,LV,DEN,15,0.0,0.33
+00-0037093,Dareke Young,WR,LV,TEN,16,0.0,0.14
 00-0037120,Tyler Goodson,RB,DAL,BAL,3,2.7,0.15
 00-0037120,Tyler Goodson,RB,DAL,HOU,4,1.2,0.21
 00-0037120,Tyler Goodson,RB,DAL,GB,6,1.9,0.14
 00-0037120,Tyler Goodson,RB,DAL,PHI,7,3.8,0.21
 00-0037120,Tyler Goodson,RB,DAL,ARI,8,5.3,0.27
 00-0037120,Tyler Goodson,RB,DAL,IND,9,7.7,0.25
+00-0037120,Tyler Goodson,RB,DAL,JAX,16,3.6,0.17
 00-0037132,Britain Covey,WR,PHI,WAS,1,0.0,0.0
 00-0037132,Britain Covey,WR,PHI,TEN,2,0.0,0.0
 00-0037132,Britain Covey,WR,PHI,CHI,3,0.0,0.0
@@ -1743,6 +1856,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037132,Britain Covey,WR,PHI,ARI,13,1.3,0.04
 00-0037132,Britain Covey,WR,PHI,IND,14,3.2,0.28
 00-0037132,Britain Covey,WR,PHI,SEA,15,1.1,0.08
+00-0037132,Britain Covey,WR,PHI,HOU,16,0.0,0.05
 00-0037156,Irvin Charles,WR,SEA,DEN,6,0.0,0.0
 00-0037156,Irvin Charles,WR,SEA,KC,7,0.0,0.0
 00-0037156,Irvin Charles,WR,SEA,CHI,8,0.0,0.0
@@ -1759,6 +1873,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037157,Bam Knight,RB,ARI,KC,11,5.5,0.46
 00-0037157,Bam Knight,RB,ARI,WAS,12,5.4,0.19
 00-0037157,Bam Knight,RB,ARI,NYJ,15,3.4,0.35
+00-0037157,Bam Knight,RB,ARI,NO,16,0.0,0.0
 00-0037197,Isiah Pacheco,RB,DET,TEN,14,8.7,0.42
 00-0037228,Jaylen Warren,RB,PIT,ATL,1,10.3,0.37
 00-0037228,Jaylen Warren,RB,PIT,NE,2,9.7,0.71
@@ -1774,6 +1889,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037228,Jaylen Warren,RB,PIT,HOU,13,11.7,0.79
 00-0037228,Jaylen Warren,RB,PIT,JAX,14,9.4,0.54
 00-0037228,Jaylen Warren,RB,PIT,BAL,15,4.9,0.57
+00-0037228,Jaylen Warren,RB,PIT,CAR,16,4.1,0.5
 00-0037231,Kevin Austin Jr.,WR,NO,BAL,2,1.7,0.07
 00-0037238,Drake London,WR,ATL,PIT,1,5.5,0.98
 00-0037238,Drake London,WR,ATL,CAR,2,8.9,0.62
@@ -1803,6 +1919,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037239,Chris Olave,WR,NO,GB,13,1.9,0.82
 00-0037239,Chris Olave,WR,NO,CAR,14,27.6,0.86
 00-0037239,Chris Olave,WR,NO,TB,15,19.4,0.91
+00-0037239,Chris Olave,WR,NO,ARI,16,16.9,0.9
 00-0037240,Jameson Williams,WR,DET,NO,1,8.5,0.84
 00-0037240,Jameson Williams,WR,DET,BUF,2,5.3,0.97
 00-0037240,Jameson Williams,WR,DET,NYJ,3,8.9,0.82
@@ -1817,6 +1934,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037240,Jameson Williams,WR,DET,ATL,13,3.4,0.72
 00-0037240,Jameson Williams,WR,DET,TEN,14,31.5,0.89
 00-0037240,Jameson Williams,WR,DET,MIN,15,13.8,0.79
+00-0037240,Jameson Williams,WR,DET,NYG,16,16.0,0.88
 00-0037247,George Pickens,WR,DAL,NYG,1,5.8,0.84
 00-0037247,George Pickens,WR,DAL,WAS,2,10.0,0.76
 00-0037247,George Pickens,WR,DAL,BAL,3,15.2,0.85
@@ -1830,6 +1948,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037247,George Pickens,WR,DAL,PHI,12,11.7,0.77
 00-0037247,George Pickens,WR,DAL,SEA,13,5.3,0.73
 00-0037247,George Pickens,WR,DAL,LA,15,14.0,0.74
+00-0037247,George Pickens,WR,DAL,JAX,16,31.3,0.87
 00-0037248,James Cook,RB,BUF,HOU,1,9.9,0.72
 00-0037248,James Cook,RB,BUF,DET,2,20.9,0.74
 00-0037248,James Cook,RB,BUF,LAC,3,19.4,0.67
@@ -1844,6 +1963,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037248,James Cook,RB,BUF,NE,13,14.3,0.66
 00-0037248,James Cook,RB,BUF,GB,14,26.7,0.6
 00-0037248,James Cook,RB,BUF,CHI,15,11.5,0.64
+00-0037248,James Cook,RB,BUF,DEN,16,13.6,0.54
 00-0037252,Greg Dulcich,TE,MIA,LV,1,3.8,0.77
 00-0037252,Greg Dulcich,TE,MIA,SF,2,3.7,0.61
 00-0037252,Greg Dulcich,TE,MIA,KC,3,10.5,0.7
@@ -1857,6 +1977,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037252,Greg Dulcich,TE,MIA,DEN,13,4.0,0.62
 00-0037252,Greg Dulcich,TE,MIA,CHI,14,7.4,0.56
 00-0037252,Greg Dulcich,TE,MIA,GB,15,5.2,0.68
+00-0037252,Greg Dulcich,TE,MIA,LAC,16,1.6,0.67
 00-0037256,Rachaad White,RB,WAS,PHI,1,4.7,0.41
 00-0037256,Rachaad White,RB,WAS,DAL,2,14.3,0.52
 00-0037256,Rachaad White,RB,WAS,SEA,3,11.1,0.43
@@ -1870,6 +1991,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037256,Rachaad White,RB,WAS,TEN,13,0.0,0.09
 00-0037256,Rachaad White,RB,WAS,HOU,14,3.5,0.21
 00-0037256,Rachaad White,RB,WAS,ATL,15,5.4,0.27
+00-0037256,Rachaad White,RB,WAS,MIN,16,3.2,0.09
 00-0037258,Dameon Pierce,RB,PHI,JAX,5,3.2,0.77
 00-0037258,Dameon Pierce,RB,PHI,CAR,6,15.0,0.95
 00-0037258,Dameon Pierce,RB,PHI,DAL,7,11.8,0.64
@@ -1887,6 +2009,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037261,Khalil Shakir,WR,BUF,NE,13,20.0,0.7
 00-0037261,Khalil Shakir,WR,BUF,GB,14,21.3,0.8
 00-0037261,Khalil Shakir,WR,BUF,CHI,15,25.0,0.57
+00-0037261,Khalil Shakir,WR,BUF,DEN,16,23.3,0.66
 00-0037263,Tyler Allgeier,RB,ARI,LAC,1,9.0,0.59
 00-0037263,Tyler Allgeier,RB,ARI,SEA,2,3.9,0.64
 00-0037263,Tyler Allgeier,RB,ARI,SF,3,4.9,0.36
@@ -1901,11 +2024,13 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037263,Tyler Allgeier,RB,ARI,WAS,12,16.6,0.76
 00-0037263,Tyler Allgeier,RB,ARI,PHI,13,21.8,0.79
 00-0037263,Tyler Allgeier,RB,ARI,NYJ,15,6.4,0.64
+00-0037263,Tyler Allgeier,RB,ARI,NO,16,15.5,0.52
 00-0037267,Jerome Ford,RB,ARI,PHI,13,0.9,0.06
 00-0037277,Teagan Quitoriano,TE,ARI,DET,5,15.5,0.41
 00-0037277,Teagan Quitoriano,TE,ARI,SEA,9,1.8,0.36
 00-0037282,James Mitchell,TE,DAL,ARI,8,0.0,0.42
 00-0037282,James Mitchell,TE,DAL,TEN,11,6.0,0.23
+00-0037282,James Mitchell,TE,DAL,JAX,16,1.3,0.19
 00-0037291,Jalen Nailor,WR,LV,MIA,1,5.7,0.6
 00-0037291,Jalen Nailor,WR,LV,LAC,2,1.9,0.6
 00-0037291,Jalen Nailor,WR,LV,NO,3,2.6,0.57
@@ -1916,6 +2041,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037291,Jalen Nailor,WR,LV,SEA,10,0.9,0.86
 00-0037291,Jalen Nailor,WR,LV,DEN,11,2.6,0.83
 00-0037291,Jalen Nailor,WR,LV,LAC,14,1.7,0.64
+00-0037291,Jalen Nailor,WR,LV,TEN,16,1.5,0.62
 00-0037292,Andrew Ogletree,TE,IND,BAL,1,0.0,0.11
 00-0037292,Andrew Ogletree,TE,IND,KC,2,0.0,0.29
 00-0037292,Andrew Ogletree,TE,IND,WAS,4,0.0,0.29
@@ -1926,6 +2052,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037292,Andrew Ogletree,TE,IND,HOU,11,0.0,0.48
 00-0037292,Andrew Ogletree,TE,IND,NYG,12,0.0,0.19
 00-0037292,Andrew Ogletree,TE,IND,PHI,14,0.0,0.33
+00-0037292,Andrew Ogletree,TE,IND,CIN,16,0.0,0.21
 00-0037311,Ko Kieft,TE,TB,MIN,3,0.0,0.03
 00-0037311,Ko Kieft,TE,TB,PIT,6,0.0,0.0
 00-0037311,Ko Kieft,TE,TB,CAR,7,0.0,0.1
@@ -1940,11 +2067,13 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037317,Nick Muse,TE,ATL,TB,8,0.0,0.19
 00-0037317,Nick Muse,TE,ATL,CIN,9,0.0,0.06
 00-0037317,Nick Muse,TE,ATL,WAS,15,0.0,0.17
+00-0037317,Nick Muse,TE,ATL,TB,16,0.0,0.06
 00-0037340,Zaire Mitchell-Paden,TE,CLE,HOU,10,0.0,0.03
 00-0037340,Zaire Mitchell-Paden,TE,CLE,LV,12,0.0,0.07
 00-0037340,Zaire Mitchell-Paden,TE,CLE,CIN,13,0.0,0.04
 00-0037340,Zaire Mitchell-Paden,TE,CLE,ATL,14,0.0,0.0
 00-0037340,Zaire Mitchell-Paden,TE,CLE,NYG,15,0.0,0.02
+00-0037340,Zaire Mitchell-Paden,TE,CLE,BAL,16,0.0,0.0
 00-0037380,Kaden Davis,WR,CHI,CAR,1,0.0,0.13
 00-0037382,Brandon Johnson,WR,PIT,CLE,8,1.9,0.17
 00-0037410,Jashaun Corbin,RB,DAL,TEN,11,4.7,0.28
@@ -1974,6 +2103,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037525,Jordan Mason,RB,MIN,CAR,13,11.5,0.46
 00-0037525,Jordan Mason,RB,MIN,NE,14,11.0,0.38
 00-0037525,Jordan Mason,RB,MIN,DET,15,3.8,0.25
+00-0037525,Jordan Mason,RB,MIN,WAS,16,8.5,0.32
 00-0037545,Rashid Shaheed,WR,SEA,NE,1,1.4,0.66
 00-0037545,Rashid Shaheed,WR,SEA,ARI,2,6.9,0.56
 00-0037545,Rashid Shaheed,WR,SEA,WAS,3,3.4,0.46
@@ -1986,12 +2116,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037545,Rashid Shaheed,WR,SEA,DAL,13,4.2,0.52
 00-0037545,Rashid Shaheed,WR,SEA,NYG,14,3.7,0.61
 00-0037545,Rashid Shaheed,WR,SEA,PHI,15,1.8,0.62
+00-0037545,Rashid Shaheed,WR,SEA,LA,16,4.0,0.47
 00-0037557,Ronnie Rivers,RB,LA,SF,1,3.4,0.13
 00-0037557,Ronnie Rivers,RB,LA,WAS,9,0.0,0.0
 00-0037557,Ronnie Rivers,RB,LA,ARI,10,8.1,0.22
 00-0037557,Ronnie Rivers,RB,LA,GB,12,0.0,0.0
 00-0037557,Ronnie Rivers,RB,LA,SF,14,0.0,0.0
 00-0037557,Ronnie Rivers,RB,LA,DAL,15,0.0,0.0
+00-0037557,Ronnie Rivers,RB,LA,SEA,16,0.0,0.0
 00-0037594,Julius Chestnut,RB,TEN,PHI,2,0.0,0.0
 00-0037594,Julius Chestnut,RB,TEN,NYG,3,0.0,0.0
 00-0037594,Julius Chestnut,RB,TEN,BAL,4,0.0,0.0
@@ -2003,6 +2135,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037594,Julius Chestnut,RB,TEN,WAS,13,0.0,0.03
 00-0037594,Julius Chestnut,RB,TEN,DET,14,0.0,0.0
 00-0037594,Julius Chestnut,RB,TEN,IND,15,0.0,0.01
+00-0037594,Julius Chestnut,RB,TEN,LV,16,0.0,0.02
 00-0037614,John Metchie III,WR,CAR,ATL,2,0.0,0.11
 00-0037614,John Metchie III,WR,CAR,CLE,3,9.9,0.56
 00-0037614,John Metchie III,WR,CAR,DET,4,6.7,0.37
@@ -2015,6 +2148,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037614,John Metchie III,WR,CAR,TB,12,1.5,0.21
 00-0037614,John Metchie III,WR,CAR,MIN,13,2.8,0.34
 00-0037614,John Metchie III,WR,CAR,CIN,15,17.3,0.44
+00-0037614,John Metchie III,WR,CAR,PIT,16,0.0,0.36
 00-0037664,Alec Pierce,WR,IND,BAL,1,10.1,0.59
 00-0037664,Alec Pierce,WR,IND,KC,2,2.1,0.26
 00-0037666,Jalen Tolbert,WR,MIA,MIN,4,0.0,0.15
@@ -2039,6 +2173,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037740,Garrett Wilson,WR,NYJ,MIA,12,11.4,0.76
 00-0037740,Garrett Wilson,WR,NYJ,DEN,14,9.6,0.93
 00-0037740,Garrett Wilson,WR,NYJ,ARI,15,17.7,0.77
+00-0037740,Garrett Wilson,WR,NYJ,NE,16,25.6,0.76
 00-0037741,Jahan Dotson,WR,ATL,PIT,1,2.9,0.63
 00-0037741,Jahan Dotson,WR,ATL,CAR,2,3.1,0.75
 00-0037741,Jahan Dotson,WR,ATL,GB,3,2.1,0.66
@@ -2051,6 +2186,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037741,Jahan Dotson,WR,ATL,KC,10,9.3,0.72
 00-0037741,Jahan Dotson,WR,ATL,CLE,14,1.7,0.93
 00-0037741,Jahan Dotson,WR,ATL,WAS,15,18.0,0.94
+00-0037741,Jahan Dotson,WR,ATL,TB,16,12.7,0.98
 00-0037742,Treylon Burks,WR,WAS,DAL,2,0.0,0.3
 00-0037742,Treylon Burks,WR,WAS,SEA,3,9.3,0.36
 00-0037742,Treylon Burks,WR,WAS,IND,4,11.7,0.59
@@ -2077,12 +2213,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037744,Trey McBride,TE,ARI,WAS,12,18.7,0.94
 00-0037744,Trey McBride,TE,ARI,PHI,13,13.4,0.87
 00-0037744,Trey McBride,TE,ARI,NYJ,15,13.1,0.93
+00-0037744,Trey McBride,TE,ARI,NO,16,4.2,0.81
 00-0037745,Velus Jones Jr.,RB,SEA,SF,5,0.0,0.0
 00-0037745,Velus Jones Jr.,RB,SEA,DEN,6,2.9,0.11
 00-0037745,Velus Jones Jr.,RB,SEA,KC,7,0.8,0.13
 00-0037745,Velus Jones Jr.,RB,SEA,DAL,13,1.8,0.05
 00-0037745,Velus Jones Jr.,RB,SEA,NYG,14,-0.1,0.14
 00-0037745,Velus Jones Jr.,RB,SEA,PHI,15,0.0,0.03
+00-0037745,Velus Jones Jr.,RB,SEA,LA,16,1.7,0.1
 00-0037746,Brian Robinson,RB,ATL,PIT,1,3.1,0.25
 00-0037746,Brian Robinson,RB,ATL,CAR,2,8.7,0.48
 00-0037746,Brian Robinson,RB,ATL,GB,3,11.0,0.27
@@ -2090,6 +2228,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037746,Brian Robinson,RB,ATL,BAL,5,1.6,0.22
 00-0037746,Brian Robinson,RB,ATL,CHI,6,3.0,0.18
 00-0037746,Brian Robinson,RB,ATL,WAS,15,6.8,0.27
+00-0037746,Brian Robinson,RB,ATL,TB,16,5.2,0.45
 00-0037755,Jelani Woods,TE,NYJ,DET,3,3.0,0.38
 00-0037755,Jelani Woods,TE,NYJ,CHI,4,2.1,0.38
 00-0037755,Jelani Woods,TE,NYJ,CLE,5,0.0,0.36
@@ -2106,6 +2245,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037801,KaVontae Turpin,WR,DAL,TEN,11,10.1,0.15
 00-0037801,KaVontae Turpin,WR,DAL,PHI,12,11.1,0.14
 00-0037801,KaVontae Turpin,WR,DAL,LA,15,0.2,0.11
+00-0037801,KaVontae Turpin,WR,DAL,JAX,16,1.8,0.2
 00-0037805,Jeremy Ruckert,TE,NYJ,TEN,1,1.4,0.43
 00-0037805,Jeremy Ruckert,TE,NYJ,GB,2,2.5,0.34
 00-0037805,Jeremy Ruckert,TE,NYJ,DET,3,14.9,0.42
@@ -2125,6 +2265,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037809,Chig Okonkwo,TE,WAS,TEN,13,3.2,0.7
 00-0037809,Chig Okonkwo,TE,WAS,HOU,14,4.2,0.68
 00-0037809,Chig Okonkwo,TE,WAS,ATL,15,1.9,0.65
+00-0037809,Chig Okonkwo,TE,WAS,MIN,16,4.6,0.6
 00-0037816,Romeo Doubs,WR,NE,SEA,1,0.0,0.56
 00-0037816,Romeo Doubs,WR,NE,PIT,2,12.6,0.67
 00-0037816,Romeo Doubs,WR,NE,JAX,3,7.9,0.73
@@ -2134,6 +2275,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037816,Romeo Doubs,WR,NE,BUF,13,3.9,0.27
 00-0037816,Romeo Doubs,WR,NE,MIN,14,9.4,0.74
 00-0037816,Romeo Doubs,WR,NE,KC,15,5.7,0.61
+00-0037816,Romeo Doubs,WR,NE,NYJ,16,1.7,0.79
 00-0037834,Brock Purdy,QB,SF,LA,1,21.1,1.0
 00-0037834,Brock Purdy,QB,SF,MIA,2,28.48,0.85
 00-0037834,Brock Purdy,QB,SF,ARI,3,31.28,1.0
@@ -2147,6 +2289,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037834,Brock Purdy,QB,SF,NYG,13,29.32,1.0
 00-0037834,Brock Purdy,QB,SF,LA,14,19.48,1.0
 00-0037834,Brock Purdy,QB,SF,LAC,15,22.58,0.92
+00-0037834,Brock Purdy,QB,SF,KC,16,2.64,1.0
 00-0037838,Isaiah Likely,TE,NYG,DAL,1,27.8,0.49
 00-0037838,Isaiah Likely,TE,NYG,LA,2,8.3,0.69
 00-0037838,Isaiah Likely,TE,NYG,TEN,3,3.3,0.84
@@ -2161,6 +2304,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037838,Isaiah Likely,TE,NYG,SF,13,18.7,0.79
 00-0037838,Isaiah Likely,TE,NYG,SEA,14,19.6,0.82
 00-0037838,Isaiah Likely,TE,NYG,CLE,15,4.0,0.85
+00-0037838,Isaiah Likely,TE,NYG,DET,16,22.6,0.91
 00-0037840,Kyren Williams,RB,LA,SF,1,15.5,0.64
 00-0037840,Kyren Williams,RB,LA,NYG,2,15.7,0.55
 00-0037840,Kyren Williams,RB,LA,DEN,3,21.8,0.71
@@ -2175,8 +2319,10 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0037840,Kyren Williams,RB,LA,KC,13,2.5,0.57
 00-0037840,Kyren Williams,RB,LA,SF,14,3.5,0.71
 00-0037840,Kyren Williams,RB,LA,DAL,15,13.9,0.42
+00-0037840,Kyren Williams,RB,LA,SEA,16,10.6,0.69
 00-0038040,Zamir White,RB,NO,CLE,9,0.5,0.05
 00-0038040,Zamir White,RB,NO,TB,15,0.0,0.01
+00-0038040,Zamir White,RB,NO,ARI,16,0.0,0.0
 00-0038041,Jake Ferguson,TE,DAL,NYG,1,2.6,0.76
 00-0038041,Jake Ferguson,TE,DAL,WAS,2,20.3,0.6
 00-0038041,Jake Ferguson,TE,DAL,BAL,3,9.3,0.69
@@ -2197,6 +2343,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038046,Charlie Kolar,TE,LAC,TB,13,1.6,0.59
 00-0038046,Charlie Kolar,TE,LAC,LV,14,1.8,0.52
 00-0038046,Charlie Kolar,TE,LAC,SF,15,16.2,0.55
+00-0038046,Charlie Kolar,TE,LAC,MIA,16,7.4,0.59
 00-0038090,Skyy Moore,WR,GB,MIN,1,0.0,0.06
 00-0038090,Skyy Moore,WR,GB,NYJ,2,2.6,0.36
 00-0038090,Skyy Moore,WR,GB,ATL,3,6.1,0.52
@@ -2206,6 +2353,8 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038090,Skyy Moore,WR,GB,LA,12,0.0,0.02
 00-0038090,Skyy Moore,WR,GB,NO,13,2.7,0.12
 00-0038090,Skyy Moore,WR,GB,MIA,15,0.0,0.04
+00-0038090,Skyy Moore,WR,GB,CHI,16,2.0,0.05
+00-0038092,Erik Ezukanma,WR,PHI,HOU,16,0.0,0.14
 00-0038098,Pierre Strong,RB,GB,CHI,5,4.8,0.41
 00-0038098,Pierre Strong,RB,GB,DAL,6,11.7,0.55
 00-0038098,Pierre Strong,RB,GB,CAR,8,0.2,0.13
@@ -2232,6 +2381,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038115,Daniel Bellinger,TE,TEN,WAS,13,5.3,0.52
 00-0038115,Daniel Bellinger,TE,TEN,DET,14,1.3,0.5
 00-0038115,Daniel Bellinger,TE,TEN,IND,15,1.9,0.39
+00-0038115,Daniel Bellinger,TE,TEN,LV,16,-0.9,0.46
 00-0038117,Wan'Dale Robinson,WR,TEN,NYJ,1,8.8,0.82
 00-0038117,Wan'Dale Robinson,WR,TEN,PHI,2,1.9,0.53
 00-0038117,Wan'Dale Robinson,WR,TEN,NYG,3,18.7,0.63
@@ -2250,6 +2400,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038120,Breece Hall,RB,NYJ,MIA,12,2.3,0.35
 00-0038120,Breece Hall,RB,NYJ,DEN,14,8.6,0.45
 00-0038120,Breece Hall,RB,NYJ,ARI,15,5.9,0.39
+00-0038120,Breece Hall,RB,NYJ,NE,16,8.0,0.6
 00-0038124,Christian Watson,WR,GB,MIN,1,32.7,0.76
 00-0038124,Christian Watson,WR,GB,NYJ,2,14.1,0.9
 00-0038124,Christian Watson,WR,GB,ATL,3,22.6,0.8
@@ -2264,6 +2415,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038124,Christian Watson,WR,GB,NO,13,20.3,0.78
 00-0038124,Christian Watson,WR,GB,BUF,14,16.8,0.87
 00-0038124,Christian Watson,WR,GB,MIA,15,17.6,0.81
+00-0038124,Christian Watson,WR,GB,CHI,16,10.06,0.92
 00-0038128,Malik Willis,QB,MIA,LV,1,16.7,1.0
 00-0038128,Malik Willis,QB,MIA,SF,2,12.48,1.0
 00-0038128,Malik Willis,QB,MIA,KC,3,10.0,1.0
@@ -2273,6 +2425,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038128,Malik Willis,QB,MIA,NE,8,14.64,1.0
 00-0038128,Malik Willis,QB,MIA,DET,9,3.82,1.0
 00-0038128,Malik Willis,QB,MIA,GB,15,12.2,1.0
+00-0038128,Malik Willis,QB,MIA,LAC,16,5.32,1.0
 00-0038129,Cade Otton,TE,TB,CIN,1,5.6,0.98
 00-0038129,Cade Otton,TE,TB,CLE,2,8.8,0.89
 00-0038129,Cade Otton,TE,TB,MIN,3,8.6,0.94
@@ -2286,6 +2439,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038129,Cade Otton,TE,TB,LAC,13,9.8,0.91
 00-0038129,Cade Otton,TE,TB,BAL,14,21.5,0.9
 00-0038129,Cade Otton,TE,TB,NO,15,5.2,0.97
+00-0038129,Cade Otton,TE,TB,ATL,16,4.6,0.97
 00-0038134,Kenneth Walker III,RB,KC,DEN,1,34.1,0.68
 00-0038134,Kenneth Walker III,RB,KC,IND,2,23.8,0.82
 00-0038134,Kenneth Walker III,RB,KC,MIA,3,21.3,0.73
@@ -2297,6 +2451,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038134,Kenneth Walker III,RB,KC,LA,13,19.0,0.62
 00-0038134,Kenneth Walker III,RB,KC,CIN,14,10.5,0.81
 00-0038134,Kenneth Walker III,RB,KC,NE,15,24.8,0.79
+00-0038134,Kenneth Walker III,RB,KC,SF,16,17.1,0.7
 00-0038359,Xavier Smith,WR,LA,SF,1,0.0,0.26
 00-0038359,Xavier Smith,WR,LA,NYG,2,0.0,0.42
 00-0038359,Xavier Smith,WR,LA,DEN,3,0.0,0.44
@@ -2305,6 +2460,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038359,Xavier Smith,WR,LA,KC,13,0.3,0.15
 00-0038359,Xavier Smith,WR,LA,SF,14,3.2,0.68
 00-0038359,Xavier Smith,WR,LA,DAL,15,7.8,0.1
+00-0038359,Xavier Smith,WR,LA,SEA,16,1.5,0.21
 00-0038389,Israel Abanikanda,RB,DAL,SF,10,2.0,0.07
 00-0038393,Dontayvion Wicks,WR,PHI,WAS,1,15.3,0.91
 00-0038393,Dontayvion Wicks,WR,PHI,TEN,2,12.4,0.62
@@ -2323,6 +2479,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038400,Tanner McKee,QB,PHI,WAS,8,6.98,1.0
 00-0038400,Tanner McKee,QB,PHI,IND,14,1.88,0.24
 00-0038400,Tanner McKee,QB,PHI,SEA,15,0.76,0.13
+00-0038400,Tanner McKee,QB,PHI,HOU,16,5.26,1.0
 00-0038409,Lew Nichols III,RB,PIT,CIN,3,0.0,0.05
 00-0038409,Lew Nichols III,RB,PIT,CLE,4,0.0,0.0
 00-0038409,Lew Nichols III,RB,PIT,IND,5,0.6,0.13
@@ -2334,6 +2491,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038409,Lew Nichols III,RB,PIT,HOU,13,0.3,0.13
 00-0038409,Lew Nichols III,RB,PIT,JAX,14,0.0,0.0
 00-0038409,Lew Nichols III,RB,PIT,BAL,15,0.0,0.0
+00-0038409,Lew Nichols III,RB,PIT,CAR,16,0.4,0.02
 00-0038416,Tyson Bagent,QB,CHI,MIN,2,2.16,0.14
 00-0038416,Tyson Bagent,QB,CHI,NYJ,4,8.82,1.0
 00-0038416,Tyson Bagent,QB,CHI,GB,5,1.18,0.67
@@ -2354,6 +2512,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038454,Keaton Mitchell,RB,LAC,TB,13,1.8,0.39
 00-0038454,Keaton Mitchell,RB,LAC,LV,14,0.0,0.05
 00-0038454,Keaton Mitchell,RB,LAC,SF,15,1.9,0.18
+00-0038454,Keaton Mitchell,RB,LAC,MIA,16,0.7,0.18
 00-0038476,Tommy DeVito,QB,NE,JAX,3,1.4,0.19
 00-0038476,Tommy DeVito,QB,NE,GB,9,0.84,0.19
 00-0038476,Tommy DeVito,QB,NE,DET,10,7.14,0.83
@@ -2361,6 +2520,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038476,Tommy DeVito,QB,NE,BUF,13,21.7,1.0
 00-0038476,Tommy DeVito,QB,NE,MIN,14,2.82,1.0
 00-0038476,Tommy DeVito,QB,NE,KC,15,16.4,1.0
+00-0038476,Tommy DeVito,QB,NE,NYJ,16,1.96,0.79
 00-0038488,Brady Russell,RB,SEA,NE,1,4.0,0.34
 00-0038488,Brady Russell,RB,SEA,WAS,3,3.0,0.18
 00-0038488,Brady Russell,RB,SEA,LAC,4,0.0,0.22
@@ -2371,6 +2531,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038488,Brady Russell,RB,SEA,DAL,13,0.0,0.0
 00-0038488,Brady Russell,RB,SEA,NYG,14,0.0,0.1
 00-0038488,Brady Russell,RB,SEA,PHI,15,0.0,0.02
+00-0038488,Brady Russell,RB,SEA,LA,16,0.0,0.02
 00-0038489,Ben VanSumeren,RB,KC,DEN,1,0.0,0.04
 00-0038489,Ben VanSumeren,RB,KC,MIA,3,0.0,0.0
 00-0038496,Xavier Gipson,WR,NYG,JAX,11,1.6,0.01
@@ -2378,6 +2539,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038496,Xavier Gipson,WR,NYG,SF,13,2.2,0.13
 00-0038496,Xavier Gipson,WR,NYG,SEA,14,3.1,0.2
 00-0038496,Xavier Gipson,WR,NYG,CLE,15,0.0,0.08
+00-0038496,Xavier Gipson,WR,NYG,DET,16,1.3,0.04
 00-0038498,E.J. Jenkins,TE,PHI,CHI,3,0.0,0.26
 00-0038498,E.J. Jenkins,TE,PHI,LA,4,0.0,0.2
 00-0038498,E.J. Jenkins,TE,PHI,CAR,6,0.0,0.06
@@ -2394,6 +2556,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038519,Nikko Remigio,WR,HOU,BAL,12,1.2,0.01
 00-0038519,Nikko Remigio,WR,HOU,WAS,14,0.0,0.01
 00-0038519,Nikko Remigio,WR,HOU,JAX,15,0.0,0.0
+00-0038519,Nikko Remigio,WR,HOU,PHI,16,0.0,0.01
 00-0038542,Bijan Robinson,RB,ATL,PIT,1,31.3,0.77
 00-0038542,Bijan Robinson,RB,ATL,CAR,2,11.1,0.51
 00-0038542,Bijan Robinson,RB,ATL,GB,3,35.3,0.72
@@ -2422,6 +2585,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038543,Jaxon Smith-Njigba,WR,SEA,DAL,13,5.2,0.62
 00-0038543,Jaxon Smith-Njigba,WR,SEA,NYG,14,42.1,0.73
 00-0038543,Jaxon Smith-Njigba,WR,SEA,PHI,15,17.5,0.83
+00-0038543,Jaxon Smith-Njigba,WR,SEA,LA,16,27.2,0.77
 00-0038544,Quentin Johnston,WR,LAC,ARI,1,3.7,0.78
 00-0038544,Quentin Johnston,WR,LAC,LV,2,2.4,0.81
 00-0038544,Quentin Johnston,WR,LAC,BUF,3,7.0,0.87
@@ -2435,12 +2599,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038544,Quentin Johnston,WR,LAC,TB,13,3.9,0.78
 00-0038544,Quentin Johnston,WR,LAC,LV,14,24.6,0.69
 00-0038544,Quentin Johnston,WR,LAC,SF,15,12.2,0.76
+00-0038544,Quentin Johnston,WR,LAC,MIA,16,15.4,0.75
 00-0038547,Luke Schoonmaker,TE,DAL,NYG,1,2.2,0.22
 00-0038547,Luke Schoonmaker,TE,DAL,BAL,3,1.9,0.22
 00-0038547,Luke Schoonmaker,TE,DAL,TB,5,1.9,0.08
 00-0038547,Luke Schoonmaker,TE,DAL,SF,10,2.2,0.34
 00-0038547,Luke Schoonmaker,TE,DAL,TEN,11,1.6,0.38
 00-0038547,Luke Schoonmaker,TE,DAL,SEA,13,2.9,0.18
+00-0038547,Luke Schoonmaker,TE,DAL,JAX,16,2.6,0.07
 00-0038551,Kendre Miller,RB,NO,DET,1,9.0,0.29
 00-0038551,Kendre Miller,RB,NO,LV,3,3.9,0.19
 00-0038551,Kendre Miller,RB,NO,ATL,4,1.9,0.26
@@ -2454,6 +2620,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038555,Tank Bigsby,RB,PHI,LA,4,5.5,0.48
 00-0038555,Tank Bigsby,RB,PHI,IND,14,0.5,0.24
 00-0038555,Tank Bigsby,RB,PHI,SEA,15,1.3,0.24
+00-0038555,Tank Bigsby,RB,PHI,HOU,16,13.7,0.34
 00-0038558,Darnell Washington,TE,PIT,ATL,1,3.8,0.64
 00-0038558,Darnell Washington,TE,PIT,NE,2,1.7,0.53
 00-0038558,Darnell Washington,TE,PIT,CIN,3,9.7,0.76
@@ -2467,6 +2634,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038558,Darnell Washington,TE,PIT,HOU,13,6.4,0.66
 00-0038558,Darnell Washington,TE,PIT,JAX,14,1.6,0.54
 00-0038558,Darnell Washington,TE,PIT,BAL,15,2.0,0.64
+00-0038558,Darnell Washington,TE,PIT,CAR,16,5.9,0.7
 00-0038559,Michael Wilson,WR,ARI,LAC,1,10.6,0.85
 00-0038559,Michael Wilson,WR,ARI,SEA,2,3.8,0.94
 00-0038559,Michael Wilson,WR,ARI,SF,3,25.9,0.93
@@ -2490,6 +2658,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038563,Tre Tucker,WR,LV,CLE,12,3.4,0.67
 00-0038563,Tre Tucker,WR,LV,LAC,14,19.7,0.72
 00-0038563,Tre Tucker,WR,LV,DEN,15,9.5,0.57
+00-0038563,Tre Tucker,WR,LV,TEN,16,1.8,0.59
 00-0038564,Cameron Latu,TE,NE,PIT,2,0.0,0.25
 00-0038564,Cameron Latu,TE,NE,JAX,3,0.0,0.14
 00-0038564,Cameron Latu,TE,NE,BUF,4,0.0,0.03
@@ -2510,6 +2679,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038573,Derius Davis,WR,LAC,NE,12,-0.3,0.05
 00-0038573,Derius Davis,WR,LAC,LV,14,2.4,0.6
 00-0038573,Derius Davis,WR,LAC,SF,15,14.4,0.54
+00-0038573,Derius Davis,WR,LAC,MIA,16,0.0,0.41
 00-0038576,Charlie Jones,WR,NYG,ARI,4,0.0,0.01
 00-0038576,Charlie Jones,WR,NYG,WAS,5,0.0,0.0
 00-0038576,Charlie Jones,WR,NYG,NO,6,8.6,0.26
@@ -2542,6 +2712,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038606,Parker Washington,WR,JAX,TEN,10,28.2,0.77
 00-0038606,Parker Washington,WR,JAX,NYG,11,18.3,0.82
 00-0038606,Parker Washington,WR,JAX,HOU,15,8.3,0.64
+00-0038606,Parker Washington,WR,JAX,DAL,16,1.4,0.73
 00-0038608,Kayshon Boutte,WR,HOU,BUF,1,3.1,0.46
 00-0038608,Kayshon Boutte,WR,HOU,CIN,2,6.7,0.72
 00-0038608,Kayshon Boutte,WR,HOU,IND,3,4.1,0.69
@@ -2565,9 +2736,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038611,Chris Rodriguez Jr.,RB,JAX,TEN,12,21.8,0.44
 00-0038611,Chris Rodriguez Jr.,RB,JAX,CHI,13,3.2,0.27
 00-0038611,Chris Rodriguez Jr.,RB,JAX,HOU,15,1.5,0.14
+00-0038611,Chris Rodriguez Jr.,RB,JAX,DAL,16,0.3,0.25
 00-0038614,Scott Matlock,RB,LAC,LA,8,0.0,0.36
 00-0038614,Scott Matlock,RB,LAC,HOU,9,0.0,0.4
 00-0038614,Scott Matlock,RB,LAC,LV,14,0.0,0.33
+00-0038614,Scott Matlock,RB,LAC,MIA,16,1.4,0.39
 00-0038618,Xavier Hutchinson,WR,HOU,BUF,1,6.2,0.56
 00-0038618,Xavier Hutchinson,WR,HOU,CIN,2,6.7,0.81
 00-0038618,Xavier Hutchinson,WR,HOU,IND,3,8.5,0.54
@@ -2582,6 +2755,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038618,Xavier Hutchinson,WR,HOU,PIT,13,12.3,0.8
 00-0038618,Xavier Hutchinson,WR,HOU,WAS,14,16.7,0.62
 00-0038618,Xavier Hutchinson,WR,HOU,JAX,15,6.4,0.87
+00-0038618,Xavier Hutchinson,WR,HOU,PHI,16,3.5,0.6
 00-0038619,Andrei Iosivas,WR,CIN,TB,1,3.2,0.61
 00-0038619,Andrei Iosivas,WR,CIN,HOU,2,1.7,0.53
 00-0038619,Andrei Iosivas,WR,CIN,NO,12,7.1,0.61
@@ -2601,6 +2775,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038621,DeMario Douglas,WR,NE,BUF,13,12.6,0.56
 00-0038621,DeMario Douglas,WR,NE,MIN,14,8.1,0.42
 00-0038621,DeMario Douglas,WR,NE,KC,15,4.5,0.5
+00-0038621,DeMario Douglas,WR,NE,NYJ,16,1.3,0.5
 00-0038640,Jalen Brooks,WR,ARI,SEA,2,0.0,0.04
 00-0038640,Jalen Brooks,WR,ARI,SF,3,0.0,0.05
 00-0038640,Jalen Brooks,WR,ARI,NYG,4,0.0,0.05
@@ -2617,11 +2792,13 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038643,Brayden Willis,TE,SF,SEA,12,0.0,0.05
 00-0038643,Brayden Willis,TE,SF,NYG,13,0.0,0.06
 00-0038643,Brayden Willis,TE,SF,LA,14,0.0,0.06
+00-0038643,Brayden Willis,TE,SF,KC,16,0.0,0.0
 00-0038679,Tyrell Shavers,WR,BUF,MIA,11,0.0,0.37
 00-0038679,Tyrell Shavers,WR,BUF,KC,12,0.0,0.39
 00-0038679,Tyrell Shavers,WR,BUF,NE,13,2.0,0.62
 00-0038679,Tyrell Shavers,WR,BUF,GB,14,8.0,0.28
 00-0038679,Tyrell Shavers,WR,BUF,CHI,15,0.0,0.26
+00-0038679,Tyrell Shavers,WR,BUF,DEN,16,0.0,0.28
 00-0038685,Chris Brooks,RB,GB,MIN,1,2.9,0.56
 00-0038685,Chris Brooks,RB,GB,NYJ,2,3.6,0.46
 00-0038685,Chris Brooks,RB,GB,ATL,3,1.4,0.41
@@ -2631,12 +2808,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038685,Chris Brooks,RB,GB,NO,13,4.6,0.25
 00-0038685,Chris Brooks,RB,GB,BUF,14,4.8,0.51
 00-0038685,Chris Brooks,RB,GB,MIA,15,14.4,0.33
+00-0038685,Chris Brooks,RB,GB,CHI,16,0.0,0.3
 00-0038705,Emari Demercado,RB,DAL,NYG,1,0.7,0.09
 00-0038705,Emari Demercado,RB,DAL,WAS,2,0.8,0.16
 00-0038705,Emari Demercado,RB,HOU,LAC,9,3.4,0.23
 00-0038705,Emari Demercado,RB,HOU,CLE,10,2.5,0.33
 00-0038705,Emari Demercado,RB,HOU,IND,11,4.9,0.26
 00-0038705,Emari Demercado,RB,HOU,BAL,12,0.0,0.0
+00-0038705,Emari Demercado,RB,HOU,PHI,16,7.2,0.49
 00-0038710,Blake Whiteheart,TE,CLE,JAX,1,2.4,0.39
 00-0038710,Blake Whiteheart,TE,CLE,TB,2,8.7,0.47
 00-0038710,Blake Whiteheart,TE,CLE,PIT,4,0.0,0.34
@@ -2648,6 +2827,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038710,Blake Whiteheart,TE,CLE,CIN,13,0.0,0.46
 00-0038710,Blake Whiteheart,TE,CLE,ATL,14,0.0,0.56
 00-0038710,Blake Whiteheart,TE,CLE,NYG,15,0.0,0.52
+00-0038710,Blake Whiteheart,TE,CLE,BAL,16,1.5,0.31
 00-0038728,Jared Wayne,WR,HOU,BUF,1,2.2,0.32
 00-0038728,Jared Wayne,WR,HOU,CIN,2,5.3,0.5
 00-0038728,Jared Wayne,WR,HOU,IND,3,3.0,0.61
@@ -2665,9 +2845,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038738,Hunter Luepke,RB,DAL,PHI,12,1.3,0.22
 00-0038738,Hunter Luepke,RB,DAL,SEA,13,0.4,0.29
 00-0038738,Hunter Luepke,RB,DAL,LA,15,0.0,0.17
+00-0038738,Hunter Luepke,RB,DAL,JAX,16,1.1,0.14
 00-0038740,Jalen Cropper,WR,NO,LV,3,0.0,0.0
 00-0038740,Jalen Cropper,WR,NO,CAR,14,0.0,0.02
 00-0038740,Jalen Cropper,WR,NO,TB,15,0.0,0.01
+00-0038740,Jalen Cropper,WR,NO,ARI,16,0.0,0.0
 00-0038783,Nate Adkins,TE,DEN,KC,1,0.0,0.25
 00-0038783,Nate Adkins,TE,DEN,JAX,2,12.8,0.37
 00-0038783,Nate Adkins,TE,DEN,LA,3,7.8,0.34
@@ -2693,6 +2875,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038797,Emanuel Wilson,RB,SEA,DAL,13,11.2,0.32
 00-0038797,Emanuel Wilson,RB,SEA,NYG,14,7.2,0.27
 00-0038797,Emanuel Wilson,RB,SEA,PHI,15,11.6,0.45
+00-0038797,Emanuel Wilson,RB,SEA,LA,16,13.9,0.69
 00-0038824,Ryan Miller,WR,MIA,SF,2,14.7,0.12
 00-0038824,Ryan Miller,WR,MIA,KC,3,3.5,0.22
 00-0038824,Ryan Miller,WR,MIA,MIN,4,0.0,0.1
@@ -2700,6 +2883,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038839,Mitchell Tinsley,WR,CIN,BAL,7,1.7,0.34
 00-0038839,Mitchell Tinsley,WR,CIN,ATL,9,1.4,0.19
 00-0038839,Mitchell Tinsley,WR,CIN,CLE,13,0.0,0.2
+00-0038839,Mitchell Tinsley,WR,CIN,IND,16,1.4,0.26
 00-0038840,Brycen Tremayne,WR,CAR,CHI,1,0.0,0.18
 00-0038840,Brycen Tremayne,WR,CAR,ATL,2,0.0,0.17
 00-0038840,Brycen Tremayne,WR,CAR,CLE,3,12.3,0.81
@@ -2714,6 +2898,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038840,Brycen Tremayne,WR,CAR,MIN,13,0.0,0.07
 00-0038840,Brycen Tremayne,WR,CAR,NO,14,0.0,0.41
 00-0038840,Brycen Tremayne,WR,CAR,CIN,15,1.6,0.32
+00-0038840,Brycen Tremayne,WR,CAR,PIT,16,-0.6,0.32
 00-0038896,Jacob Saylors,RB,DET,NO,1,0.0,0.0
 00-0038896,Jacob Saylors,RB,DET,BUF,2,0.0,0.0
 00-0038896,Jacob Saylors,RB,DET,NYJ,3,0.0,0.03
@@ -2727,6 +2912,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038896,Jacob Saylors,RB,DET,ATL,13,0.0,0.03
 00-0038896,Jacob Saylors,RB,DET,TEN,14,1.5,0.15
 00-0038896,Jacob Saylors,RB,DET,MIN,15,0.3,0.14
+00-0038896,Jacob Saylors,RB,DET,NYG,16,0.3,0.03
 00-0038930,Carlos Washington,RB,MIA,DET,9,1.8,0.09
 00-0038930,Carlos Washington,RB,MIA,CHI,14,1.7,0.1
 00-0038930,Carlos Washington,RB,MIA,GB,15,0.0,0.12
@@ -2743,6 +2929,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038933,Dalton Kincaid,TE,BUF,NE,13,14.1,0.61
 00-0038933,Dalton Kincaid,TE,BUF,GB,14,7.8,0.62
 00-0038933,Dalton Kincaid,TE,BUF,CHI,15,1.6,0.57
+00-0038933,Dalton Kincaid,TE,BUF,DEN,16,18.1,0.6
 00-0038935,Brenton Strange,TE,JAX,CLE,1,10.3,0.68
 00-0038935,Brenton Strange,TE,JAX,DEN,2,3.7,0.83
 00-0038935,Brenton Strange,TE,JAX,NE,3,6.2,0.77
@@ -2756,10 +2943,12 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038935,Brenton Strange,TE,JAX,TEN,12,10.8,0.58
 00-0038935,Brenton Strange,TE,JAX,PIT,14,0.0,0.67
 00-0038935,Brenton Strange,TE,JAX,HOU,15,4.0,0.78
+00-0038935,Brenton Strange,TE,JAX,DAL,16,7.5,0.68
 00-0038938,Jalin Hyatt,WR,NYG,PHI,9,0.0,0.13
 00-0038938,Jalin Hyatt,WR,NYG,JAX,11,1.4,0.09
 00-0038938,Jalin Hyatt,WR,NYG,IND,12,0.0,0.0
 00-0038938,Jalin Hyatt,WR,NYG,CLE,15,0.0,0.41
+00-0038938,Jalin Hyatt,WR,NYG,DET,16,6.5,0.51
 00-0038951,Sean Tucker,RB,TB,GB,4,7.0,0.05
 00-0038951,Sean Tucker,RB,TB,DAL,5,1.8,0.1
 00-0038951,Sean Tucker,RB,TB,CAR,7,11.2,0.14
@@ -2769,6 +2958,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038951,Sean Tucker,RB,TB,LAC,13,0.0,0.0
 00-0038951,Sean Tucker,RB,TB,BAL,14,2.4,0.09
 00-0038951,Sean Tucker,RB,TB,NO,15,21.3,0.59
+00-0038951,Sean Tucker,RB,TB,ATL,16,21.9,0.71
 00-0038976,Marvin Mims Jr.,WR,DEN,KC,1,0.0,0.18
 00-0038976,Marvin Mims Jr.,WR,DEN,SF,4,2.0,0.27
 00-0038976,Marvin Mims Jr.,WR,DEN,LAC,5,2.9,0.19
@@ -2781,6 +2971,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038976,Marvin Mims Jr.,WR,DEN,MIA,13,5.8,0.24
 00-0038976,Marvin Mims Jr.,WR,DEN,NYJ,14,0.0,0.11
 00-0038976,Marvin Mims Jr.,WR,DEN,LV,15,0.0,0.11
+00-0038976,Marvin Mims Jr.,WR,DEN,BUF,16,3.5,0.18
 00-0038977,Tank Dell,WR,HOU,NYG,7,5.5,0.23
 00-0038977,Tank Dell,WR,HOU,LAC,9,20.5,0.47
 00-0038977,Tank Dell,WR,HOU,CLE,10,5.1,0.49
@@ -2800,6 +2991,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038994,Jordan Addison,WR,MIN,CAR,13,6.1,0.41
 00-0038994,Jordan Addison,WR,MIN,NE,14,10.0,0.71
 00-0038994,Jordan Addison,WR,MIN,DET,15,23.6,0.89
+00-0038994,Jordan Addison,WR,MIN,WAS,16,7.2,0.92
 00-0038996,Tucker Kraft,TE,GB,MIN,1,9.5,0.66
 00-0038996,Tucker Kraft,TE,GB,NYJ,2,3.5,0.98
 00-0038996,Tucker Kraft,TE,GB,ATL,3,6.6,0.76
@@ -2828,6 +3020,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0038997,Josh Downs,WR,KC,LA,13,16.6,0.43
 00-0038997,Josh Downs,WR,KC,CIN,14,3.7,0.6
 00-0038997,Josh Downs,WR,KC,NE,15,1.6,0.38
+00-0038997,Josh Downs,WR,KC,SF,16,6.2,0.34
 00-0039021,Roschon Johnson,RB,CHI,CAR,1,0.0,0.0
 00-0039021,Roschon Johnson,RB,CHI,NYJ,4,3.3,0.11
 00-0039021,Roschon Johnson,RB,CHI,GB,5,9.0,0.39
@@ -2837,6 +3030,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039021,Roschon Johnson,RB,CHI,TB,9,0.0,0.0
 00-0039021,Roschon Johnson,RB,CHI,JAX,13,0.0,0.0
 00-0039021,Roschon Johnson,RB,CHI,BUF,15,0.0,0.0
+00-0039021,Roschon Johnson,RB,CHI,GB,16,0.0,0.0
 00-0039032,Tyjae Spears,RB,TEN,NYJ,1,4.4,0.5
 00-0039032,Tyjae Spears,RB,TEN,PHI,2,9.0,0.36
 00-0039032,Tyjae Spears,RB,TEN,NYG,3,0.5,0.47
@@ -2872,6 +3066,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039062,Jonathan Mingo,WR,DAL,PHI,7,0.0,0.34
 00-0039062,Jonathan Mingo,WR,DAL,ARI,8,0.0,0.19
 00-0039062,Jonathan Mingo,WR,DAL,IND,9,3.3,0.39
+00-0039062,Jonathan Mingo,WR,DAL,JAX,16,0.0,0.07
 00-0039064,Zay Flowers,WR,BAL,IND,1,26.0,0.29
 00-0039064,Zay Flowers,WR,BAL,DAL,3,15.4,0.33
 00-0039064,Zay Flowers,WR,BAL,TEN,4,25.8,0.73
@@ -2885,6 +3080,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039064,Zay Flowers,WR,BAL,HOU,12,22.0,0.84
 00-0039064,Zay Flowers,WR,BAL,TB,14,18.8,0.77
 00-0039064,Zay Flowers,WR,BAL,PIT,15,10.4,0.89
+00-0039064,Zay Flowers,WR,BAL,CLE,16,10.9,0.8
 00-0039065,Sam LaPorta,TE,DET,NO,1,9.8,0.81
 00-0039065,Sam LaPorta,TE,DET,BUF,2,17.2,0.98
 00-0039065,Sam LaPorta,TE,DET,NYJ,3,7.4,0.92
@@ -2899,6 +3095,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039065,Sam LaPorta,TE,DET,ATL,13,5.3,0.92
 00-0039065,Sam LaPorta,TE,DET,TEN,14,5.8,0.82
 00-0039065,Sam LaPorta,TE,DET,MIN,15,6.3,0.96
+00-0039065,Sam LaPorta,TE,DET,NYG,16,5.5,0.87
 00-0039066,Michael Mayer,TE,LV,MIA,1,9.2,0.81
 00-0039066,Michael Mayer,TE,LV,LAC,2,5.3,0.84
 00-0039066,Michael Mayer,TE,LV,NO,3,12.2,0.87
@@ -2924,6 +3121,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039067,Rashee Rice,WR,KC,LA,13,9.2,0.74
 00-0039067,Rashee Rice,WR,KC,CIN,14,5.5,0.65
 00-0039067,Rashee Rice,WR,KC,NE,15,2.7,0.89
+00-0039067,Rashee Rice,WR,KC,SF,16,19.6,0.75
 00-0039074,Davis Allen,TE,LA,SF,1,2.3,0.34
 00-0039074,Davis Allen,TE,LA,NYG,2,1.7,0.52
 00-0039074,Davis Allen,TE,LA,DEN,3,3.9,0.36
@@ -2955,6 +3153,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039139,Jahmyr Gibbs,RB,DET,CHI,12,48.2,0.75
 00-0039139,Jahmyr Gibbs,RB,DET,ATL,13,23.5,0.59
 00-0039139,Jahmyr Gibbs,RB,DET,MIN,15,30.2,0.86
+00-0039139,Jahmyr Gibbs,RB,DET,NYG,16,24.4,0.69
 00-0039146,Jayden Reed,WR,GB,MIN,1,5.0,0.57
 00-0039146,Jayden Reed,WR,GB,NYJ,2,1.4,0.03
 00-0039150,Bryce Young,QB,CAR,CHI,1,31.44,0.9
@@ -2971,6 +3170,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039150,Bryce Young,QB,CAR,MIN,13,20.2,1.0
 00-0039150,Bryce Young,QB,CAR,NO,14,28.18,1.0
 00-0039150,Bryce Young,QB,CAR,CIN,15,30.5,0.89
+00-0039150,Bryce Young,QB,CAR,PIT,16,13.28,1.0
 00-0039163,C.J. Stroud,QB,HOU,BUF,1,16.46,1.0
 00-0039163,C.J. Stroud,QB,HOU,CIN,2,17.02,1.0
 00-0039163,C.J. Stroud,QB,HOU,IND,3,11.68,1.0
@@ -2985,11 +3185,13 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039163,C.J. Stroud,QB,HOU,PIT,13,11.82,1.0
 00-0039163,C.J. Stroud,QB,HOU,WAS,14,13.26,1.0
 00-0039163,C.J. Stroud,QB,HOU,JAX,15,8.9,1.0
+00-0039163,C.J. Stroud,QB,HOU,PHI,16,14.06,1.0
 00-0039164,Anthony Richardson,QB,IND,JAX,8,0.72,0.21
 00-0039164,Anthony Richardson,QB,IND,HOU,11,0.2,0.06
 00-0039164,Anthony Richardson,QB,IND,NYG,12,17.42,1.0
 00-0039164,Anthony Richardson,QB,IND,PHI,14,26.5,1.0
 00-0039164,Anthony Richardson,QB,IND,TEN,15,16.4,1.0
+00-0039164,Anthony Richardson,QB,IND,CIN,16,16.42,0.93
 00-0039165,Zach Charbonnet,RB,SEA,CHI,8,5.9,0.37
 00-0039165,Zach Charbonnet,RB,SEA,ARI,9,9.6,0.57
 00-0039165,Zach Charbonnet,RB,SEA,LV,10,9.4,0.72
@@ -2997,6 +3199,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039165,Zach Charbonnet,RB,SEA,DAL,13,26.5,0.57
 00-0039165,Zach Charbonnet,RB,SEA,NYG,14,16.9,0.69
 00-0039165,Zach Charbonnet,RB,SEA,PHI,15,7.7,0.48
+00-0039266,Kendall Milton,RB,CIN,IND,16,3.4,0.08
 00-0039299,George Holani,RB,SEA,NE,1,2.9,0.46
 00-0039299,George Holani,RB,SEA,ARI,2,2.5,0.26
 00-0039299,George Holani,RB,SEA,WAS,3,10.8,0.36
@@ -3008,6 +3211,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039299,George Holani,RB,SEA,ARI,9,0.0,0.03
 00-0039325,Carson Steele,RB,PHI,JAX,5,0.0,0.0
 00-0039325,Carson Steele,RB,PHI,CAR,6,1.4,0.05
+00-0039325,Carson Steele,RB,PHI,HOU,16,0.0,0.0
 00-0039337,Malik Nabers,WR,NYG,DAL,1,12.9,0.52
 00-0039337,Malik Nabers,WR,NYG,LA,2,1.1,0.74
 00-0039337,Malik Nabers,WR,NYG,TEN,3,7.6,0.78
@@ -3022,6 +3226,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039337,Malik Nabers,WR,NYG,SF,13,4.7,0.67
 00-0039337,Malik Nabers,WR,NYG,SEA,14,13.6,0.8
 00-0039337,Malik Nabers,WR,NYG,CLE,15,21.4,0.73
+00-0039337,Malik Nabers,WR,NYG,DET,16,6.6,0.82
 00-0039338,Brock Bowers,TE,LV,NO,3,27.6,0.79
 00-0039338,Brock Bowers,TE,LV,KC,4,20.6,0.82
 00-0039338,Brock Bowers,TE,LV,NE,5,23.0,0.7
@@ -3032,6 +3237,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039338,Brock Bowers,TE,LV,SEA,10,3.8,0.19
 00-0039338,Brock Bowers,TE,LV,LAC,14,8.5,0.52
 00-0039338,Brock Bowers,TE,LV,DEN,15,20.0,0.83
+00-0039338,Brock Bowers,TE,LV,TEN,16,19.0,0.87
 00-0039342,Xavier Legette,WR,CAR,CHI,1,0.0,0.53
 00-0039342,Xavier Legette,WR,CAR,ATL,2,8.4,0.5
 00-0039342,Xavier Legette,WR,CAR,TB,12,0.0,0.0
@@ -3040,6 +3246,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039344,Jonathon Brooks,RB,CAR,MIN,13,2.8,0.16
 00-0039344,Jonathon Brooks,RB,CAR,NO,14,14.9,0.26
 00-0039344,Jonathon Brooks,RB,CAR,CIN,15,4.5,0.28
+00-0039344,Jonathon Brooks,RB,CAR,PIT,16,2.5,0.23
 00-0039355,Luke McCaffrey,WR,WAS,SEA,3,0.0,0.0
 00-0039355,Luke McCaffrey,WR,WAS,NYG,5,0.0,0.0
 00-0039355,Luke McCaffrey,WR,WAS,SF,6,0.0,0.12
@@ -3059,6 +3266,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039359,Cade Stover,TE,HOU,PIT,13,0.0,0.02
 00-0039359,Cade Stover,TE,HOU,WAS,14,0.0,0.0
 00-0039359,Cade Stover,TE,HOU,JAX,15,0.0,0.1
+00-0039359,Cade Stover,TE,HOU,PHI,16,0.0,0.18
 00-0039361,Bucky Irving,RB,TB,CIN,1,20.3,0.61
 00-0039361,Bucky Irving,RB,TB,CLE,2,13.0,0.78
 00-0039361,Bucky Irving,RB,TB,MIN,3,7.8,0.52
@@ -3085,6 +3293,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039364,Sione Vaki,RB,DET,CHI,12,3.5,0.25
 00-0039364,Sione Vaki,RB,DET,ATL,13,6.4,0.38
 00-0039364,Sione Vaki,RB,DET,TEN,14,6.4,0.42
+00-0039364,Sione Vaki,RB,DET,NYG,16,5.7,0.29
 00-0039365,Jacob Cowing,WR,SF,LA,1,0.0,0.08
 00-0039365,Jacob Cowing,WR,SF,MIA,2,0.0,0.46
 00-0039365,Jacob Cowing,WR,SF,ARI,3,0.0,0.31
@@ -3097,6 +3306,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039365,Jacob Cowing,WR,SF,MIN,11,0.0,0.11
 00-0039365,Jacob Cowing,WR,SF,SEA,12,0.0,0.14
 00-0039365,Jacob Cowing,WR,SF,NYG,13,0.0,0.03
+00-0039365,Jacob Cowing,WR,SF,KC,16,0.3,0.14
 00-0039373,Audric Estime,RB,CLE,BAL,6,7.9,0.3
 00-0039373,Audric Estime,RB,NO,CLE,9,14.7,0.47
 00-0039373,Audric Estime,RB,NO,CAR,10,2.1,0.43
@@ -3104,10 +3314,12 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039373,Audric Estime,RB,NO,GB,13,10.6,0.49
 00-0039373,Audric Estime,RB,NO,CAR,14,0.8,0.38
 00-0039373,Audric Estime,RB,NO,TB,15,21.3,0.35
+00-0039373,Audric Estime,RB,NO,ARI,16,23.7,0.45
 00-0039376,Spencer Rattler,QB,NO,CIN,12,0.0,0.1
 00-0039376,Spencer Rattler,QB,NO,GB,13,13.06,1.0
 00-0039376,Spencer Rattler,QB,NO,CAR,14,30.88,1.0
 00-0039376,Spencer Rattler,QB,NO,TB,15,13.84,1.0
+00-0039376,Spencer Rattler,QB,NO,ARI,16,24.52,1.0
 00-0039384,Tyrone Tracy Jr.,RB,NYG,DAL,1,-0.6,0.03
 00-0039384,Tyrone Tracy Jr.,RB,NYG,LA,2,0.0,0.02
 00-0039384,Tyrone Tracy Jr.,RB,NYG,TEN,3,0.3,0.02
@@ -3117,6 +3329,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039384,Tyrone Tracy Jr.,RB,NYG,HOU,7,8.7,0.15
 00-0039384,Tyrone Tracy Jr.,RB,NYG,SEA,14,2.2,0.45
 00-0039384,Tyrone Tracy Jr.,RB,NYG,CLE,15,13.1,0.41
+00-0039384,Tyrone Tracy Jr.,RB,NYG,DET,16,6.8,0.6
 00-0039391,Kimani Vidal,RB,LAC,LV,2,0.0,0.1
 00-0039391,Kimani Vidal,RB,LAC,BUF,3,3.0,0.25
 00-0039391,Kimani Vidal,RB,LAC,SEA,4,11.6,0.35
@@ -3150,6 +3363,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039407,Dylan Laube,RB,LV,CLE,12,0.0,0.11
 00-0039407,Dylan Laube,RB,LV,LAC,14,1.8,0.2
 00-0039407,Dylan Laube,RB,LV,DEN,15,0.0,0.06
+00-0039407,Dylan Laube,RB,LV,TEN,16,1.9,0.1
 00-0039410,Ryan Flournoy,WR,DAL,NYG,1,4.2,0.71
 00-0039410,Ryan Flournoy,WR,DAL,WAS,2,7.3,0.76
 00-0039410,Ryan Flournoy,WR,DAL,BAL,3,4.2,0.66
@@ -3163,6 +3377,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039410,Ryan Flournoy,WR,DAL,TEN,11,2.1,0.54
 00-0039410,Ryan Flournoy,WR,DAL,SEA,13,7.3,0.79
 00-0039410,Ryan Flournoy,WR,DAL,LA,15,8.2,0.74
+00-0039410,Ryan Flournoy,WR,DAL,JAX,16,0.0,0.68
 00-0039424,Devaughn Vele,WR,NO,DET,1,19.9,0.91
 00-0039424,Devaughn Vele,WR,NO,BAL,2,11.4,0.96
 00-0039424,Devaughn Vele,WR,NO,LV,3,6.9,0.88
@@ -3177,6 +3392,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039424,Devaughn Vele,WR,NO,GB,13,12.0,0.93
 00-0039424,Devaughn Vele,WR,NO,CAR,14,6.1,0.86
 00-0039424,Devaughn Vele,WR,NO,TB,15,0.0,0.91
+00-0039424,Devaughn Vele,WR,NO,ARI,16,3.6,0.81
 00-0039451,Isaiah Williams,WR,NYJ,TEN,1,1.7,0.6
 00-0039451,Isaiah Williams,WR,NYJ,GB,2,10.8,0.82
 00-0039451,Isaiah Williams,WR,NYJ,DET,3,3.1,0.89
@@ -3190,6 +3406,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039451,Isaiah Williams,WR,NYJ,MIA,12,1.2,0.41
 00-0039451,Isaiah Williams,WR,NYJ,DEN,14,0.0,0.04
 00-0039451,Isaiah Williams,WR,NYJ,ARI,15,0.0,0.34
+00-0039451,Isaiah Williams,WR,NYJ,NE,16,9.2,0.3
 00-0039471,Frank Gore Jr.,RB,BUF,HOU,1,0.3,0.19
 00-0039489,Hayden Rucci,TE,LAC,BUF,3,0.0,0.41
 00-0039489,Hayden Rucci,TE,LAC,DEN,5,7.7,0.18
@@ -3208,6 +3425,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039491,Jalen Coker,WR,CAR,MIN,13,2.0,0.95
 00-0039491,Jalen Coker,WR,CAR,NO,14,17.0,0.78
 00-0039491,Jalen Coker,WR,CAR,CIN,15,4.8,0.86
+00-0039491,Jalen Coker,WR,CAR,PIT,16,14.8,0.86
 00-0039518,Treyton Welch,TE,NO,DET,1,0.0,0.11
 00-0039518,Treyton Welch,TE,NO,ATL,4,0.0,0.09
 00-0039530,Brevyn Spann-Ford,TE,DAL,NYG,1,3.4,0.22
@@ -3224,6 +3442,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039530,Brevyn Spann-Ford,TE,DAL,PHI,12,2.5,0.74
 00-0039530,Brevyn Spann-Ford,TE,DAL,SEA,13,4.6,0.77
 00-0039530,Brevyn Spann-Ford,TE,DAL,LA,15,3.5,0.83
+00-0039530,Brevyn Spann-Ford,TE,DAL,JAX,16,21.3,0.9
 00-0039577,Kedon Slovis,QB,ARI,WAS,12,6.82,0.24
 00-0039577,Kedon Slovis,QB,ARI,PHI,13,21.36,0.94
 00-0039577,Kedon Slovis,QB,ARI,NYJ,15,2.68,0.54
@@ -3240,6 +3459,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039589,Kameron Johnson,WR,TB,BAL,14,0.0,0.03
 00-0039589,Kameron Johnson,WR,TB,NO,15,0.0,0.0
 00-0039603,British Brooks,RB,HOU,CIN,2,0.0,0.0
+00-0039631,Cam Grandy,TE,CIN,IND,16,0.1,0.16
 00-0039648,David Martin-Robinson,TE,TEN,CIN,8,0.0,0.01
 00-0039648,David Martin-Robinson,TE,TEN,DET,14,0.0,0.0
 00-0039652,Jabari Small,RB,DET,MIA,9,0.0,0.03
@@ -3256,6 +3476,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039686,Colson Yankoff,TE,WAS,ARI,12,0.0,0.08
 00-0039686,Colson Yankoff,TE,WAS,TEN,13,0.0,0.06
 00-0039686,Colson Yankoff,TE,WAS,HOU,14,0.0,0.02
+00-0039686,Colson Yankoff,TE,WAS,MIN,16,0.0,0.07
 00-0039703,Cody Schrader,RB,DEN,KC,8,0.0,0.03
 00-0039703,Cody Schrader,RB,DEN,CAR,9,0.0,0.0
 00-0039703,Cody Schrader,RB,DEN,LV,11,0.3,0.03
@@ -3278,6 +3499,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039732,Bo Nix,QB,DEN,MIA,13,22.42,0.84
 00-0039732,Bo Nix,QB,DEN,NYJ,14,17.16,1.0
 00-0039732,Bo Nix,QB,DEN,LV,15,21.04,1.0
+00-0039732,Bo Nix,QB,DEN,BUF,16,18.44,1.0
 00-0039738,Blake Corum,RB,LA,SF,1,5.4,0.23
 00-0039738,Blake Corum,RB,LA,NYG,2,10.2,0.45
 00-0039738,Blake Corum,RB,LA,DEN,3,3.5,0.29
@@ -3292,6 +3514,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039738,Blake Corum,RB,LA,KC,13,13.0,0.83
 00-0039738,Blake Corum,RB,LA,SF,14,12.1,0.32
 00-0039738,Blake Corum,RB,LA,DAL,15,23.4,0.81
+00-0039738,Blake Corum,RB,LA,SEA,16,15.5,0.53
 00-0039739,Roman Wilson,WR,PIT,ATL,1,5.6,0.55
 00-0039739,Roman Wilson,WR,PIT,NE,2,7.8,0.79
 00-0039739,Roman Wilson,WR,PIT,CIN,3,15.0,0.39
@@ -3302,6 +3525,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039739,Roman Wilson,WR,PIT,HOU,13,4.1,0.07
 00-0039739,Roman Wilson,WR,PIT,JAX,14,3.0,0.04
 00-0039739,Roman Wilson,WR,PIT,BAL,15,0.0,0.36
+00-0039739,Roman Wilson,WR,PIT,CAR,16,3.8,0.4
 00-0039746,Will Shipley,RB,PHI,WAS,1,2.2,0.18
 00-0039746,Will Shipley,RB,PHI,TEN,2,4.9,0.51
 00-0039746,Will Shipley,RB,PHI,CHI,3,2.1,0.26
@@ -3318,6 +3542,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039751,Jordan Whittington,WR,LA,LV,7,0.0,0.21
 00-0039751,Jordan Whittington,WR,LA,LAC,8,0.0,0.07
 00-0039751,Jordan Whittington,WR,LA,WAS,9,0.0,0.05
+00-0039754,Devin Culp,TE,MIN,WAS,16,0.0,0.05
 00-0039792,Devontez Walker,WR,BAL,NO,2,5.7,0.29
 00-0039792,Devontez Walker,WR,BAL,DAL,3,0.0,0.27
 00-0039792,Devontez Walker,WR,BAL,TEN,4,2.9,0.69
@@ -3340,6 +3565,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039793,AJ Barner,TE,SEA,DAL,13,16.6,0.9
 00-0039793,AJ Barner,TE,SEA,NYG,14,2.0,0.75
 00-0039793,AJ Barner,TE,SEA,PHI,15,8.0,0.95
+00-0039793,AJ Barner,TE,SEA,LA,16,10.3,0.89
 00-0039794,Braelon Allen,RB,NYJ,TEN,1,4.0,0.4
 00-0039794,Braelon Allen,RB,NYJ,GB,2,8.5,0.31
 00-0039794,Braelon Allen,RB,NYJ,DET,3,4.7,0.52
@@ -3354,6 +3580,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039794,Braelon Allen,RB,NYJ,MIA,12,8.4,0.61
 00-0039794,Braelon Allen,RB,NYJ,DEN,14,8.3,0.55
 00-0039794,Braelon Allen,RB,NYJ,ARI,15,20.6,0.61
+00-0039794,Braelon Allen,RB,NYJ,NE,16,20.0,0.39
 00-0039796,Rasheen Ali,RB,BAL,IND,1,0.0,0.0
 00-0039796,Rasheen Ali,RB,BAL,NO,2,0.0,0.0
 00-0039796,Rasheen Ali,RB,BAL,DAL,3,0.0,0.0
@@ -3364,6 +3591,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039796,Rasheen Ali,RB,BAL,JAX,9,0.0,0.0
 00-0039796,Rasheen Ali,RB,BAL,HOU,12,0.0,0.02
 00-0039796,Rasheen Ali,RB,BAL,TB,14,0.0,0.02
+00-0039796,Rasheen Ali,RB,BAL,CLE,16,0.0,0.0
 00-0039798,Isaiah Davis,RB,NYJ,GB,2,0.0,0.0
 00-0039798,Isaiah Davis,RB,NYJ,DET,3,0.0,0.0
 00-0039798,Isaiah Davis,RB,NYJ,CHI,4,0.0,0.06
@@ -3401,7 +3629,9 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039816,Anthony Gould,WR,IND,NYG,12,7.1,0.66
 00-0039816,Anthony Gould,WR,IND,PHI,14,11.4,0.56
 00-0039816,Anthony Gould,WR,IND,TEN,15,5.0,0.74
+00-0039816,Anthony Gould,WR,IND,CIN,16,10.3,0.69
 00-0039843,Qadir Ismail,TE,CHI,JAX,13,0.0,0.28
+00-0039843,Qadir Ismail,TE,CHI,GB,16,0.0,0.49
 00-0039847,Theo Johnson,TE,NYG,DAL,1,1.9,0.46
 00-0039847,Theo Johnson,TE,NYG,LA,2,0.0,0.28
 00-0039847,Theo Johnson,TE,NYG,ARI,4,8.1,0.33
@@ -3419,6 +3649,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039849,Marvin Harrison Jr.,WR,HOU,PIT,13,8.8,0.52
 00-0039849,Marvin Harrison Jr.,WR,HOU,WAS,14,8.8,0.77
 00-0039849,Marvin Harrison Jr.,WR,HOU,JAX,15,15.8,0.52
+00-0039849,Marvin Harrison Jr.,WR,HOU,PHI,16,18.6,0.72
 00-0039851,Drake Maye,QB,NE,SEA,1,9.82,1.0
 00-0039851,Drake Maye,QB,NE,PIT,2,8.02,1.0
 00-0039851,Drake Maye,QB,NE,JAX,3,3.76,0.81
@@ -3446,6 +3677,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039868,Troy Franklin,WR,DEN,MIA,13,2.4,0.4
 00-0039868,Troy Franklin,WR,DEN,NYJ,14,4.7,0.19
 00-0039868,Troy Franklin,WR,DEN,LV,15,14.6,0.44
+00-0039868,Troy Franklin,WR,DEN,BUF,16,5.7,0.42
 00-0039874,Jaylen Wright,RB,MIA,LV,1,-0.1,0.07
 00-0039874,Jaylen Wright,RB,MIA,SF,2,1.1,0.05
 00-0039874,Jaylen Wright,RB,MIA,MIN,4,0.7,0.31
@@ -3458,6 +3690,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039874,Jaylen Wright,RB,MIA,DEN,13,2.4,0.34
 00-0039874,Jaylen Wright,RB,MIA,CHI,14,14.7,0.45
 00-0039874,Jaylen Wright,RB,MIA,GB,15,3.6,0.41
+00-0039874,Jaylen Wright,RB,MIA,LAC,16,1.3,0.06
 00-0039875,Ray Davis,RB,BUF,HOU,1,0.3,0.09
 00-0039875,Ray Davis,RB,BUF,DET,2,0.0,0.14
 00-0039875,Ray Davis,RB,BUF,NE,4,1.7,0.07
@@ -3471,6 +3704,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039875,Ray Davis,RB,BUF,NE,13,0.0,0.03
 00-0039875,Ray Davis,RB,BUF,GB,14,0.6,0.08
 00-0039875,Ray Davis,RB,BUF,CHI,15,-0.3,0.08
+00-0039875,Ray Davis,RB,BUF,DEN,16,0.3,0.06
 00-0039880,Malik Washington,WR,MIA,LV,1,6.3,0.98
 00-0039880,Malik Washington,WR,MIA,SF,2,8.7,0.73
 00-0039880,Malik Washington,WR,MIA,KC,3,11.1,0.86
@@ -3492,6 +3726,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039890,Adonai Mitchell,WR,NYJ,MIA,12,15.5,0.65
 00-0039890,Adonai Mitchell,WR,NYJ,DEN,14,7.1,0.84
 00-0039890,Adonai Mitchell,WR,NYJ,ARI,15,6.9,0.54
+00-0039890,Adonai Mitchell,WR,NYJ,NE,16,0.0,0.63
 00-0039893,Brian Thomas Jr.,WR,JAX,CLE,1,7.0,0.35
 00-0039893,Brian Thomas Jr.,WR,JAX,DEN,2,7.0,0.54
 00-0039893,Brian Thomas Jr.,WR,JAX,NE,3,1.8,0.37
@@ -3505,6 +3740,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039893,Brian Thomas Jr.,WR,JAX,CHI,13,0.0,0.56
 00-0039893,Brian Thomas Jr.,WR,JAX,PIT,14,2.0,0.61
 00-0039893,Brian Thomas Jr.,WR,JAX,HOU,15,0.0,0.42
+00-0039893,Brian Thomas Jr.,WR,JAX,DAL,16,3.5,0.59
 00-0039894,Xavier Worthy,WR,KC,DEN,1,4.8,0.77
 00-0039894,Xavier Worthy,WR,KC,IND,2,13.5,0.86
 00-0039894,Xavier Worthy,WR,KC,MIA,3,4.0,0.83
@@ -3519,6 +3755,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039894,Xavier Worthy,WR,KC,LA,13,8.5,0.63
 00-0039894,Xavier Worthy,WR,KC,CIN,14,0.0,0.52
 00-0039894,Xavier Worthy,WR,KC,NE,15,2.2,0.52
+00-0039894,Xavier Worthy,WR,KC,SF,16,0.2,0.58
 00-0039901,Keon Coleman,WR,BUF,HOU,1,1.1,0.5
 00-0039901,Keon Coleman,WR,BUF,DET,2,12.3,0.74
 00-0039901,Keon Coleman,WR,BUF,LAC,3,4.7,0.48
@@ -3532,6 +3769,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039901,Keon Coleman,WR,BUF,KC,12,0.0,0.49
 00-0039901,Keon Coleman,WR,BUF,GB,14,2.5,0.78
 00-0039901,Keon Coleman,WR,BUF,CHI,15,11.3,0.87
+00-0039901,Keon Coleman,WR,BUF,DEN,16,2.2,0.69
 00-0039910,Jayden Daniels,QB,WAS,PHI,1,17.66,1.0
 00-0039910,Jayden Daniels,QB,WAS,DAL,2,14.74,0.55
 00-0039910,Jayden Daniels,QB,WAS,NYG,5,32.26,1.0
@@ -3544,12 +3782,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039910,Jayden Daniels,QB,WAS,TEN,13,0.4,0.17
 00-0039910,Jayden Daniels,QB,WAS,HOU,14,14.66,1.0
 00-0039910,Jayden Daniels,QB,WAS,ATL,15,13.78,0.94
+00-0039910,Jayden Daniels,QB,WAS,MIN,16,13.42,1.0
 00-0039912,Ben Sinnott,TE,WAS,DAL,2,1.6,0.68
 00-0039912,Ben Sinnott,TE,WAS,SEA,3,0.0,0.49
 00-0039912,Ben Sinnott,TE,WAS,NYG,5,0.0,0.37
 00-0039912,Ben Sinnott,TE,WAS,NYG,10,14.2,0.35
 00-0039912,Ben Sinnott,TE,WAS,TEN,13,4.9,0.36
 00-0039912,Ben Sinnott,TE,WAS,ATL,15,0.0,0.46
+00-0039912,Ben Sinnott,TE,WAS,MIN,16,5.0,0.64
 00-0039915,Ladd McConkey,WR,LAC,ARI,1,19.2,0.49
 00-0039915,Ladd McConkey,WR,LAC,LV,2,6.5,0.46
 00-0039915,Ladd McConkey,WR,LAC,BUF,3,10.6,0.88
@@ -3561,6 +3801,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039915,Ladd McConkey,WR,LAC,TB,13,17.2,0.78
 00-0039915,Ladd McConkey,WR,LAC,LV,14,18.0,0.78
 00-0039915,Ladd McConkey,WR,LAC,SF,15,4.3,0.86
+00-0039915,Ladd McConkey,WR,LAC,MIA,16,10.2,0.79
 00-0039917,Michael Penix Jr.,QB,ATL,GB,3,14.04,1.0
 00-0039917,Michael Penix Jr.,QB,ATL,NO,4,12.72,1.0
 00-0039917,Michael Penix Jr.,QB,ATL,BAL,5,14.4,0.95
@@ -3582,6 +3823,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039918,Caleb Williams,QB,CHI,JAX,13,21.16,1.0
 00-0039918,Caleb Williams,QB,CHI,MIA,14,16.88,1.0
 00-0039918,Caleb Williams,QB,CHI,BUF,15,32.54,1.0
+00-0039918,Caleb Williams,QB,CHI,GB,16,7.4,1.0
 00-0039919,Rome Odunze,WR,CHI,CAR,1,7.2,0.48
 00-0039919,Rome Odunze,WR,CHI,MIN,2,7.3,0.84
 00-0039919,Rome Odunze,WR,CHI,PHI,3,7.4,0.85
@@ -3596,6 +3838,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039919,Rome Odunze,WR,CHI,JAX,13,29.9,0.72
 00-0039919,Rome Odunze,WR,CHI,MIA,14,10.3,0.88
 00-0039919,Rome Odunze,WR,CHI,BUF,15,15.2,0.96
+00-0039919,Rome Odunze,WR,CHI,GB,16,9.6,0.66
 00-0039920,Malachi Corley,WR,CLE,JAX,1,0.0,0.0
 00-0039920,Malachi Corley,WR,CLE,TB,2,0.0,0.0
 00-0039920,Malachi Corley,WR,CLE,CAR,3,0.0,0.01
@@ -3609,6 +3852,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039920,Malachi Corley,WR,CLE,LV,12,0.0,0.15
 00-0039920,Malachi Corley,WR,CLE,ATL,14,1.5,0.32
 00-0039920,Malachi Corley,WR,CLE,NYG,15,0.0,0.12
+00-0039920,Malachi Corley,WR,CLE,BAL,16,2.7,0.07
 00-0039923,J.J. McCarthy,QB,NYG,WAS,5,0.2,0.06
 00-0039923,J.J. McCarthy,QB,NYG,NO,6,16.32,0.4
 00-0039923,J.J. McCarthy,QB,NYG,HOU,7,10.18,0.92
@@ -3619,6 +3863,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0039923,J.J. McCarthy,QB,NYG,SF,13,14.02,0.95
 00-0039923,J.J. McCarthy,QB,NYG,SEA,14,12.14,0.97
 00-0039923,J.J. McCarthy,QB,NYG,CLE,15,8.52,0.97
+00-0039923,J.J. McCarthy,QB,NYG,DET,16,11.78,0.93
 00-0040009,Savion Williams,WR,GB,DAL,6,8.1,0.53
 00-0040009,Savion Williams,WR,GB,DET,7,8.1,0.6
 00-0040009,Savion Williams,WR,GB,CAR,8,3.3,0.55
@@ -3628,6 +3873,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040009,Savion Williams,WR,GB,NO,13,3.1,0.58
 00-0040009,Savion Williams,WR,GB,BUF,14,9.2,0.63
 00-0040009,Savion Williams,WR,GB,MIA,15,11.2,0.64
+00-0040009,Savion Williams,WR,GB,CHI,16,22.5,0.6
 00-0040014,Kyle McCord,QB,MIA,IND,10,12.76,1.0
 00-0040014,Kyle McCord,QB,MIA,BUF,11,2.98,1.0
 00-0040014,Kyle McCord,QB,MIA,NYJ,12,9.82,1.0
@@ -3690,6 +3936,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040122,Ashton Jeanty,RB,LV,CLE,12,13.8,0.64
 00-0040122,Ashton Jeanty,RB,LV,LAC,14,12.5,0.61
 00-0040122,Ashton Jeanty,RB,LV,DEN,15,22.5,0.73
+00-0040122,Ashton Jeanty,RB,LV,TEN,16,25.7,0.76
 00-0040124,Tetairoa McMillan,WR,CAR,CHI,1,10.5,0.82
 00-0040124,Tetairoa McMillan,WR,CAR,ATL,2,15.1,0.8
 00-0040124,Tetairoa McMillan,WR,CAR,CLE,3,3.7,0.95
@@ -3704,6 +3951,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040124,Tetairoa McMillan,WR,CAR,MIN,13,22.4,0.88
 00-0040124,Tetairoa McMillan,WR,CAR,NO,14,18.1,0.76
 00-0040124,Tetairoa McMillan,WR,CAR,CIN,15,34.1,0.85
+00-0040124,Tetairoa McMillan,WR,CAR,PIT,16,21.7,0.87
 00-0040126,Colston Loveland,TE,CHI,CAR,1,0.0,0.87
 00-0040126,Colston Loveland,TE,CHI,MIN,2,1.3,0.86
 00-0040126,Colston Loveland,TE,CHI,PHI,3,7.1,0.79
@@ -3715,6 +3963,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040126,Colston Loveland,TE,CHI,TB,9,9.4,0.87
 00-0040126,Colston Loveland,TE,CHI,NO,11,11.9,0.93
 00-0040126,Colston Loveland,TE,CHI,DET,12,-0.5,0.09
+00-0040126,Colston Loveland,TE,CHI,GB,16,5.2,0.63
 00-0040128,Tyler Warren,TE,IND,BAL,1,10.3,0.93
 00-0040128,Tyler Warren,TE,IND,KC,2,14.4,0.89
 00-0040128,Tyler Warren,TE,IND,HOU,3,14.7,0.94
@@ -3727,6 +3976,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040128,Tyler Warren,TE,IND,NYG,12,12.3,0.86
 00-0040128,Tyler Warren,TE,IND,PHI,14,6.4,0.94
 00-0040128,Tyler Warren,TE,IND,TEN,15,12.5,0.87
+00-0040128,Tyler Warren,TE,IND,CIN,16,21.3,0.9
 00-0040129,Emeka Egbuka,WR,TB,CIN,1,11.3,0.86
 00-0040129,Emeka Egbuka,WR,TB,CLE,2,10.3,0.86
 00-0040129,Emeka Egbuka,WR,TB,MIN,3,11.2,0.74
@@ -3739,6 +3989,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040129,Emeka Egbuka,WR,TB,LAC,13,10.7,0.67
 00-0040129,Emeka Egbuka,WR,TB,BAL,14,8.9,0.97
 00-0040129,Emeka Egbuka,WR,TB,NO,15,4.1,0.84
+00-0040129,Emeka Egbuka,WR,TB,ATL,16,22.9,0.78
 00-0040131,Kyle Williams,WR,NE,SEA,1,0.0,0.17
 00-0040131,Kyle Williams,WR,NE,PIT,2,2.0,0.2
 00-0040131,Kyle Williams,WR,NE,JAX,3,4.4,0.35
@@ -3752,6 +4003,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040131,Kyle Williams,WR,NE,LAC,12,0.0,0.7
 00-0040131,Kyle Williams,WR,NE,BUF,13,0.0,0.41
 00-0040131,Kyle Williams,WR,NE,KC,15,3.3,0.24
+00-0040131,Kyle Williams,WR,NE,NYJ,16,0.0,0.21
 00-0040134,Pat Bryant,WR,DEN,KC,1,8.2,0.59
 00-0040134,Pat Bryant,WR,DEN,JAX,2,1.6,0.66
 00-0040134,Pat Bryant,WR,DEN,LA,3,14.4,0.7
@@ -3762,6 +4014,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040134,Pat Bryant,WR,DEN,MIA,13,31.5,0.61
 00-0040134,Pat Bryant,WR,DEN,NYJ,14,17.9,0.78
 00-0040134,Pat Bryant,WR,DEN,LV,15,21.4,0.7
+00-0040134,Pat Bryant,WR,DEN,BUF,16,27.1,0.73
 00-0040138,Jaylin Noel,WR,HOU,BUF,1,7.3,0.3
 00-0040138,Jaylin Noel,WR,HOU,CIN,2,5.4,0.6
 00-0040138,Jaylin Noel,WR,HOU,IND,3,4.5,0.26
@@ -3790,6 +4043,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040154,Tai Felton,WR,MIN,CAR,13,8.5,0.49
 00-0040154,Tai Felton,WR,MIN,NE,14,0.0,0.19
 00-0040154,Tai Felton,WR,MIN,DET,15,1.6,0.06
+00-0040154,Tai Felton,WR,MIN,WAS,16,1.2,0.02
 00-0040162,Dylan Sampson,RB,CLE,JAX,1,0.0,0.0
 00-0040162,Dylan Sampson,RB,CLE,TEN,7,10.7,0.46
 00-0040162,Dylan Sampson,RB,CLE,PIT,8,12.9,0.56
@@ -3799,6 +4053,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040162,Dylan Sampson,RB,CLE,CIN,13,10.1,0.32
 00-0040162,Dylan Sampson,RB,CLE,ATL,14,16.1,0.49
 00-0040162,Dylan Sampson,RB,CLE,NYG,15,8.2,0.55
+00-0040162,Dylan Sampson,RB,CLE,BAL,16,8.6,0.69
 00-0040164,Jaylin Lane,WR,WAS,PHI,1,1.4,0.26
 00-0040164,Jaylin Lane,WR,WAS,DAL,2,0.0,0.15
 00-0040164,Jaylin Lane,WR,WAS,SEA,3,3.1,0.07
@@ -3817,6 +4072,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040170,Elic Ayomanor,WR,TEN,WAS,13,10.4,0.62
 00-0040170,Elic Ayomanor,WR,TEN,DET,14,7.9,0.79
 00-0040170,Elic Ayomanor,WR,TEN,IND,15,19.0,0.99
+00-0040170,Elic Ayomanor,WR,TEN,LV,16,7.2,0.98
 00-0040172,Jordan Watkins,WR,SF,ARI,3,8.0,0.28
 00-0040172,Jordan Watkins,WR,SF,WAS,6,3.2,0.76
 00-0040172,Jordan Watkins,WR,SF,ATL,7,8.6,0.76
@@ -3826,6 +4082,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040172,Jordan Watkins,WR,SF,NYG,13,6.9,0.59
 00-0040172,Jordan Watkins,WR,SF,LA,14,0.0,0.21
 00-0040172,Jordan Watkins,WR,SF,LAC,15,1.4,0.31
+00-0040172,Jordan Watkins,WR,SF,KC,16,0.0,0.59
 00-0040177,Jordan James,RB,SF,MIA,2,1.5,0.15
 00-0040177,Jordan James,RB,SF,SEA,5,0.0,0.0
 00-0040177,Jordan James,RB,SF,WAS,6,0.0,0.0
@@ -3837,6 +4094,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040177,Jordan James,RB,SF,NYG,13,0.0,0.0
 00-0040177,Jordan James,RB,SF,LA,14,0.0,0.0
 00-0040177,Jordan James,RB,SF,LAC,15,2.0,0.1
+00-0040177,Jordan James,RB,SF,KC,16,0.0,0.0
 00-0040179,DJ Giddens,RB,IND,JAX,8,4.3,0.13
 00-0040179,DJ Giddens,RB,IND,HOU,11,2.6,0.14
 00-0040179,DJ Giddens,RB,IND,NYG,12,0.2,0.09
@@ -3848,6 +4106,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040184,KeAndre Lambert-Smith,WR,LAC,TB,13,0.0,0.11
 00-0040184,KeAndre Lambert-Smith,WR,LAC,LV,14,0.0,0.22
 00-0040184,KeAndre Lambert-Smith,WR,LAC,SF,15,3.0,0.23
+00-0040184,KeAndre Lambert-Smith,WR,LAC,MIA,16,1.5,0.31
 00-0040187,Mitchell Evans,TE,CAR,CHI,1,1.9,0.4
 00-0040187,Mitchell Evans,TE,CAR,ATL,2,2.3,0.58
 00-0040187,Mitchell Evans,TE,CAR,CLE,3,6.6,0.27
@@ -3875,6 +4134,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040189,Oronde Gadsden II,TE,LAC,TB,13,0.0,0.11
 00-0040189,Oronde Gadsden II,TE,LAC,LV,14,10.3,0.26
 00-0040189,Oronde Gadsden II,TE,LAC,SF,15,1.7,0.24
+00-0040189,Oronde Gadsden II,TE,LAC,MIA,16,4.8,0.25
 00-0040194,Jackson Hawes,TE,BUF,LAC,3,0.0,0.38
 00-0040194,Jackson Hawes,TE,BUF,LA,5,0.0,0.44
 00-0040194,Jackson Hawes,TE,BUF,LV,6,0.0,0.37
@@ -3894,7 +4154,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040198,Ollie Gordon II,RB,MIA,BUF,11,8.7,0.72
 00-0040198,Ollie Gordon II,RB,MIA,NYJ,12,18.3,0.84
 00-0040198,Ollie Gordon II,RB,MIA,DEN,13,5.6,0.34
+00-0040198,Ollie Gordon II,RB,MIA,LAC,16,15.8,0.76
+00-0040203,Will Howard,QB,PIT,CAR,16,-3.36,0.83
 00-0040205,Kalel Mullings,RB,TEN,HOU,5,0.3,0.02
+00-0040205,Kalel Mullings,RB,TEN,LV,16,0.0,0.0
+00-0040206,Riley Leonard,QB,IND,CIN,16,0.48,0.09
 00-0040208,Tahj Brooks,RB,CIN,TB,1,0.0,0.03
 00-0040208,Tahj Brooks,RB,CIN,PIT,3,0.0,0.0
 00-0040208,Tahj Brooks,RB,CIN,MIA,5,0.0,0.0
@@ -3907,6 +4171,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040208,Tahj Brooks,RB,CIN,CLE,13,1.8,0.08
 00-0040208,Tahj Brooks,RB,CIN,KC,14,0.0,0.0
 00-0040208,Tahj Brooks,RB,CIN,CAR,15,0.3,0.1
+00-0040208,Tahj Brooks,RB,CIN,IND,16,3.5,0.21
 00-0040215,Gavin Bartholomew,TE,MIN,MIA,4,1.4,0.22
 00-0040215,Gavin Bartholomew,TE,MIN,NO,5,8.3,0.62
 00-0040215,Gavin Bartholomew,TE,MIN,IND,7,2.7,0.12
@@ -3929,6 +4194,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040236,Kyle Monangai,RB,CHI,JAX,13,7.8,0.38
 00-0040236,Kyle Monangai,RB,CHI,MIA,14,16.2,0.82
 00-0040236,Kyle Monangai,RB,CHI,BUF,15,12.9,0.38
+00-0040236,Kyle Monangai,RB,CHI,GB,16,8.3,0.43
 00-0040237,Tez Johnson,WR,TB,CIN,1,-0.4,0.23
 00-0040237,Tez Johnson,WR,TB,CLE,2,5.9,0.29
 00-0040237,Tez Johnson,WR,TB,MIN,3,1.8,0.23
@@ -3943,6 +4209,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040237,Tez Johnson,WR,TB,LAC,13,-0.9,0.25
 00-0040237,Tez Johnson,WR,TB,BAL,14,3.4,0.44
 00-0040237,Tez Johnson,WR,TB,NO,15,4.3,0.2
+00-0040237,Tez Johnson,WR,TB,ATL,16,0.6,0.17
 00-0040238,LeQuint Allen Jr.,RB,JAX,DEN,2,0.0,0.15
 00-0040238,LeQuint Allen Jr.,RB,JAX,NE,3,2.9,0.18
 00-0040238,LeQuint Allen Jr.,RB,JAX,CIN,4,0.0,0.15
@@ -3965,8 +4232,10 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040242,Jacory Croskey-Merritt,RB,WAS,TEN,13,11.9,0.57
 00-0040242,Jacory Croskey-Merritt,RB,WAS,HOU,14,14.4,0.53
 00-0040242,Jacory Croskey-Merritt,RB,WAS,ATL,15,1.4,0.42
+00-0040242,Jacory Croskey-Merritt,RB,WAS,MIN,16,21.2,0.6
 00-0040259,Gage Larvadain,WR,BAL,HOU,12,0.0,0.0
 00-0040259,Gage Larvadain,WR,BAL,TB,14,0.0,0.05
+00-0040259,Gage Larvadain,WR,BAL,CLE,16,1.6,0.35
 00-0040265,Ja'Seem Reed,WR,CAR,DET,4,0.0,0.13
 00-0040277,Jahdae Walker,WR,CHI,CAR,1,7.1,0.45
 00-0040277,Jahdae Walker,WR,CHI,GB,5,0.0,0.09
@@ -3977,6 +4246,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040277,Jahdae Walker,WR,CHI,NO,11,0.0,0.08
 00-0040277,Jahdae Walker,WR,CHI,DET,12,0.0,0.11
 00-0040277,Jahdae Walker,WR,CHI,BUF,15,4.9,0.17
+00-0040277,Jahdae Walker,WR,CHI,GB,16,2.2,0.06
 00-0040298,Andrew Armstrong,WR,KC,LAC,6,2.3,0.69
 00-0040298,Andrew Armstrong,WR,KC,SEA,7,1.3,0.58
 00-0040298,Andrew Armstrong,WR,KC,DEN,8,0.0,0.32
@@ -3987,6 +4257,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040298,Andrew Armstrong,WR,KC,LA,13,0.0,0.18
 00-0040298,Andrew Armstrong,WR,KC,CIN,14,2.3,0.18
 00-0040298,Andrew Armstrong,WR,KC,NE,15,0.0,0.14
+00-0040302,A.J. Henning,WR,MIA,LAC,16,0.0,0.06
 00-0040311,Theo Wease Jr.,WR,LAC,DEN,5,2.6,0.64
 00-0040311,Theo Wease Jr.,WR,LAC,KC,6,4.1,0.47
 00-0040311,Theo Wease Jr.,WR,LAC,BAL,10,0.0,0.09
@@ -4024,10 +4295,13 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040429,Josh Williams,RB,TB,LAC,13,0.0,0.28
 00-0040429,Josh Williams,RB,TB,BAL,14,7.7,0.21
 00-0040429,Josh Williams,RB,TB,NO,15,8.2,0.38
+00-0040429,Josh Williams,RB,TB,ATL,16,0.5,0.29
 00-0040431,Dalen Cambre,WR,NYG,WAS,5,0.0,0.02
 00-0040432,Beaux Collins,WR,ATL,KC,10,0.0,0.35
 00-0040432,Beaux Collins,WR,ATL,MIN,12,1.6,0.15
 00-0040432,Beaux Collins,WR,ATL,DET,13,0.0,0.11
+00-0040438,Antwane Wells Jr.,WR,ATL,TB,16,0.0,0.12
+00-0040461,Luke Grimm,WR,LAC,MIA,16,0.0,0.07
 00-0040464,DJ Uiagalelei,QB,LAC,HOU,9,4.96,0.21
 00-0040464,DJ Uiagalelei,QB,LAC,NE,12,3.7,1.0
 00-0040466,Raheim Sanders,RB,CLE,JAX,1,5.6,0.35
@@ -4039,7 +4313,9 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040466,Raheim Sanders,RB,CLE,CIN,13,1.3,0.07
 00-0040466,Raheim Sanders,RB,CLE,ATL,14,22.7,0.51
 00-0040466,Raheim Sanders,RB,CLE,NYG,15,12.2,0.45
+00-0040466,Raheim Sanders,RB,CLE,BAL,16,1.4,0.12
 00-0040488,Carter Runyon,TE,LV,DEN,11,0.0,0.0
+00-0040488,Carter Runyon,TE,LV,TEN,16,1.3,0.41
 00-0040494,Max Brosmer,QB,MIN,BUF,9,2.32,0.17
 00-0040506,Myles Price,WR,MIN,GB,1,0.0,0.05
 00-0040506,Myles Price,WR,MIN,CHI,2,0.0,0.5
@@ -4053,6 +4329,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040506,Myles Price,WR,MIN,SF,11,4.6,0.16
 00-0040506,Myles Price,WR,MIN,ATL,12,6.0,0.22
 00-0040506,Myles Price,WR,MIN,DET,15,7.0,0.42
+00-0040506,Myles Price,WR,MIN,WAS,16,3.5,0.21
 00-0040509,Ben Yurosek,TE,MIN,NO,5,2.0,0.55
 00-0040509,Ben Yurosek,TE,MIN,DET,8,3.4,0.43
 00-0040509,Ben Yurosek,TE,MIN,BUF,9,0.0,0.21
@@ -4060,6 +4337,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040509,Ben Yurosek,TE,MIN,ATL,12,2.2,0.56
 00-0040509,Ben Yurosek,TE,MIN,NE,14,5.8,0.57
 00-0040509,Ben Yurosek,TE,MIN,DET,15,3.0,0.34
+00-0040509,Ben Yurosek,TE,MIN,WAS,16,0.0,0.52
 00-0040522,Xavier Restrepo,WR,TEN,CIN,8,0.0,0.0
 00-0040522,Xavier Restrepo,WR,TEN,JAX,10,6.1,0.33
 00-0040522,Xavier Restrepo,WR,TEN,DAL,11,1.5,0.25
@@ -4067,9 +4345,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040522,Xavier Restrepo,WR,TEN,WAS,13,11.9,0.52
 00-0040522,Xavier Restrepo,WR,TEN,DET,14,5.9,0.66
 00-0040522,Xavier Restrepo,WR,TEN,IND,15,14.6,0.85
+00-0040522,Xavier Restrepo,WR,TEN,LV,16,7.0,0.75
 00-0040534,Ke'Shawn Williams,WR,CIN,PIT,3,0.0,0.0
 00-0040534,Ke'Shawn Williams,WR,ARI,PHI,13,0.0,0.0
 00-0040534,Ke'Shawn Williams,WR,ARI,NYJ,15,0.0,0.0
+00-0040534,Ke'Shawn Williams,WR,ARI,NO,16,0.0,0.0
 00-0040547,Nate Carter,RB,KC,ATL,10,0.6,0.12
 00-0040547,Nate Carter,RB,KC,ARI,11,0.3,0.04
 00-0040547,Nate Carter,RB,KC,BUF,12,0.0,0.0
@@ -4087,6 +4367,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040556,Corey Kiner,RB,NE,BUF,13,1.6,0.17
 00-0040556,Corey Kiner,RB,NE,MIN,14,1.1,0.1
 00-0040556,Corey Kiner,RB,NE,KC,15,2.2,0.09
+00-0040556,Corey Kiner,RB,NE,NYJ,16,2.4,0.35
 00-0040563,Efton Chism III,WR,NE,PIT,2,0.8,0.18
 00-0040563,Efton Chism III,WR,NE,JAX,3,1.74,0.25
 00-0040563,Efton Chism III,WR,NE,BUF,4,12.2,0.45
@@ -4097,6 +4378,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040563,Efton Chism III,WR,NE,GB,9,15.9,0.51
 00-0040563,Efton Chism III,WR,NE,DET,10,0.0,0.14
 00-0040563,Efton Chism III,WR,NE,MIN,14,0.0,0.29
+00-0040563,Efton Chism III,WR,NE,NYJ,16,1.3,0.18
 00-0040568,Lan Larison,RB,NE,SEA,1,2.9,0.04
 00-0040568,Lan Larison,RB,NE,MIA,8,0.6,0.08
 00-0040568,Lan Larison,RB,NE,GB,9,0.4,0.22
@@ -4105,6 +4387,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040568,Lan Larison,RB,NE,BUF,13,0.0,0.0
 00-0040568,Lan Larison,RB,NE,MIN,14,0.6,0.13
 00-0040568,Lan Larison,RB,NE,KC,15,0.2,0.03
+00-0040568,Lan Larison,RB,NE,NYJ,16,2.2,0.12
 00-0040582,Arian Smith,WR,NYJ,TEN,1,0.0,0.03
 00-0040582,Arian Smith,WR,NYJ,GB,2,0.0,0.01
 00-0040583,Woody Marks,RB,HOU,BUF,1,5.0,0.51
@@ -4120,6 +4403,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040583,Woody Marks,RB,HOU,PIT,13,7.9,0.53
 00-0040583,Woody Marks,RB,HOU,WAS,14,8.5,0.5
 00-0040583,Woody Marks,RB,HOU,JAX,15,4.6,0.57
+00-0040583,Woody Marks,RB,HOU,PHI,16,9.9,0.51
 00-0040584,Gunnar Helm,TE,TEN,NYJ,1,6.8,0.76
 00-0040584,Gunnar Helm,TE,TEN,PHI,2,3.3,0.87
 00-0040584,Gunnar Helm,TE,TEN,NYG,3,3.4,0.82
@@ -4133,6 +4417,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040584,Gunnar Helm,TE,TEN,WAS,13,0.0,0.94
 00-0040584,Gunnar Helm,TE,TEN,DET,14,14.3,0.84
 00-0040584,Gunnar Helm,TE,TEN,IND,15,15.6,0.76
+00-0040584,Gunnar Helm,TE,TEN,LV,16,1.7,0.79
 00-0040586,Jaydon Blue,RB,PHI,WAS,8,1.9,0.12
 00-0040586,Jaydon Blue,RB,PHI,NYG,9,0.0,0.0
 00-0040586,Jaydon Blue,RB,PHI,PIT,11,0.0,0.0
@@ -4149,17 +4434,20 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040590,Konata Mumpfield,WR,LA,KC,13,6.3,0.92
 00-0040590,Konata Mumpfield,WR,LA,SF,14,9.7,0.97
 00-0040590,Konata Mumpfield,WR,LA,DAL,15,16.9,0.85
+00-0040590,Konata Mumpfield,WR,LA,SEA,16,13.3,0.87
 00-0040597,Brennan Presley,WR,LA,ARI,10,0.0,0.03
 00-0040597,Brennan Presley,WR,LA,KC,13,0.0,0.0
 00-0040598,Mark Redman,TE,GB,TB,4,4.9,0.47
 00-0040598,Mark Redman,TE,GB,DET,7,0.0,0.25
 00-0040598,Mark Redman,TE,GB,MIN,10,-0.5,0.38
 00-0040598,Mark Redman,TE,GB,BUF,14,2.2,0.37
+00-0040598,Mark Redman,TE,GB,CHI,16,0.0,0.41
 00-0040618,Max Hurleman,WR,PIT,PHI,11,18.1,0.31
 00-0040618,Max Hurleman,WR,PIT,DEN,12,0.0,0.0
 00-0040618,Max Hurleman,WR,PIT,HOU,13,7.6,0.18
 00-0040618,Max Hurleman,WR,PIT,JAX,14,0.0,0.14
 00-0040618,Max Hurleman,WR,PIT,BAL,15,2.1,0.09
+00-0040618,Max Hurleman,WR,PIT,CAR,16,1.8,0.23
 00-0040621,Montorie Foster Jr,WR,SEA,NE,1,0.0,0.0
 00-0040644,Trevor Etienne,RB,CAR,PHI,6,-0.1,0.04
 00-0040644,Trevor Etienne,RB,CAR,TB,7,4.5,0.3
@@ -4171,6 +4459,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040644,Trevor Etienne,RB,CAR,MIN,13,0.0,0.0
 00-0040644,Trevor Etienne,RB,CAR,NO,14,0.0,0.0
 00-0040644,Trevor Etienne,RB,CAR,CIN,15,0.1,0.06
+00-0040644,Trevor Etienne,RB,CAR,PIT,16,0.0,0.01
 00-0040646,Jalen Royals,WR,KC,DEN,1,0.0,0.0
 00-0040646,Jalen Royals,WR,KC,IND,2,8.6,0.15
 00-0040646,Jalen Royals,WR,KC,MIA,3,2.1,0.19
@@ -4204,6 +4493,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040663,Harold Fannin Jr.,TE,CLE,CIN,13,11.1,0.82
 00-0040663,Harold Fannin Jr.,TE,CLE,ATL,14,16.5,0.84
 00-0040663,Harold Fannin Jr.,TE,CLE,NYG,15,18.4,0.83
+00-0040663,Harold Fannin Jr.,TE,CLE,BAL,16,10.9,0.85
 00-0040666,Omarion Hampton,RB,LAC,ARI,1,8.3,0.58
 00-0040666,Omarion Hampton,RB,LAC,LV,2,17.5,0.63
 00-0040666,Omarion Hampton,RB,LAC,BUF,3,5.6,0.42
@@ -4218,6 +4508,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040666,Omarion Hampton,RB,LAC,TB,13,4.9,0.54
 00-0040666,Omarion Hampton,RB,LAC,LV,14,12.9,0.74
 00-0040666,Omarion Hampton,RB,LAC,SF,15,8.6,0.8
+00-0040666,Omarion Hampton,RB,LAC,MIA,16,10.8,0.68
 00-0040667,Matthew Golden,WR,GB,MIN,1,15.5,0.82
 00-0040667,Matthew Golden,WR,GB,NYJ,2,9.8,0.86
 00-0040667,Matthew Golden,WR,GB,ATL,3,21.0,0.82
@@ -4232,6 +4523,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040667,Matthew Golden,WR,GB,NO,13,25.6,0.73
 00-0040667,Matthew Golden,WR,GB,BUF,14,25.4,0.84
 00-0040667,Matthew Golden,WR,GB,MIA,15,8.4,0.81
+00-0040667,Matthew Golden,WR,GB,CHI,16,16.5,0.9
 00-0040668,Shedeur Sanders,QB,CLE,CAR,3,0.0,0.01
 00-0040668,Shedeur Sanders,QB,CLE,PIT,8,0.08,0.06
 00-0040668,Shedeur Sanders,QB,CLE,NO,9,22.68,1.0
@@ -4239,6 +4531,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040668,Shedeur Sanders,QB,CLE,CIN,13,21.86,1.0
 00-0040668,Shedeur Sanders,QB,CLE,ATL,14,15.7,1.0
 00-0040668,Shedeur Sanders,QB,CLE,NYG,15,4.52,1.0
+00-0040668,Shedeur Sanders,QB,CLE,BAL,16,14.68,1.0
 00-0040669,Isaac TeSlaa,WR,DET,NO,1,0.0,0.68
 00-0040669,Isaac TeSlaa,WR,DET,BUF,2,4.6,0.75
 00-0040669,Isaac TeSlaa,WR,DET,NYJ,3,9.6,0.48
@@ -4267,6 +4560,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040676,Cam Ward,QB,TEN,WAS,13,26.1,1.0
 00-0040676,Cam Ward,QB,TEN,DET,14,21.54,1.0
 00-0040676,Cam Ward,QB,TEN,IND,15,18.76,1.0
+00-0040676,Cam Ward,QB,TEN,LV,16,8.5,1.0
 00-0040691,Jaxson Dart,QB,NYG,DAL,1,26.6,1.0
 00-0040691,Jaxson Dart,QB,NYG,LA,2,0.8,0.12
 00-0040705,Chimere Dike,WR,TEN,NYJ,1,1.7,0.08
@@ -4291,6 +4585,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040715,Cam Skattebo,RB,NYG,IND,12,7.3,0.54
 00-0040715,Cam Skattebo,RB,NYG,SEA,14,6.2,0.48
 00-0040715,Cam Skattebo,RB,NYG,CLE,15,19.2,0.59
+00-0040715,Cam Skattebo,RB,NYG,DET,16,4.3,0.35
 00-0040719,Bhayshul Tuten,RB,JAX,CLE,1,9.8,0.49
 00-0040719,Bhayshul Tuten,RB,JAX,DEN,2,14.2,0.51
 00-0040719,Bhayshul Tuten,RB,JAX,NE,3,17.0,0.48
@@ -4303,6 +4598,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040719,Bhayshul Tuten,RB,JAX,NYG,11,8.3,0.43
 00-0040719,Bhayshul Tuten,RB,JAX,PIT,14,13.9,0.58
 00-0040719,Bhayshul Tuten,RB,JAX,HOU,15,13.9,0.49
+00-0040719,Bhayshul Tuten,RB,JAX,DAL,16,11.5,0.4
 00-0040727,Tre Harris,WR,LAC,ARI,1,5.0,0.75
 00-0040727,Tre Harris,WR,LAC,LV,2,6.3,0.82
 00-0040727,Tre Harris,WR,LAC,BUF,3,13.6,0.58
@@ -4330,6 +4626,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040730,RJ Harvey,RB,DEN,MIA,13,17.6,0.25
 00-0040730,RJ Harvey,RB,DEN,NYJ,14,15.1,0.37
 00-0040730,RJ Harvey,RB,DEN,LV,15,11.7,0.48
+00-0040730,RJ Harvey,RB,DEN,BUF,16,13.2,0.48
 00-0040734,TreVeyon Henderson,RB,NE,PIT,2,13.6,0.6
 00-0040734,TreVeyon Henderson,RB,NE,JAX,3,3.9,0.37
 00-0040734,TreVeyon Henderson,RB,NE,BUF,4,4.2,0.37
@@ -4350,6 +4647,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040735,Luther Burden III,WR,CHI,JAX,13,8.5,0.52
 00-0040735,Luther Burden III,WR,CHI,MIA,14,14.1,0.77
 00-0040735,Luther Burden III,WR,CHI,BUF,15,21.2,0.63
+00-0040735,Luther Burden III,WR,CHI,GB,16,5.2,0.5
 00-0040736,Mason Taylor,TE,NYJ,TEN,1,1.8,0.66
 00-0040736,Mason Taylor,TE,NYJ,CLE,5,5.4,0.59
 00-0040736,Mason Taylor,TE,NYJ,NE,6,7.3,0.55
@@ -4361,6 +4659,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040736,Mason Taylor,TE,NYJ,MIA,12,8.0,0.78
 00-0040736,Mason Taylor,TE,NYJ,DEN,14,9.4,0.65
 00-0040736,Mason Taylor,TE,NYJ,ARI,15,13.7,0.69
+00-0040736,Mason Taylor,TE,NYJ,NE,16,3.5,0.8
 00-0040737,Terrance Ferguson,TE,LA,SF,1,0.0,0.51
 00-0040737,Terrance Ferguson,TE,LA,NYG,2,17.4,0.58
 00-0040737,Terrance Ferguson,TE,LA,DEN,3,1.9,0.26
@@ -4396,6 +4695,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040784,Quinshon Judkins,RB,CLE,HOU,10,16.1,0.47
 00-0040784,Quinshon Judkins,RB,CLE,LV,12,8.6,0.42
 00-0040784,Quinshon Judkins,RB,CLE,CIN,13,10.4,0.63
+00-0040784,Quinshon Judkins,RB,CLE,BAL,16,5.0,0.19
 00-0040785,Dohnte Meyers,WR,CIN,TB,1,3.8,0.16
 00-0040785,Dohnte Meyers,WR,CIN,HOU,2,0.0,0.18
 00-0040785,Dohnte Meyers,WR,CIN,PIT,3,5.9,0.56
@@ -4410,6 +4710,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040785,Dohnte Meyers,WR,CIN,CLE,13,2.4,0.35
 00-0040785,Dohnte Meyers,WR,CIN,KC,14,1.6,0.26
 00-0040785,Dohnte Meyers,WR,CIN,CAR,15,2.1,0.27
+00-0040785,Dohnte Meyers,WR,CIN,IND,16,1.5,0.31
 00-0040867,Makai Lemon,WR,PHI,WAS,1,2.5,0.64
 00-0040867,Makai Lemon,WR,PHI,TEN,2,1.9,0.63
 00-0040867,Makai Lemon,WR,PHI,CHI,3,5.9,0.7
@@ -4424,6 +4725,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040867,Makai Lemon,WR,PHI,ARI,13,5.1,0.94
 00-0040867,Makai Lemon,WR,PHI,IND,14,8.7,0.87
 00-0040867,Makai Lemon,WR,PHI,SEA,15,10.4,0.89
+00-0040867,Makai Lemon,WR,PHI,HOU,16,7.4,0.93
 00-0040870,Ja'Kobi Lane,WR,BAL,IND,1,2.1,0.4
 00-0040870,Ja'Kobi Lane,WR,BAL,CLE,6,8.0,0.54
 00-0040870,Ja'Kobi Lane,WR,BAL,CIN,7,5.5,0.69
@@ -4432,8 +4734,10 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040870,Ja'Kobi Lane,WR,BAL,LAC,10,9.1,0.64
 00-0040870,Ja'Kobi Lane,WR,BAL,TB,14,11.0,0.63
 00-0040870,Ja'Kobi Lane,WR,BAL,PIT,15,10.3,0.88
+00-0040870,Ja'Kobi Lane,WR,BAL,CLE,16,12.8,0.9
 00-0040876,Elijah Sarratt,WR,BAL,TEN,4,2.3,0.36
 00-0040876,Elijah Sarratt,WR,BAL,TB,14,0.0,0.21
+00-0040876,Elijah Sarratt,WR,BAL,CLE,16,8.6,0.24
 00-0040878,Mike Washington Jr.,RB,LV,MIA,1,4.1,0.19
 00-0040878,Mike Washington Jr.,RB,LV,LAC,2,0.7,0.19
 00-0040878,Mike Washington Jr.,RB,LV,NO,3,11.4,0.16
@@ -4448,6 +4752,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040878,Mike Washington Jr.,RB,LV,CLE,12,1.9,0.33
 00-0040878,Mike Washington Jr.,RB,LV,LAC,14,5.8,0.21
 00-0040878,Mike Washington Jr.,RB,LV,DEN,15,6.4,0.32
+00-0040878,Mike Washington Jr.,RB,LV,TEN,16,3.7,0.25
 00-0040879,Matthew Hibner,TE,BAL,IND,1,2.3,0.34
 00-0040879,Matthew Hibner,TE,BAL,DAL,3,10.3,0.5
 00-0040879,Matthew Hibner,TE,BAL,TEN,4,5.4,0.58
@@ -4458,6 +4763,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040879,Matthew Hibner,TE,BAL,HOU,12,5.7,0.74
 00-0040879,Matthew Hibner,TE,BAL,TB,14,6.7,0.61
 00-0040879,Matthew Hibner,TE,BAL,PIT,15,1.8,0.42
+00-0040879,Matthew Hibner,TE,BAL,CLE,16,5.8,0.6
 00-0040886,Nicholas Singleton,RB,TEN,PHI,2,1.0,0.11
 00-0040886,Nicholas Singleton,RB,TEN,BAL,4,0.2,0.12
 00-0040886,Nicholas Singleton,RB,TEN,JAX,12,0.3,0.04
@@ -4474,6 +4780,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040887,Josh Cuevas,TE,BAL,CAR,11,1.8,0.23
 00-0040887,Josh Cuevas,TE,BAL,TB,14,18.5,0.26
 00-0040887,Josh Cuevas,TE,BAL,PIT,15,0.0,0.19
+00-0040887,Josh Cuevas,TE,BAL,CLE,16,0.0,0.25
 00-0040890,Cyrus Allen,WR,KC,DEN,1,0.0,0.01
 00-0040890,Cyrus Allen,WR,KC,LV,4,0.0,0.08
 00-0040890,Cyrus Allen,WR,KC,LAC,6,4.7,0.15
@@ -4486,6 +4793,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040890,Cyrus Allen,WR,KC,LA,13,3.5,0.32
 00-0040890,Cyrus Allen,WR,KC,CIN,14,10.8,0.52
 00-0040890,Cyrus Allen,WR,KC,NE,15,2.5,0.42
+00-0040890,Cyrus Allen,WR,KC,SF,16,3.0,0.46
 00-0040894,Malik Benson,WR,LV,MIA,1,0.8,0.1
 00-0040894,Malik Benson,WR,LV,LAC,2,0.0,0.13
 00-0040894,Malik Benson,WR,LV,NO,3,0.0,0.06
@@ -4517,6 +4825,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0040959,Jaydn Ott,RB,KC,BUF,12,0.0,0.04
 00-0040959,Jaydn Ott,RB,KC,CIN,14,0.0,0.0
 00-0040959,Jaydn Ott,RB,KC,NE,15,0.0,0.0
+00-0040959,Jaydn Ott,RB,KC,SF,16,0.0,0.0
 00-0040967,Jacob De Jesus,WR,KC,ATL,10,0.0,0.0
 00-0040981,Joe Fagnano,QB,BAL,BUF,8,-0.06,0.4
 00-0040981,Joe Fagnano,QB,BAL,JAX,9,-0.3,1.0
@@ -4534,12 +4843,14 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041013,Emmett Johnson,RB,KC,LA,13,6.0,0.42
 00-0041013,Emmett Johnson,RB,KC,CIN,14,0.4,0.19
 00-0041013,Emmett Johnson,RB,KC,NE,15,1.9,0.21
+00-0041013,Emmett Johnson,RB,KC,SF,16,5.3,0.34
 00-0041027,Jeremiyah Love,RB,ARI,LAC,1,13.0,0.43
 00-0041027,Jeremiyah Love,RB,ARI,SEA,2,7.5,0.4
 00-0041027,Jeremiyah Love,RB,ARI,SF,3,21.9,0.64
 00-0041027,Jeremiyah Love,RB,ARI,NYG,4,6.5,0.45
 00-0041027,Jeremiyah Love,RB,ARI,DET,5,2.2,0.49
 00-0041027,Jeremiyah Love,RB,ARI,DAL,8,2.3,0.19
+00-0041027,Jeremiyah Love,RB,ARI,NO,16,13.8,0.48
 00-0041029,Jordyn Tyson,WR,NO,CLE,9,5.0,0.24
 00-0041029,Jordyn Tyson,WR,NO,CAR,10,19.0,0.71
 00-0041029,Jordyn Tyson,WR,NO,CHI,11,2.0,0.5
@@ -4547,6 +4858,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041029,Jordyn Tyson,WR,NO,GB,13,5.8,0.58
 00-0041029,Jordyn Tyson,WR,NO,CAR,14,11.6,0.73
 00-0041029,Jordyn Tyson,WR,NO,TB,15,7.8,0.69
+00-0041029,Jordyn Tyson,WR,NO,ARI,16,14.6,0.73
 00-0041032,Kenyon Sadiq,TE,NYJ,TEN,1,11.4,0.42
 00-0041032,Kenyon Sadiq,TE,NYJ,GB,2,3.7,0.36
 00-0041032,Kenyon Sadiq,TE,NYJ,DET,3,23.5,0.58
@@ -4561,6 +4873,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041032,Kenyon Sadiq,TE,NYJ,MIA,12,2.9,0.52
 00-0041032,Kenyon Sadiq,TE,NYJ,DEN,14,4.4,0.53
 00-0041032,Kenyon Sadiq,TE,NYJ,ARI,15,14.8,0.54
+00-0041032,Kenyon Sadiq,TE,NYJ,NE,16,7.0,0.59
 00-0041037,Denzel Boston,WR,CLE,JAX,1,13.9,0.92
 00-0041037,Denzel Boston,WR,CLE,TB,2,20.5,0.93
 00-0041037,Denzel Boston,WR,CLE,CAR,3,8.1,0.89
@@ -4574,6 +4887,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041037,Denzel Boston,WR,CLE,CIN,13,2.9,0.46
 00-0041037,Denzel Boston,WR,CLE,ATL,14,3.2,0.23
 00-0041037,Denzel Boston,WR,CLE,NYG,15,2.6,0.85
+00-0041037,Denzel Boston,WR,CLE,BAL,16,18.9,0.88
 00-0041040,Antonio Williams,WR,WAS,PHI,1,16.4,0.37
 00-0041040,Antonio Williams,WR,WAS,DAL,2,5.4,0.49
 00-0041040,Antonio Williams,WR,WAS,SEA,3,3.5,0.41
@@ -4586,6 +4900,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041040,Antonio Williams,WR,WAS,CIN,11,21.2,0.84
 00-0041040,Antonio Williams,WR,WAS,ARI,12,7.2,0.7
 00-0041040,Antonio Williams,WR,WAS,ATL,15,14.6,0.44
+00-0041040,Antonio Williams,WR,WAS,MIN,16,21.3,0.79
 00-0041041,Oscar Delp,TE,NO,BAL,2,1.8,0.13
 00-0041041,Oscar Delp,TE,NO,ATL,4,0.0,0.32
 00-0041041,Oscar Delp,TE,NO,MIN,5,0.0,0.38
@@ -4596,6 +4911,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041041,Oscar Delp,TE,NO,CIN,12,0.0,0.3
 00-0041041,Oscar Delp,TE,NO,CAR,14,2.2,0.2
 00-0041041,Oscar Delp,TE,NO,TB,15,2.0,0.25
+00-0041041,Oscar Delp,TE,NO,ARI,16,0.0,0.55
 00-0041042,Malachi Fields,WR,NYG,DAL,1,4.5,0.72
 00-0041042,Malachi Fields,WR,NYG,LA,2,5.0,0.81
 00-0041042,Malachi Fields,WR,NYG,TEN,3,3.9,0.69
@@ -4610,6 +4926,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041042,Malachi Fields,WR,NYG,SF,13,4.4,0.83
 00-0041042,Malachi Fields,WR,NYG,SEA,14,0.0,0.82
 00-0041042,Malachi Fields,WR,NYG,CLE,15,1.5,0.81
+00-0041042,Malachi Fields,WR,NYG,DET,16,1.9,0.86
 00-0041044,Zachariah Branch,WR,ATL,PIT,1,0.0,0.3
 00-0041044,Zachariah Branch,WR,ATL,CAR,2,3.4,0.2
 00-0041044,Zachariah Branch,WR,ATL,GB,3,1.7,0.18
@@ -4621,6 +4938,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041044,Zachariah Branch,WR,ATL,DET,13,4.2,0.55
 00-0041044,Zachariah Branch,WR,ATL,CLE,14,5.2,0.59
 00-0041044,Zachariah Branch,WR,ATL,WAS,15,17.1,0.58
+00-0041044,Zachariah Branch,WR,ATL,TB,16,7.9,0.76
 00-0041048,Ted Hurst III,WR,TB,CIN,1,6.6,0.75
 00-0041048,Ted Hurst III,WR,TB,CLE,2,4.7,0.74
 00-0041048,Ted Hurst III,WR,TB,MIN,3,11.0,0.75
@@ -4634,6 +4952,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041048,Ted Hurst III,WR,TB,LAC,13,5.7,0.57
 00-0041048,Ted Hurst III,WR,TB,BAL,14,25.5,0.92
 00-0041048,Ted Hurst III,WR,TB,NO,15,3.9,0.65
+00-0041048,Ted Hurst III,WR,TB,ATL,16,10.1,0.65
 00-0041051,Zavion Thomas,WR,CHI,MIN,2,0.0,0.03
 00-0041051,Zavion Thomas,WR,CHI,PHI,3,1.1,0.11
 00-0041051,Zavion Thomas,WR,CHI,NYJ,4,0.0,0.1
@@ -4646,6 +4965,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041051,Zavion Thomas,WR,CHI,DET,12,0.0,0.08
 00-0041051,Zavion Thomas,WR,CHI,JAX,13,11.9,0.47
 00-0041051,Zavion Thomas,WR,CHI,BUF,15,1.6,0.39
+00-0041051,Zavion Thomas,WR,CHI,GB,16,0.0,0.34
 00-0041052,Kaelon Black,RB,SF,LA,1,8.0,0.43
 00-0041052,Kaelon Black,RB,SF,MIA,2,2.5,0.33
 00-0041052,Kaelon Black,RB,SF,ARI,3,1.7,0.15
@@ -4660,8 +4980,10 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041052,Kaelon Black,RB,SF,NYG,13,4.1,0.19
 00-0041052,Kaelon Black,RB,SF,LA,14,13.0,0.24
 00-0041052,Kaelon Black,RB,SF,LAC,15,9.1,0.25
+00-0041052,Kaelon Black,RB,SF,KC,16,1.0,0.14
 00-0041056,Cade Klubnik,QB,NYJ,BUF,10,6.08,0.52
 00-0041056,Cade Klubnik,QB,NYJ,ARI,15,5.68,0.06
+00-0041056,Cade Klubnik,QB,NYJ,NE,16,19.1,0.88
 00-0041067,Bryce Lance,WR,NO,DET,1,7.2,0.69
 00-0041067,Bryce Lance,WR,NO,BAL,2,1.8,0.79
 00-0041067,Bryce Lance,WR,NO,LV,3,0.0,0.72
@@ -4685,10 +5007,12 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041070,Reggie Virgil,WR,ARI,SEA,9,3.5,0.34
 00-0041070,Reggie Virgil,WR,ARI,PHI,13,25.4,0.66
 00-0041070,Reggie Virgil,WR,ARI,NYJ,15,18.9,0.74
+00-0041070,Reggie Virgil,WR,ARI,NO,16,4.5,0.89
 00-0041081,Max Bredeson,RB,MIN,TB,3,0.0,0.17
 00-0041081,Max Bredeson,RB,MIN,IND,7,0.0,0.19
 00-0041081,Max Bredeson,RB,MIN,GB,10,0.0,0.28
 00-0041081,Max Bredeson,RB,MIN,ATL,12,0.0,0.25
+00-0041081,Max Bredeson,RB,MIN,WAS,16,0.0,0.26
 00-0041084,Tanner Koziol,TE,JAX,IND,8,1.8,0.35
 00-0041084,Tanner Koziol,TE,JAX,BAL,9,3.5,0.21
 00-0041084,Tanner Koziol,TE,JAX,TEN,10,1.8,0.1
@@ -4706,6 +5030,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041094,Bauer Sharp,TE,TB,LAC,13,2.5,0.3
 00-0041094,Bauer Sharp,TE,TB,BAL,14,4.8,0.12
 00-0041094,Bauer Sharp,TE,TB,NO,15,1.4,0.16
+00-0041094,Bauer Sharp,TE,TB,ATL,16,1.0,0.35
 00-0041096,Kaytron Allen,RB,WAS,PHI,1,1.6,0.1
 00-0041096,Kaytron Allen,RB,WAS,DAL,2,2.4,0.08
 00-0041096,Kaytron Allen,RB,WAS,IND,4,0.1,0.19
@@ -4717,6 +5042,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041096,Kaytron Allen,RB,MIA,DEN,13,3.1,0.28
 00-0041096,Kaytron Allen,RB,MIA,CHI,14,7.5,0.41
 00-0041096,Kaytron Allen,RB,MIA,GB,15,0.7,0.44
+00-0041096,Kaytron Allen,RB,MIA,LAC,16,8.5,0.16
 00-0041099,Barion Brown,WR,NO,DET,1,0.3,0.08
 00-0041099,Barion Brown,WR,NO,BAL,2,0.0,0.03
 00-0041099,Barion Brown,WR,NO,ATL,4,-0.5,0.04
@@ -4742,6 +5068,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041100,Josh Cameron,WR,JAX,CHI,13,3.5,0.94
 00-0041100,Josh Cameron,WR,JAX,PIT,14,9.9,0.92
 00-0041100,Josh Cameron,WR,JAX,HOU,15,4.5,0.38
+00-0041100,Josh Cameron,WR,JAX,DAL,16,0.0,0.11
 00-0041104,Demond Claiborne,RB,MIN,CHI,2,1.2,0.04
 00-0041104,Demond Claiborne,RB,MIN,TB,3,0.1,0.05
 00-0041104,Demond Claiborne,RB,MIN,MIA,4,1.2,0.12
@@ -4756,8 +5083,10 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041116,Jack Endries,TE,CIN,CLE,13,1.4,0.39
 00-0041116,Jack Endries,TE,CIN,KC,14,3.4,0.32
 00-0041116,Jack Endries,TE,CIN,CAR,15,0.0,0.24
+00-0041116,Jack Endries,TE,CIN,IND,16,3.2,0.39
 00-0041117,Athan Kaliakmanis,QB,WAS,IND,4,11.04,0.84
 00-0041123,Behren Morton,QB,NE,LAC,12,-0.3,0.05
+00-0041123,Behren Morton,QB,NE,NYJ,16,0.0,0.21
 00-0041125,Seth McGowan,RB,IND,BAL,1,1.0,0.11
 00-0041125,Seth McGowan,RB,IND,KC,2,0.0,0.06
 00-0041125,Seth McGowan,RB,IND,HOU,3,1.4,0.15
@@ -4770,12 +5099,15 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041125,Seth McGowan,RB,IND,MIA,10,13.7,0.29
 00-0041125,Seth McGowan,RB,IND,HOU,11,1.8,0.18
 00-0041125,Seth McGowan,RB,IND,TEN,15,11.5,0.16
+00-0041125,Seth McGowan,RB,IND,CIN,16,4.1,0.32
 00-0041129,Jam Miller,RB,ATL,MIN,12,1.8,0.1
 00-0041129,Jam Miller,RB,ATL,DET,13,1.8,0.03
+00-0041129,Jam Miller,RB,ATL,TB,16,0.4,0.06
 00-0041131,Carsen Ryan,TE,CLE,JAX,1,0.0,0.0
 00-0041131,Carsen Ryan,TE,CLE,CAR,3,0.0,0.0
 00-0041131,Carsen Ryan,TE,CLE,CIN,13,0.0,0.18
 00-0041131,Carsen Ryan,TE,CLE,ATL,14,2.8,0.26
+00-0041131,Carsen Ryan,TE,CLE,BAL,16,2.2,0.15
 00-0041132,Deion Burks,WR,IND,KC,2,1.4,0.05
 00-0041132,Deion Burks,WR,IND,WAS,4,1.6,0.23
 00-0041132,Deion Burks,WR,IND,PIT,5,0.0,0.1
@@ -4788,9 +5120,11 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041132,Deion Burks,WR,IND,NYG,12,2.7,0.64
 00-0041132,Deion Burks,WR,IND,PHI,14,0.3,0.54
 00-0041132,Deion Burks,WR,IND,TEN,15,1.5,0.46
+00-0041132,Deion Burks,WR,IND,CIN,16,2.0,0.5
 00-0041170,Hayden Large,TE,CHI,BUF,15,2.6,0.07
 00-0041176,Jaden Bradley,WR,WAS,LA,9,2.2,0.27
 00-0041176,Jaden Bradley,WR,WAS,ATL,15,1.8,0.38
+00-0041176,Jaden Bradley,WR,WAS,MIN,16,0.0,0.05
 00-0041178,Robert Henry Jr.,RB,WAS,NYG,10,0.4,0.04
 00-0041194,Jack Strand,QB,ATL,CAR,2,-0.04,0.42
 00-0041251,Jalon Daniels,QB,TB,MIN,3,-1.1,0.06
@@ -4809,6 +5143,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041314,Tanner Arkin,TE,NE,LV,5,0.0,0.2
 00-0041314,Tanner Arkin,TE,NE,MIA,8,0.0,0.27
 00-0041317,Nick DeGennaro,WR,WAS,TEN,13,0.0,0.04
+00-0041317,Nick DeGennaro,WR,WAS,MIN,16,0.0,0.0
 00-0041326,CJ Donaldson,RB,NO,DET,1,1.2,0.17
 00-0041326,CJ Donaldson,RB,NO,BAL,2,0.2,0.29
 00-0041326,CJ Donaldson,RB,NO,LV,3,0.5,0.16
@@ -4821,6 +5156,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041368,Harrison Wallace III,WR,ARI,WAS,12,5.9,0.33
 00-0041368,Harrison Wallace III,WR,ARI,PHI,13,21.4,0.73
 00-0041368,Harrison Wallace III,WR,ARI,NYJ,15,19.4,0.8
+00-0041368,Harrison Wallace III,WR,ARI,NO,16,9.0,0.92
 00-0041376,Gregory Desrosiers,RB,NYG,PHI,9,2.0,0.07
 00-0041376,Gregory Desrosiers,RB,NYG,WAS,10,0.0,0.0
 00-0041376,Gregory Desrosiers,RB,NYG,IND,12,0.0,0.0
@@ -4850,6 +5186,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041399,CJ Daniels,WR,LA,KC,13,0.0,0.19
 00-0041399,CJ Daniels,WR,LA,SF,14,3.0,0.32
 00-0041399,CJ Daniels,WR,LA,DAL,15,2.2,0.33
+00-0041399,CJ Daniels,WR,LA,SEA,16,1.3,0.5
 00-0041415,Dean Connors,RB,LA,DEN,3,0.0,0.0
 00-0041415,Dean Connors,RB,LA,PHI,4,0.0,0.0
 00-0041415,Dean Connors,RB,LA,BUF,5,0.0,0.0
@@ -4887,6 +5224,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041483,Eli Stowers,TE,PHI,ARI,13,4.7,0.23
 00-0041483,Eli Stowers,TE,PHI,IND,14,0.0,0.37
 00-0041483,Eli Stowers,TE,PHI,SEA,15,7.8,0.82
+00-0041483,Eli Stowers,TE,PHI,HOU,16,0.0,0.46
 00-0041489,Germie Bernard,WR,PIT,NE,2,7.5,0.79
 00-0041489,Germie Bernard,WR,PIT,CIN,3,2.4,0.27
 00-0041489,Germie Bernard,WR,PIT,CLE,4,3.1,0.4
@@ -4900,6 +5238,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041489,Germie Bernard,WR,PIT,HOU,13,1.3,0.72
 00-0041489,Germie Bernard,WR,PIT,JAX,14,5.6,0.89
 00-0041489,Germie Bernard,WR,PIT,BAL,15,10.6,0.84
+00-0041489,Germie Bernard,WR,PIT,CAR,16,8.3,0.9
 00-0041490,Eli Heidenreich,RB,PIT,ATL,1,0.0,0.04
 00-0041490,Eli Heidenreich,RB,PIT,NE,2,0.0,0.0
 00-0041496,Jonah Coleman,RB,DEN,KC,1,0.0,0.06
@@ -4912,6 +5251,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041496,Jonah Coleman,RB,DEN,MIA,13,16.3,0.55
 00-0041496,Jonah Coleman,RB,DEN,NYJ,14,10.9,0.46
 00-0041496,Jonah Coleman,RB,DEN,LV,15,18.2,0.46
+00-0041496,Jonah Coleman,RB,DEN,BUF,16,8.2,0.41
 00-0041503,Nate Boerkircher,TE,JAX,CLE,1,1.9,0.67
 00-0041503,Nate Boerkircher,TE,JAX,NE,3,0.0,0.45
 00-0041503,Nate Boerkircher,TE,JAX,CIN,4,2.5,0.34
@@ -4924,15 +5264,18 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041503,Nate Boerkircher,TE,JAX,CHI,13,3.0,0.68
 00-0041503,Nate Boerkircher,TE,JAX,PIT,14,2.7,0.48
 00-0041503,Nate Boerkircher,TE,JAX,HOU,15,0.0,0.52
+00-0041503,Nate Boerkircher,TE,JAX,DAL,16,2.4,0.57
 00-0041510,Max Klare,TE,LA,KC,13,8.6,0.55
 00-0041510,Max Klare,TE,LA,SF,14,2.1,0.22
 00-0041510,Max Klare,TE,LA,DAL,15,4.5,0.67
+00-0041510,Max Klare,TE,LA,SEA,16,0.0,0.29
 00-0041511,Omar Cooper Jr.,WR,NYJ,TEN,1,4.0,0.07
 00-0041511,Omar Cooper Jr.,WR,NYJ,NE,6,22.3,0.82
 00-0041511,Omar Cooper Jr.,WR,NYJ,MIA,7,22.5,0.64
 00-0041511,Omar Cooper Jr.,WR,NYJ,KC,9,13.8,0.86
 00-0041511,Omar Cooper Jr.,WR,NYJ,DEN,14,4.9,0.77
 00-0041511,Omar Cooper Jr.,WR,NYJ,ARI,15,2.4,0.52
+00-0041511,Omar Cooper Jr.,WR,NYJ,NE,16,16.2,0.48
 00-0041512,Jadarian Price,RB,SEA,NE,1,7.8,0.48
 00-0041512,Jadarian Price,RB,SEA,ARI,2,5.0,0.34
 00-0041512,Jadarian Price,RB,SEA,WAS,3,1.2,0.28
@@ -4951,6 +5294,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041523,Caleb Douglas,WR,MIA,DEN,13,11.0,0.7
 00-0041523,Caleb Douglas,WR,MIA,CHI,14,12.4,0.53
 00-0041523,Caleb Douglas,WR,MIA,GB,15,3.6,0.78
+00-0041523,Caleb Douglas,WR,MIA,LAC,16,26.0,0.83
 00-0041524,Will Kacmarek,TE,MIA,LV,1,0.0,0.25
 00-0041524,Will Kacmarek,TE,MIA,SF,2,1.4,0.47
 00-0041524,Will Kacmarek,TE,MIA,KC,3,0.0,0.41
@@ -4975,6 +5319,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041525,Chris Bell,WR,MIA,DEN,13,9.9,0.74
 00-0041525,Chris Bell,WR,MIA,CHI,14,6.1,0.85
 00-0041525,Chris Bell,WR,MIA,GB,15,4.9,0.83
+00-0041525,Chris Bell,WR,MIA,LAC,16,10.6,0.9
 00-0041529,Kevin Coleman Jr.,WR,MIA,LV,1,0.0,0.29
 00-0041529,Kevin Coleman Jr.,WR,MIA,KC,3,1.3,0.62
 00-0041529,Kevin Coleman Jr.,WR,MIA,MIN,4,1.3,0.51
@@ -4988,6 +5333,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041529,Kevin Coleman Jr.,WR,MIA,DEN,13,3.9,0.46
 00-0041529,Kevin Coleman Jr.,WR,MIA,CHI,14,11.1,0.49
 00-0041529,Kevin Coleman Jr.,WR,MIA,GB,15,12.3,0.34
+00-0041529,Kevin Coleman Jr.,WR,MIA,LAC,16,2.6,0.57
 00-0041547,KC Concepcion,WR,CLE,JAX,1,7.8,0.69
 00-0041547,KC Concepcion,WR,CLE,TB,2,8.2,0.66
 00-0041547,KC Concepcion,WR,CLE,CAR,3,2.9,0.86
@@ -5002,6 +5348,7 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041547,KC Concepcion,WR,CLE,CIN,13,17.4,0.88
 00-0041547,KC Concepcion,WR,CLE,ATL,14,16.9,0.67
 00-0041547,KC Concepcion,WR,CLE,NYG,15,5.6,0.75
+00-0041547,KC Concepcion,WR,CLE,BAL,16,5.5,0.81
 00-0041550,Brenen Thompson,WR,LAC,LV,2,2.3,0.18
 00-0041558,Sam Roush,TE,CHI,MIN,2,1.9,0.27
 00-0041558,Sam Roush,TE,CHI,PHI,3,2.6,0.22
@@ -5014,14 +5361,18 @@ player_id,player_display_name,position,team,opponent_team,week,fantasy_points_pp
 00-0041558,Sam Roush,TE,CHI,JAX,13,0.0,0.78
 00-0041558,Sam Roush,TE,CHI,MIA,14,3.8,0.93
 00-0041558,Sam Roush,TE,CHI,BUF,15,5.2,0.85
+00-0041558,Sam Roush,TE,CHI,GB,16,3.5,0.84
 00-0041561,Carson Beck,QB,ARI,LA,10,0.42,1.0
 00-0041561,Carson Beck,QB,ARI,NYJ,15,12.54,0.46
+00-0041561,Carson Beck,QB,ARI,NO,16,0.04,1.0
 00-0041562,Fernando Mendoza,QB,LV,NE,5,2.22,0.17
 00-0041562,Fernando Mendoza,QB,LV,SEA,10,13.92,1.0
 00-0041562,Fernando Mendoza,QB,LV,DEN,11,22.88,1.0
 00-0041562,Fernando Mendoza,QB,LV,CLE,12,11.96,1.0
 00-0041562,Fernando Mendoza,QB,LV,LAC,14,10.34,0.79
 00-0041562,Fernando Mendoza,QB,LV,DEN,15,27.96,1.0
+00-0041562,Fernando Mendoza,QB,LV,TEN,16,11.24,1.0
+00-0041565,Drew Allar,QB,PIT,CAR,16,6.78,0.17
 00-0041579,Seydou Traore,TE,MIA,CIN,5,0.0,0.02
 00-0041579,Seydou Traore,TE,MIA,NYJ,7,0.0,0.17
 00-0041579,Seydou Traore,TE,MIA,NE,8,0.0,0.11
